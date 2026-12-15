@@ -1,0 +1,362 @@
+{
+"luckey": {
+"f": "luckey.jpg",
+"file": "CES 2026 - Palmer Luckey 01 (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:CES_2026_-_Palmer_Luckey_01_(cropped).jpg",
+"lic": "CC BY-SA 4.0",
+"lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"by": "Xuthoria",
+"qid": "Q16269109",
+"alias": [
+"Palmer Luckey"
+]
+},
+"stephens": {
+"f": "stephens.jpg",
+"file": "Trae Stephens of Founders Fund at 2024 TechCrunch StrictlyVC event (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Trae_Stephens_of_Founders_Fund_at_2024_TechCrunch_StrictlyVC_event_(cropped).jpg",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "TechCrunch",
+"qid": "Q124646741",
+"alias": [
+"Trae Stephens"
+]
+},
+"abraham": {
+"f": "abraham.jpg",
+"file": "JackAbraham.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:JackAbraham.jpg",
+"lic": "CC BY-SA 4.0",
+"lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"by": "Asanghrajka",
+"qid": "Q41187094",
+"alias": [
+"Jack Abraham"
+]
+},
+"ellison": {
+"f": "ellison.jpg",
+"file": "Larry Ellison picture.png",
+"page": "https://commons.wikimedia.org/wiki/File:Larry_Ellison_picture.png",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "Oracle PR Hartmann Studios",
+"qid": "Q92759",
+"alias": [
+"Larry Ellison"
+]
+},
+"shotwell": {
+"f": "shotwell.jpg",
+"file": "Gwynne Shotwell at pre-launch briefing for CRS-2 mission (KSC-2013-1704).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Gwynne_Shotwell_at_pre-launch_briefing_for_CRS-2_mission_(KSC-2013-1704).jpg",
+"lic": "Public domain",
+"lic_url": null,
+"by": "Kim Shiflett",
+"qid": "Q1557944",
+"alias": [
+"Gwynne Shotwell"
+]
+},
+"altman": {
+"f": "altman.jpg",
+"file": "Sam Altman speaking at TED (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "Steve Jurvetson",
+"qid": "Q7407093",
+"alias": [
+"Sam Altman"
+]
+},
+"brockman": {
+"f": "brockman.jpg",
+"file": "Disrupt SF TechCrunch Disrupt San Francisco 2019 - Day 2 (48838200316) (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Disrupt_SF_TechCrunch_Disrupt_San_Francisco_2019_-_Day_2_(48838200316)_(cropped).jpg",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "TechCrunch",
+"qid": "Q100604534",
+"alias": [
+"Greg Brockman"
+]
+},
+"amodei": {
+"f": "amodei.jpg",
+"file": "Dario Amodei at TechCrunch Disrupt 2023 02 (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_02_(cropped).jpg",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "TechCrunch",
+"qid": "Q103335665",
+"alias": [
+"Dario Amodei"
+]
+},
+"wang": {
+"f": "wang.jpg",
+"file": "Guillaume Pousaz & Alexandr Wang - The Grove 2022 (Wang crop).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Guillaume_Pousaz_%26_Alexandr_Wang_-_The_Grove_2022_(Wang_crop).jpg",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "Village Global",
+"qid": "Q112629173",
+"alias": [
+"Alexandr Wang"
+]
+},
+"desouza": {
+"f": "desouza.jpg",
+"file": "Francis deSouza.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Francis_deSouza.jpg",
+"lic": "CC BY-SA 4.0",
+"lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"by": "CDBeckwith",
+"qid": "Q5482914",
+"alias": [
+"Francis deSouza"
+]
+},
+"leejy": {
+"f": "leejy.jpg",
+"file": "Lee Jae-yong in 2016.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Lee_Jae-yong_in_2016.jpg",
+"lic": "CC BY 3.0",
+"lic_url": "https://creativecommons.org/licenses/by/3.0",
+"by": "KBS",
+"qid": "Q624109",
+"alias": [
+"Lee Jae-yong"
+]
+},
+"chung": {
+"f": "chung.jpg",
+"file": "Chung Eui-sun (2025) cropped 1.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Chung_Eui-sun_(2025)_cropped_1.jpg",
+"lic": "Public domain",
+"lic_url": null,
+"by": "The White House",
+"qid": "Q5116286",
+"alias": [
+"Chung Eui-sun"
+]
+},
+"liptbu": {
+"f": "liptbu.jpg",
+"file": "Intel CEO Lip-Bu Tan (2025) (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Intel_CEO_Lip-Bu_Tan_(2025)_(cropped).jpg",
+"lic": "Public domain",
+"lic_url": null,
+"by": "United States Department of Commerce",
+"qid": "Q19561225",
+"alias": [
+"Lip-Bu Tan"
+]
+},
+"volozh": {
+"f": "volozh.jpg",
+"file": "Arkady Volozh 2018.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Arkady_Volozh_2018.jpg",
+"lic": "CC BY-SA 4.0",
+"lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"by": "Семён Кац (для журнала Forbes)",
+"qid": "Q4123823",
+"alias": [
+"Arkady Volozh"
+]
+},
+"mcaleenan": {
+"f": "mcaleenan.jpg",
+"file": "Kevin McAleenan official photo.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Kevin_McAleenan_official_photo.jpg",
+"lic": "Public domain",
+"lic_url": null,
+"by": "U.S. Customs and Border Protection",
+"qid": "Q30122656",
+"alias": [
+"Kevin McAleenan"
+]
+},
+"ghaffarian": {
+"f": "ghaffarian.jpg",
+"file": "Kam Ghaffarian at WEF Special Meeting on Global Collaboration, Growth and Energy for Development, 2024.png",
+"page": "https://commons.wikimedia.org/wiki/File:Kam_Ghaffarian_at_WEF_Special_Meeting_on_Global_Collaboration,_Growth_and_Energy_for_Development,_2024.png",
+"lic": "CC BY 3.0",
+"lic_url": "https://creativecommons.org/licenses/by/3.0",
+"by": "World Economic Forum",
+"qid": "Q104157182",
+"alias": [
+"Kam Ghaffarian"
+]
+},
+"beck": {
+"f": "beck.jpg",
+"file": "Peter Beck 2753 (tighter crop).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Peter_Beck_2753_(tighter_crop).jpg",
+"lic": "CC BY 3.0",
+"lic_url": "https://creativecommons.org/licenses/by/3.0",
+"by": "Royal Society Te Apārangi",
+"qid": "Q55629586",
+"alias": [
+"Peter Beck"
+]
+},
+"denholm": {
+"f": "denholm.jpg",
+"file": "2018-05-16-cebit-robyn-m-denholm-portrait.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:2018-05-16-cebit-robyn-m-denholm-portrait.jpg",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "CeBIT Australia",
+"qid": "Q58345040",
+"alias": [
+"Robyn Denholm"
+]
+},
+"lores": {
+"f": "lores.jpg",
+"file": "Enrique Lores (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Enrique_Lores_(cropped).jpg",
+"lic": "CC BY-SA 2.5",
+"lic_url": "https://creativecommons.org/licenses/by-sa/2.5",
+"by": "Created by Scriptur; cropped by Pixlr",
+"qid": "Q73185799",
+"alias": [
+"Enrique Lores"
+]
+},
+"jassy": {
+"f": "jassy.jpg",
+"file": "Andy Jassy.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Andy_Jassy.jpg",
+"lic": "CC BY-SA 4.0",
+"lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"by": "Lisi Mezistrano Wolf",
+"qid": "Q41812531",
+"alias": [
+"Andy Jassy"
+]
+},
+"bezos": {
+"f": "bezos.jpg",
+"file": "Jeff Bezos at Amazon Spheres Grand Opening in Seattle - 2018 (39074799225) (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Jeff_Bezos_at_Amazon_Spheres_Grand_Opening_in_Seattle_-_2018_(39074799225)_(cropped).jpg",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "Seattle City Council from Seattle",
+"qid": "Q312556",
+"alias": [
+"Jeff Bezos"
+]
+},
+"adcock": {
+"f": "adcock.jpg",
+"file": "Brett Adcock 01.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Brett_Adcock_01.jpg",
+"lic": "CC BY-SA 4.0",
+"lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"by": "Brett Adcock",
+"qid": "Q117788077",
+"alias": [
+"Brett Adcock"
+]
+},
+"bruey": {
+"f": "bruey.jpg",
+"file": "Will Bruey Disrupt 2025 256 (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Will_Bruey_Disrupt_2025_256_(cropped).jpg",
+"lic": "CC BY 4.0",
+"lic_url": "https://creativecommons.org/licenses/by/4.0",
+"by": "TechCrunch",
+"qid": "Q138023889",
+"alias": [
+"Will Bruey"
+]
+},
+"walter": {
+"f": "walter.jpg",
+"file": "Mark Walter in 2025.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Mark_Walter_in_2025.jpg",
+"lic": "CC BY 4.0",
+"lic_url": "https://creativecommons.org/licenses/by/4.0",
+"by": "首相官邸",
+"qid": "Q6770215",
+"alias": [
+"Mark Walter"
+]
+},
+"tull": {
+"f": "tull.jpg",
+"file": "Thomas Tull SDCC 2014.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Thomas_Tull_SDCC_2014.jpg",
+"lic": "CC BY-SA 2.0",
+"lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+"by": "Gage Skidmore",
+"qid": "Q16213294",
+"alias": [
+"Thomas Tull"
+]
+},
+"howery": {
+"f": "howery.jpg",
+"file": "United States Ambassador to Denmark Kenneth Alan Howery.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:United_States_Ambassador_to_Denmark_Kenneth_Alan_Howery.jpg",
+"lic": "Public domain",
+"lic_url": null,
+"by": "United States Department of State",
+"qid": "Q6387836",
+"alias": [
+"Ken Howery"
+]
+},
+"nosek": {
+"f": "nosek.jpg",
+"file": "Graphing Social Patterns 07 - IMG 9586 (1527725262).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Graphing_Social_Patterns_07_-_IMG_9586_(1527725262).jpg",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "Brian Solis",
+"qid": "Q6702205",
+"alias": [
+"Luke Nosek"
+]
+},
+"taylor": {
+"f": "taylor.jpg",
+"file": "Dylan Taylor.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Dylan_Taylor.jpg",
+"lic": "CC BY-SA 4.0",
+"lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"by": "FrancisSpeaker",
+"qid": "Dylan_Taylor",
+"alias": [
+"Dylan Taylor"
+]
+},
+"armstrong": {
+"f": "armstrong.jpg",
+"file": "Brian Armstrong - TechCrunch Disrupt 2018 01.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Brian_Armstrong_-_TechCrunch_Disrupt_2018_01.jpg",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "TechCrunch",
+"qid": "Q64705310",
+"alias": [
+"Brian Armstrong"
+]
+},
+"ghodsi": {
+"f": "ghodsi.jpg",
+"file": "Wake up People- AI is eating at all of your jobs (39392994925) (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Wake_up_People-_AI_is_eating_at_all_of_your_jobs_(39392994925)_(cropped).jpg",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "Steve Jurvetson from Menlo Park, USA",
+"qid": "Q23016890",
+"alias": [
+"Ali Ghodsi"
+]
+}
+}

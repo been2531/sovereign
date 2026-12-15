@@ -1,0 +1,14 @@
+{
+  "id": "panw",
+  "name": "Palo Alto Networks",
+  "ticker": "PANW",
+  "cat": "huang",
+  "listed": true,
+  "seeded_from": [
+    "research/ai_all_weather_2026-10-09.md",
+    "src/data.js",
+    "src/lens_data.js",
+    "src/report_rows.json",
+    "src/proof_manual.js"
+  ]
+}

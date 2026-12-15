@@ -1,0 +1,436 @@
+{
+ "method": {
+  "a": 1,
+  "n": 1,
+  "s": 3,
+  "m": null,
+  "sc": 1.2,
+  "lo": 1.2,
+  "hi": 2.7,
+  "notes": {
+   "a": "비상장",
+   "n": "ppl K(Palantir 창업진 출신·파트너)",
+   "s": "Palantir Cardinal Program 회사 PR"
+  }
+ },
+ "nominal": {
+  "a": 1,
+  "n": 1,
+  "s": 3,
+  "m": null,
+  "sc": 1.2,
+  "lo": 1.2,
+  "hi": 2.7,
+  "notes": {
+   "a": "비상장",
+   "n": "ppl T(Founders Fund 리드)",
+   "s": "Anduril 사용 — 회사 보도 인용(제3자 확인 없음)"
+  }
+ },
+ "rcat": {
+  "a": 5,
+  "n": 1,
+  "s": 3,
+  "m": null,
+  "sc": 2.0,
+  "lo": 2.0,
+  "hi": 3.5,
+  "notes": {
+   "a": "Nasdaq RCAT",
+   "n": "ppl K(Palantir 파트너)",
+   "s": "Palantir VNav 탑재 — 회사 PR"
+  }
+ },
+ "joby": {
+  "a": 5,
+  "n": 1,
+  "s": 3,
+  "m": null,
+  "sc": 2.0,
+  "lo": 2.0,
+  "hi": 3.5,
+  "notes": {
+   "a": "NYSE JOBY",
+   "n": "ppl H(NVIDIA 파트너)",
+   "s": "NVIDIA IGX Thor 출시 파트너 — 회사 PR"
+  }
+ },
+ "micron": {
+  "a": 5,
+  "n": 1,
+  "s": 3,
+  "m": null,
+  "sc": 2.0,
+  "lo": 2.0,
+  "hi": 3.5,
+  "notes": {
+   "a": "Nasdaq MU",
+   "n": "ppl H",
+   "s": "HBM3E/HBM4·SOCAMM — Micron IR(GTC 2025·2026)"
+  }
+ },
+ "tsmc": {
+  "a": 5,
+  "n": 1,
+  "s": 3,
+  "m": null,
+  "sc": 2.0,
+  "lo": 2.0,
+  "hi": 3.5,
+  "notes": {
+   "a": "NYSE TSM",
+   "n": "ppl H",
+   "s": "NVIDIA Blackwell 웨이퍼 — NVIDIA 블로그 2025-10-17"
+  }
+ },
+ "foxconn": {
+  "a": 5,
+  "n": 1,
+  "s": 3,
+  "m": null,
+  "sc": 2.0,
+  "lo": 2.0,
+  "hi": 3.5,
+  "notes": {
+   "a": "TWSE 2317",
+   "n": "ppl H",
+   "s": "NVIDIA 가속기 서버 랙 — Hon Hai IR 2026-08-12"
+  }
+ },
+ "amazon": {
+  "a": 5,
+  "n": 1,
+  "s": 3,
+  "m": null,
+  "sc": 2.0,
+  "lo": 2.0,
+  "hi": 3.5,
+  "notes": {
+   "a": "Nasdaq AMZN",
+   "n": "ppl T(13F) · Palantir 연결",
+   "s": "구성요소 · Palantir·AWS 공식 페이지, 점유·매출 수치는 미확인"
+  }
+ },
+ "veri": {
+  "a": 5,
+  "n": null,
+  "s": null,
+  "m": null,
+  "sc": 1.0,
+  "lo": 1.0,
+  "hi": 5.0,
+  "notes": {
+   "a": "Nasdaq VERI",
+   "n": "허브 연결 없음(ppl —)",
+   "s": "핵심 노드 통합 근거 없음(Palantir 경쟁 발언만)"
+  }
+ },
+ "coinbase": {
+  "a": 5,
+  "n": null,
+  "s": null,
+  "m": null,
+  "sc": 1.0,
+  "lo": 1.0,
+  "hi": 5.0,
+  "notes": {
+   "a": "Nasdaq COIN",
+   "n": "4개 허브 직접 연결 없음(ppl —)",
+   "s": "SoS 역할 근거 없음"
+  }
+ },
+ "tem": {
+  "a": 5,
+  "n": null,
+  "s": null,
+  "m": null,
+  "sc": 1.0,
+  "lo": 1.0,
+  "hi": 5.0,
+  "notes": {
+   "a": "Nasdaq TEM",
+   "n": "ppl — (허브 연결 없음)",
+   "s": "핵심 노드와의 통합 1차 근거 미수집"
+  }
+ },
+ "satl": {
+  "a": 5,
+  "n": 1,
+  "s": null,
+  "m": null,
+  "sc": 1.25,
+  "lo": 1.25,
+  "hi": 4.0,
+  "notes": {
+   "a": "Nasdaq SATL",
+   "n": "ppl K",
+   "s": "Palantir 제휴(2022) 후속 문서화 없음"
+  }
+ },
+ "rklb": {
+  "a": 5,
+  "n": null,
+  "s": null,
+  "m": null,
+  "sc": 1.0,
+  "lo": 1.0,
+  "hi": 5.0,
+  "notes": {
+   "a": "Nasdaq RKLB",
+   "n": "ppl — (허브 연결 없음)",
+   "s": "핵심 노드 통합 1차 근거 없음(SpaceX와는 발사 경쟁)"
+  }
+ },
+ "asts": {
+  "a": 5,
+  "n": null,
+  "s": null,
+  "m": null,
+  "sc": 1.0,
+  "lo": 1.0,
+  "hi": 5.0,
+  "notes": {
+   "a": "Nasdaq ASTS",
+   "n": "ppl — (허브 연결 없음)",
+   "s": "핵심 노드 통합 1차 근거 없음(Starlink와 직접 경쟁)"
+  }
+ },
+ "apld": {
+  "a": 5,
+  "n": null,
+  "s": null,
+  "m": null,
+  "sc": 1.0,
+  "lo": 1.0,
+  "hi": 5.0,
+  "notes": {
+   "a": "Nasdaq APLD",
+   "n": "ppl — (허브 연결 없음)",
+   "s": "핵심 노드 통합 1차 근거 없음(고객: CoreWeave·하이퍼스케일러)"
+  }
+ },
+ "ibrx": {
+  "a": 5,
+  "n": null,
+  "s": null,
+  "m": null,
+  "sc": 1.0,
+  "lo": 1.0,
+  "hi": 5.0,
+  "notes": {
+   "a": "Nasdaq IBRX",
+   "n": "ppl — (허브 연결 없음)",
+   "s": "해당 시스템 근거 없음"
+  }
+ },
+ "net": {
+  "a": 5,
+  "n": null,
+  "s": null,
+  "m": null,
+  "sc": 1.0,
+  "lo": 1.0,
+  "hi": 5.0,
+  "notes": {
+   "a": "NYSE NET",
+   "n": "ppl — (허브 연결 없음)",
+   "s": "핵심 노드 통합 1차 근거 없음"
+  }
+ },
+ "cohr": {
+  "a": 5,
+  "n": 1,
+  "s": 3,
+  "m": null,
+  "sc": 2.0,
+  "lo": 2.0,
+  "hi": 3.5,
+  "notes": {
+   "a": "NYSE COHR",
+   "n": "ppl H",
+   "s": "NVIDIA 다년 전략 계약(수십억 달러 구매 약정, 10-K 2026-03-02)"
+  }
+ },
+ "lite": {
+  "a": 5,
+  "n": 1,
+  "s": 3,
+  "m": null,
+  "sc": 2.0,
+  "lo": 2.0,
+  "hi": 3.5,
+  "notes": {
+   "a": "Nasdaq LITE",
+   "n": "ppl H",
+   "s": "구성요소 · NVIDIA $20억 투자·구매 약정(회사 IR·8-K 별첨 2026-03-02), 공급 비중은 미확인"
+  }
+ },
+ "hims": {
+  "a": 5,
+  "n": 1,
+  "s": null,
+  "m": null,
+  "sc": 1.25,
+  "lo": 1.25,
+  "hi": 4.0,
+  "notes": {
+   "a": "NYSE HIMS",
+   "n": "ppl T",
+   "s": "핵심 노드 통합 근거 없음"
+  }
+ },
+ "naut": {
+  "a": 5,
+  "n": null,
+  "s": null,
+  "m": null,
+  "sc": 1.0,
+  "lo": 1.0,
+  "hi": 5.0,
+  "notes": {
+   "a": "Nasdaq NAUT",
+   "n": "ppl — (허브 연결 없음)",
+   "s": "핵심 노드 통합 근거 없음"
+  }
+ },
+ "abcl": {
+  "a": 5,
+  "n": null,
+  "s": null,
+  "m": null,
+  "sc": 1.0,
+  "lo": 1.0,
+  "hi": 5.0,
+  "notes": {
+   "a": "Nasdaq ABCL",
+   "n": "ppl — (허브 연결 없음)",
+   "s": "핵심 노드 통합 근거 없음"
+  }
+ },
+ "rotem": {
+  "a": 5,
+  "n": 1,
+  "s": 3,
+  "m": null,
+  "sc": 2.0,
+  "lo": 2.0,
+  "hi": 3.5,
+  "notes": {
+   "a": "KOSPI 064350",
+   "n": "Anduril 연결(Lattice MOU 2026-05-07)",
+   "s": "구성요소(MOU 단계) · DART 사업보고서·현대차그룹 뉴스룸"
+  }
+ },
+ "kt": {
+  "a": 5,
+  "n": 1,
+  "s": 3,
+  "m": null,
+  "sc": 2.0,
+  "lo": 2.0,
+  "hi": 3.5,
+  "notes": {
+   "a": "KOSPI 030200",
+   "n": "Palantir 연결(한국 전략 파트너)",
+   "s": "구성요소 · Palantir 공식 뉴스룸·파트너십 페이지"
+  }
+ },
+ "asml": {
+  "a": 5,
+  "n": null,
+  "s": null,
+  "m": null,
+  "sc": 1.0,
+  "lo": 1.0,
+  "hi": 5.0,
+  "notes": {
+   "a": "NYSE ADR ASML",
+   "n": "허브 연결 없음(ppl —)",
+   "s": "핵심 노드 통합 1차 근거 없음"
+  }
+ },
+ "avgo": {
+  "a": 5,
+  "n": null,
+  "s": null,
+  "m": null,
+  "sc": 1.0,
+  "lo": 1.0,
+  "hi": 5.0,
+  "notes": {
+   "a": "Nasdaq AVGO",
+   "n": "허브 연결 없음(ppl —)",
+   "s": "핵심 노드 통합 1차 근거 없음(NVIDIA 10-K: 경쟁사)"
+  }
+ },
+ "amat": {
+  "a": 5,
+  "n": null,
+  "s": null,
+  "m": null,
+  "sc": 1.0,
+  "lo": 1.0,
+  "hi": 5.0,
+  "notes": {
+   "a": "Nasdaq AMAT",
+   "n": "허브 연결 없음(ppl —)",
+   "s": "핵심 노드 통합 1차 근거 없음"
+  }
+ },
+ "lrcx": {
+  "a": 5,
+  "n": null,
+  "s": null,
+  "m": null,
+  "sc": 1.0,
+  "lo": 1.0,
+  "hi": 5.0,
+  "notes": {
+   "a": "Nasdaq LRCX",
+   "n": "허브 연결 없음(ppl —)",
+   "s": "핵심 노드 통합 1차 근거 없음"
+  }
+ },
+ "snps": {
+  "a": 5,
+  "n": 1,
+  "s": 3,
+  "m": null,
+  "sc": 2.0,
+  "lo": 2.0,
+  "hi": 3.5,
+  "notes": {
+   "a": "Nasdaq SNPS",
+   "n": "ppl H",
+   "s": "구성요소 · NVIDIA 다년 제휴·보통주 $20억 투자(8-K 2025-12-01, 10-Q)"
+  }
+ },
+ "vrt": {
+  "a": 5,
+  "n": 1,
+  "s": 3,
+  "m": null,
+  "sc": 2.0,
+  "lo": 2.0,
+  "hi": 3.5,
+  "notes": {
+   "a": "NYSE VRT",
+   "n": "ppl H",
+   "s": "구성요소 · NVIDIA GB300 NVL72 참조 아키텍처·800 VDC 정렬(Vertiv IR 2025), 공급 비중·금액 미확인"
+  }
+ },
+ "inkt": {
+  "a": 5,
+  "n": null,
+  "s": null,
+  "m": null,
+  "sc": 1.0,
+  "lo": 1.0,
+  "hi": 5.0,
+  "notes": {
+   "a": "Nasdaq INKT",
+   "n": "허브 연결 없음(ppl —)",
+   "s": "핵심 노드 통합 1차 근거 없음"
+  }
+ }
+}

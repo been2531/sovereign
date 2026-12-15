@@ -1,0 +1,337 @@
+{
+ "meta": {
+  "generated_by": "automation/sovereign/extract_manual_axes.py",
+  "scope": "verdicts.json tickers + extra: 000810, 003550, 003670, 005490, 006800, 009540, 010120, 010130, 010140, 010950, 011200, 015760, 017670, 018260, 024110, 028050, 033780, 035420, 035720, 042660, 042700, 051910, 066570, 086280, 096770, 137310, 138040, 180640, 196170, 267250, 267260, 272210, 297090, 298040, 307950, 316140, 321370, 329180, 377190, 381970, AEHR, AGIO, ALEC, APLD, AUR, BBIO, BCYC, CRCL, CRSP, CYTK, DJTWW, EROC, FDMT, FLY, FRNM, HYLN, IONQ, IREN, KROS, LQDA, LUNR, NAMSW, NRIX, NUVB, ONDS, PDYN, PGEN, PLSE, PRG, PRME, PTGX, RHLD, RXRX, SERV, SITM, STDN, URGN, WHLRL, WS, XNCR, ZYME",
+  "sources": {
+   "lens_data": "src/lens_data.js (PARA·SECRET·FOUNDER·AIACC·DIL·COMPOUND)",
+   "network": "src/scores_snapshot.json (N8 백분위, as_of 2026-12-10)",
+   "id_map": "src/data.js (id → tk)",
+   "rules": "src/app.js (paraAxisSt·gateConfirm·secretMeta·leadAxisFromFounder·dilLeadPenalty·NET_OK) + docs/philosophy.md §2 + RULES.md 리더 규칙"
+  },
+  "note": "lead '0점'은 확인된 약함(불리)이 아니라 리더 0점(판뒤집기 창업자 아님)이다. 값 0.0·분모 포함으로 불리와 수학은 같고 라벨만 다르다.",
+  "skipped_unmapped_ids": [
+   "anduril",
+   "anello",
+   "anthropic",
+   "armada",
+   "boring",
+   "crusoe",
+   "erebor",
+   "figure",
+   "generalmatter",
+   "hadrian",
+   "hd",
+   "method",
+   "neuralink",
+   "nominal",
+   "openai",
+   "openlight",
+   "polymarket",
+   "saronic",
+   "scale",
+   "substrate",
+   "twg",
+   "varda"
+  ]
+ },
+ "tickers": {
+  "AEHR": {
+   "para": {
+    "status": "확인",
+    "why": "기술 변화: Wafer burn-in for AI accelerators · 산업 경제·유통 변화: FY27 $130–150M guide · $100M backlog · 단계: 상장 · ATM $60M · ~$85/sh",
+    "src": "https://www.aehr.com/2026/07/aehr-test-systems-reports-fiscal-2026-fourth-quarter-and-full-year-financial-results-with-record-quarterly-bookings-and-100-million-effective-backlog/",
+    "late": false,
+    "filled": 3
+   },
+   "secret": {
+    "status": "부분확인",
+    "why": "$41M hyperscaler burn-in vs ATM·$85/sh",
+    "src": "https://www.aehr.com/2026/07/aehr-test-systems-reports-fiscal-2026-fourth-quarter-and-full-year-financial-results-with-record-quarterly-bookings-and-100-million-effective-backlog/",
+    "claim": "부분확인",
+    "screen": "in"
+   },
+   "network": {
+    "status": "not_computed",
+    "why": "N8 0 — 핵심 8노드와 닿는 독립 경로 없음(그래프 밖). 스냅샷 2026-12-10 기준.",
+    "src": null,
+    "n8": 0
+   }
+  },
+  "APLD": {
+   "para": {
+    "status": "확인",
+    "why": "기술 변화: AI 고밀도 HPC 데이터센터 캠퍼스를 표준화 설계(약 150MW를 14~18개월)로 공급(10-K FY2026, 2026-05-31) · 산업 경제·유통 변화: 장기 임대로 컴퓨트 수요를 선계약: 2026-05-31 기준 약 1,410MW·총 계약 매출 약 $362억(15년 기본 기간 기준, 갱신 제외), CoreWeave 합계 400MW 포함 · 매출 $6.11억(전년 …",
+    "src": "https://www.sec.gov/Archives/edgar/data/1144879/000164117225013199/form8-k.htm",
+    "late": false,
+    "filled": 3
+   },
+   "lead": {
+    "status": "0점",
+    "why": "리더 0점: 판뒤집기급 창업자가 아님 — FOUNDER 판정(확인) 있음. RULES.md 리더 규칙(판뒤집기 창업자만 점수). · Wes Cummins 공동창업·의장·CEO(2007~이사, 2012~2020 단독 임원, 2021~ CEO) · 2026 DEF 14A: 23,361,036주(7.8%, 2026-09-16 기준). 주식 보상·희석은 위험으로 병기",
+    "src": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226044325/formdef14a.htm",
+    "founder_st": "확인"
+   },
+   "ai": {
+    "status": "확인",
+    "why": "FY2026 10-K(2026-05-31): 총 매출 $6.11억(전년 $2.29억) · HPC 호스팅 신규 부문 · 장기 임대 약 1,410MW·약 $362억(15년 기본기간, 투자등급 하이퍼스케일러 포함) · 단 매출의 59%가 고객 1곳, SG&A $3.32억·held-for-sale 손실 $5,965만. 회사 보고 수치 · 계약 이행(건설) 위험 병기",
+    "src": "https://www.sec.gov/Archives/edgar/data/1144879/000164117225013199/form8-k.htm"
+   },
+   "network": {
+    "status": "부분확인",
+    "why": "핵심 8노드 근접도(N8) 18 (스냅샷 2026-12-10 기준)",
+    "src": null,
+    "n8": 18
+   }
+  },
+  "AUR": {
+   "para": {
+    "status": "확인",
+    "why": "기술 변화: Aurora Driver autonomous trucking · 산업 경제·유통 변화: 2Q $2M · burn ~$225M/q · 단계: 상장 · runway <2y",
+    "src": "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-26-000075/aurora26q2shareholderlet.htm",
+    "late": false,
+    "filled": 3
+   },
+   "secret": {
+    "status": "부분확인",
+    "why": "Driverless vs ~1.4y runway",
+    "src": "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-26-000075/aurora26q2shareholderlet.htm",
+    "claim": "부분확인",
+    "screen": "in"
+   },
+   "network": {
+    "status": "not_computed",
+    "why": "N8 0 — 핵심 8노드와 닿는 독립 경로 없음(그래프 밖). 스냅샷 2026-12-10 기준.",
+    "src": null,
+    "n8": 0
+   }
+  },
+  "CRCL": {
+   "para": {
+    "status": "확인",
+    "why": "기술 변화: USDC + Arc · 산업 경제·유통 변화: OCF +$517M 2Q · 단계: 상장 · rate-linked · $85/sh",
+    "src": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000246/augustepr-circle_q22026f.htm",
+    "late": true,
+    "filled": 3
+   },
+   "secret": {
+    "status": "부분확인",
+    "why": "USDC scale vs rate revenue·$85/sh",
+    "src": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000246/augustepr-circle_q22026f.htm",
+    "claim": "부분확인",
+    "screen": "in"
+   },
+   "network": {
+    "status": "not_computed",
+    "why": "N8 0 — 핵심 8노드와 닿는 독립 경로 없음(그래프 밖). 스냅샷 2026-12-10 기준.",
+    "src": null,
+    "n8": 0
+   }
+  },
+  "FLY": {
+   "para": {
+    "status": "확인",
+    "why": "기술 변화: Alpha + SciTec Golden Dome·미사일 경보 SW(10-K) · 산업 경제·유통 변화: Golden Dome SBI 12사 · Alpha Block II 4Q26 · 단계: 상장 · 발사 신뢰성·SciTec 매출 미분리",
+    "src": "https://www.sec.gov/Archives/edgar/data/1860160/000119312526116309/fly-20251231.htm",
+    "late": false,
+    "filled": 3
+   },
+   "secret": {
+    "status": "부분확인",
+    "why": "Golden Dome SciTec vs SpaceX 코어·Alpha 신뢰성·SciTec 매출 미분리",
+    "src": "https://www.sec.gov/Archives/edgar/data/1860160/000119312526116309/fly-20251231.htm",
+    "claim": "부분확인",
+    "screen": "in"
+   },
+   "lead": {
+    "status": "0점",
+    "why": "리더 0점: 판뒤집기급 창업자가 아님 — FOUNDER 판정(부분확인) 있음. RULES.md 리더 규칙(판뒤집기 창업자만 점수). · Tom Markusic 공동창업(2014)·2022-06 CEO 사임·2025-08 이사회 사임 · 현 CEO Jason Kim(2024-10 취임, 비창업자) · 창업자 지분 DEF 14A 미대조",
+    "src": "https://www.sec.gov/Archives/edgar/data/1860160/000119312526116309/fly-20251231.htm",
+    "founder_st": "부분확인"
+   },
+   "ai": {
+    "status": "부분확인",
+    "why": "SciTec 미사일 경보 SW(10-K) · AI 위성 융합 초기",
+    "src": "https://www.sec.gov/Archives/edgar/data/1860160/000119312526116309/fly-20251231.htm"
+   },
+   "network": {
+    "status": "not_computed",
+    "why": "N8 0 — 핵심 8노드와 닿는 독립 경로 없음(그래프 밖). 스냅샷 2026-12-10 기준.",
+    "src": null,
+    "n8": 0
+   }
+  },
+  "IONQ": {
+   "para": {
+    "status": "부분확인",
+    "why": "기술 변화: 컴pute(트랩+Oxford) → net(Qubitekk·Lightsynq·Skyloom) → QKD(IDQ) → space(Capella) → sensing(Vector) → fab(SkyWater, 2026-07) + Seed(인프라 SW) · 산업 경제·유통 변화: 풀스택 IR·8-K는 확인 · segment 매출·PoR·CUDA급 lock-in 미증명 · organic …",
+    "src": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526335040/ionq-ex99_1.htm",
+    "late": false,
+    "filled": 3
+   },
+   "secret": {
+    "status": "not_computed",
+    "why": "비밀 스크린 보류 — 【분석 보류】할인 스크린 미수행 · 52주 -51%·고밸류지만 역발상 비밀 미산정 → 철학 분모 제외",
+    "src": "https://ionq.com/news/ionq-advances-to-final-stage-of-darpas-quantum-benchmarking-initiative",
+    "claim": "미확인",
+    "screen": "hold"
+   },
+   "lead": {
+    "status": "0점",
+    "why": "리더 0점: 판뒤집기급 창업자가 아님 — FOUNDER 판정(부분확인) 있음. RULES.md 리더 규칙(판뒤집기 창업자만 점수). · Chris Monroe·Jungsang Kim 공동창업(University spinout) · Monroe 2023-10·Kim 2024-03 퇴임 · 현 CEO Niccolo de Masi(2025-02 취임, 비창업자). 10-K/DEF 14A: …",
+    "src": "https://www.sec.gov/Archives/edgar/data/1824920/0001193125-26-071562/ionq-20251231.htm",
+    "founder_st": "부분확인"
+   },
+   "ai": {
+    "status": "확인",
+    "why": "10-Q(2026-06-30, XBRL): Q2 매출 $8,005만(전년 Q2 $2,069만, +287%); 회사 실적 PR organic +132%. 5세대 시스템 배포·Superion 로드맵. FY2025 매출 $1.30억. 분기 매출 <$100M → 성장 축 규모캡",
+    "src": "https://www.sec.gov/Archives/edgar/data/1824920/0001193125-26-341001/ionq-20260630.htm"
+   },
+   "network": {
+    "status": "부분확인",
+    "why": "핵심 8노드 근접도(N8) 34 (스냅샷 2026-12-10 기준)",
+    "src": null,
+    "n8": 34
+   }
+  },
+  "035420": {
+   "para": {
+    "status": "확인",
+    "why": "기술 변화: 소버린 AI 클라우드·디지털 트윈층(국내 한정, §1) · 산업 경제·유통 변화: NVIDIA가 $10억 지분 투자(4.5%, KRX 주요사항보고서 2026-07-27) + AI Factory 컴퓨팅 $90억 확보를 선결조건으로 · 2027 상반기 55MW 가동 계획은 회사 계획(2차) · 단계: 상장 · AI Factory 신사업 착수(납입 2026-10-30 기한)",
+    "src": null,
+    "late": true,
+    "filled": 3
+   },
+   "lead": {
+    "status": "0점",
+    "why": "리더 0점: 판뒤집기급 창업자가 아님 — FOUNDER 판정(확인) 있음. RULES.md 리더 규칙(판뒤집기 창업자만 점수). · 이해진 창업자(Founder, 1999-06)·사내이사·이사회 의장(2025-03 복귀, 임기 2028-03-25) · 현 CEO 최수연(비창업자) · 2025 사업보고서(KIND, 2025-12-31 기준): 보유 6,129,725주(발행 …",
+    "src": "https://kind.krx.co.kr/external/2026/03/13/001554/20260313003887/11011.htm",
+    "founder_st": "확인"
+   },
+   "ai": {
+    "status": "부분확인",
+    "why": "소버린 AI 클라우드, NVIDIA GPU 6만 장 MOU(§1)",
+    "src": null
+   },
+   "network": {
+    "status": "부분확인",
+    "why": "핵심 8노드 근접도(N8) 34 (스냅샷 2026-12-10 기준)",
+    "src": null,
+    "n8": 34
+   }
+  },
+  "ONDS": {
+   "para": {
+    "status": "부분확인",
+    "why": "기술 변화: 드론·C-UAS·ULTRA ISR·Grasshopper·ESAD/LEEFI(GATE·Bron)·IonStrike/Dronebuster·지상로봇·성층권 + ONBERG 유럽 현지 C-UAS(§10·IR) · 산업 경제·유통 변화: 회사가 Systems-of-Systems·정밀타격 스택을 조립한다고 명시. Sentinel+SkyWeaver·폴란드 non-ITAR·독일 …",
+    "src": null,
+    "late": false,
+    "filled": 3
+   },
+   "secret": {
+    "status": "부분확인",
+    "why": "혼재(조건부 숨은 진실): DZYNE·GATE/Bron·ONBERG(51/49)·ESAD $56M(Bron·인수)·6/30 이후 수주 >$270M(IR 2026-10-07, 수주≠매출)은 IR과 맞음. ULTRA는 PoR 후보만(PoR 아님). X “수주≈가이던스 70%”는 SEC $525–550M과 불일치(미확인·점수 제외). 인수 주식은 M&A 대가(#70 제외). 6/30 이후 순수 …",
+    "src": "https://www.sec.gov/Archives/edgar/data/1646188/000119312526349288/onds-20260630.htm",
+    "claim": "부분확인",
+    "screen": "in"
+   },
+   "lead": {
+    "status": "0점",
+    "why": "리더 0점: 판뒤집기급 창업자가 아님 — FOUNDER 판정(부분확인) 있음. RULES.md 리더 규칙(판뒤집기 창업자만 점수). · Eric Brock 창업자·회장·CEO(회사 leadership 페이지). 지분·재임 성과 수치는 미확인 · 희석 감시: 잠재 희석증권·워런트 부채 $1,043,740천(분기보고서 2026-06-30)",
+    "src": "https://www.ondas.com/leadership",
+    "founder_st": "부분확인"
+   },
+   "ai": {
+    "status": "확인",
+    "why": "Iron Drone Raider: AI 탐지→요격 워크플로로 유럽 대형 공항 실전 배치·후속 multimillion 발주(IR 2025-11-17·2026-02-13, 선행 $16.8M) + Palantir Foundry(2025-03 IR/SEC)·AIP/SkyWeaver(2026-03 SEC)·Q2 Foundry 美4/5+$26.2M + 공식 YT …",
+    "src": "https://ir.ondas.com/all-sec-filings/content/0001193125-26-347973/onds-ex99_1.htm"
+   },
+   "network": {
+    "status": "부분확인",
+    "why": "핵심 8노드 근접도(N8) 34 (스냅샷 2026-12-10 기준)",
+    "src": null,
+    "n8": 34
+   }
+  },
+  "PDYN": {
+   "para": {
+    "status": "확인",
+    "why": "기술 변화: SwarmOS·무인기 군집 엣지 자율(10-Q·Ex.99.1) · 산업 경제·유통 변화: 육군 NGC2 시제 생태계 통합·Ivy Mass 목표 달성(Ex.99.1 2026-08-06). Anduril Lattice·Capstone 6 연동은 1차 URL 미확인 · 단계: 상장 · IL5 인증·연습 운용 단계",
+    "src": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526336621/pdyn-ex99_1.htm",
+    "late": false,
+    "filled": 3
+   },
+   "secret": {
+    "status": "불리",
+    "why": "욕먹을 만함(§9)",
+    "src": null,
+    "claim": "불리",
+    "screen": "in"
+   },
+   "lead": {
+    "status": "0점",
+    "why": "리더 0점: 판뒤집기급 창업자가 아님 — FOUNDER 판정(부분확인) 있음. RULES.md 리더 규칙(판뒤집기 창업자만 점수). · Ben Wolff 공동창업·CEO·이사(회사 페이지). 지분·재임 성과는 미확인",
+    "src": "https://www.palladyneai.com/about-palladyne-ai/ben-wolff/",
+    "founder_st": "부분확인"
+   },
+   "ai": {
+    "status": "확인",
+    "why": "SwarmOS를 육군 Next-Generation C2 시제 생태계에 3주 통합·Ivy Mass(Army Disruptive Applications) 목표 전부 달성(8-K Ex.99.1 2026-08-06). Anduril Lattice·Capstone 6 연동은 동일 서류에 1차 근거 없음→미기재",
+    "src": "https://www.sec.gov/Archives/edgar/data/1826681/000119312526336621/pdyn-ex99_1.htm"
+   },
+   "network": {
+    "status": "부분확인",
+    "why": "핵심 8노드 근접도(N8) 71 (스냅샷 2026-12-10 기준)",
+    "src": null,
+    "n8": 71
+   }
+  },
+  "RXRX": {
+   "para": {
+    "status": "확인",
+    "why": "기술 변화: AI·페노믹스 신약 탐색 플랫폼 + NVIDIA BioHive/BioNeMo(회사·NVIDIA) · 산업 경제·유통 변화: Tempus에 TxFM RNA 모델 라이선스·데이터 연장(2026-09) · 마진·점유 미확인 · 단계: 상장 · 임상·파트너 단계",
+    "src": null,
+    "late": false,
+    "filled": 3
+   },
+   "secret": {
+    "status": "not_computed",
+    "why": "비밀 스크린 보류 — 【분석 보류】바이오 관찰 · 비밀 스크린 미수행. NVIDIA BioNeMo·Tempus 제휴는 확인되나 기회 미산정 → 철학 분모 제외",
+    "src": "https://www.recursion.com/partners",
+    "claim": "미확인",
+    "screen": "hold"
+   },
+   "lead": {
+    "status": "0점",
+    "why": "리더 0점: 판뒤집기급 창업자가 아님 — FOUNDER 판정(부분확인) 있음. RULES.md 리더 규칙(판뒤집기 창업자만 점수). · DEF 14A(2026-04-30): Chris Gibson은 공동창업자이고 2013~2025년 CEO, 2026-01-01부터 이사회 Chair를 맡았다가 2026-06 이사회 사임. 후임 CEO는 Najat Khan(2026-01-01 취임). …",
+    "src": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000065/rxrx-20260430.htm",
+    "founder_st": "부분확인"
+   },
+   "ai": {
+    "status": "부분확인",
+    "why": "8-K 별첨(2026-08-05): 2분기 매출 $770만 · 순손실 $1.31억 · 현금 $5.568억(2025-12 $7.539억에서 감소) · 2026 현금 운영비 가이던스 $3.75억 미만(2024 대비 약 40% 절감). Roche·Sanofi 파트너 마일스톤 진행, 임상 후보 REC-4881·REC-1245. AI 플랫폼이 비용 효율을 높였다는 회사 서술은 있으나 AI 기여 …",
+    "src": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000097/exhibit991-q0226.htm"
+   },
+   "network": {
+    "status": "부분확인",
+    "why": "핵심 8노드 근접도(N8) 53 (스냅샷 2026-12-10 기준)",
+    "src": null,
+    "n8": 53
+   }
+  },
+  "SITM": {
+   "secret": {
+    "status": "not_computed",
+    "why": "비밀 스크린 보류 — 변곡 · 쉼 약(research) → 철학 분모 제외",
+    "src": "https://www.sitime.com/company/newsroom/press-release/sitime-reports-second-quarter-2026-financial-results",
+    "claim": "미확인",
+    "screen": "hold"
+   },
+   "network": {
+    "status": "부분확인",
+    "why": "핵심 8노드 근접도(N8) 34 (스냅샷 2026-12-10 기준)",
+    "src": null,
+    "n8": 34
+   }
+  }
+ }
+}

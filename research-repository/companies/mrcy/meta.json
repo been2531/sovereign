@@ -1,0 +1,13 @@
+{
+  "id": "mrcy",
+  "name": "Mercury Systems",
+  "ticker": "MRCY",
+  "layer": "방산전자·공장 SW",
+  "listed": true,
+  "seeded_from": [
+    "src/palantir_links.json",
+    "src/milestones.json",
+    "research/listed_vs_private_cuda_miss_2026-10-07.md"
+  ],
+  "notes": "data.js full node 없음 · palantir_links darkhorse"
+}

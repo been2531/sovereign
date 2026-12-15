@@ -1,0 +1,1306 @@
+{
+ "theme": "light",
+ "nodes": 191,
+ "photo": 13,
+ "logo": 110,
+ "badge": 41,
+ "none": 27,
+ "offcenter": [],
+ "file_offcenter": [],
+ "fallback": [
+  {
+   "id": "thielmacro",
+   "name": "Thiel Macro LLC",
+   "kind": "group",
+   "hub": true,
+   "cat": "thiel",
+   "grp": false,
+   "tk": "",
+   "vis": true,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    467.19276428222656,
+    247.88290405273438,
+    54.084197998046875
+   ],
+   "ic": null
+  },
+  {
+   "id": "paypalmafia",
+   "name": "PayPal Mafia",
+   "kind": "group",
+   "hub": true,
+   "cat": "thiel",
+   "grp": false,
+   "tk": "",
+   "vis": true,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    272.2348327636719,
+    247.88290405273438,
+    54.08416748046875
+   ],
+   "ic": null
+  },
+  {
+   "id": "atomic",
+   "name": "Atomic (Jack Abraham 스타트업 스튜디오)",
+   "kind": "group",
+   "hub": true,
+   "cat": "thiel",
+   "grp": false,
+   "tk": "",
+   "vis": true,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    294.4391326904297,
+    359.2130432128906,
+    54.084197998046875
+   ],
+   "ic": null
+  },
+  {
+   "id": "dudum",
+   "name": "Andrew Dudum",
+   "kind": "person",
+   "hub": true,
+   "cat": "thiel",
+   "grp": false,
+   "tk": "",
+   "vis": true,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    213.73133087158203,
+    474.89813232421875,
+    43.26734924316406
+   ],
+   "ic": null
+  },
+  {
+   "id": "politics",
+   "name": "정치 브랜치",
+   "kind": "group",
+   "hub": true,
+   "cat": "hub",
+   "grp": false,
+   "tk": "",
+   "vis": true,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    681.381591796875,
+    283.5224304199219,
+    54.084228515625
+   ],
+   "ic": null
+  },
+  {
+   "id": "a16zad",
+   "name": "a16z American Dynamism",
+   "kind": "group",
+   "hub": true,
+   "cat": "a16z",
+   "grp": false,
+   "tk": "",
+   "vis": true,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    746.9840087890625,
+    631.52734375,
+    54.084228515625
+   ],
+   "ic": null
+  },
+  {
+   "id": "pcast",
+   "name": "PCAST (대통령 과학기술자문위)",
+   "kind": "group",
+   "hub": true,
+   "cat": "hub",
+   "grp": false,
+   "tk": "",
+   "vis": true,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    757.2672729492188,
+    247.88290405273438,
+    54.084228515625
+   ],
+   "ic": null
+  },
+  {
+   "id": "e8vc",
+   "name": "8VC",
+   "kind": "group",
+   "hub": true,
+   "cat": "hub",
+   "grp": false,
+   "tk": "",
+   "vis": true,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    180.37857818603516,
+    420.7319641113281,
+    54.08418273925781
+   ],
+   "ic": null
+  },
+  {
+   "id": "armada",
+   "name": "Armada (Armada AI)",
+   "kind": "",
+   "hub": false,
+   "cat": "karp",
+   "grp": false,
+   "tk": "",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    565.0982360839844,
+    695.6693725585938,
+    49.52972412109375
+   ],
+   "ic": null
+  },
+  {
+   "id": "method",
+   "name": "Method Security",
+   "kind": "",
+   "hub": false,
+   "cat": "karp",
+   "grp": false,
+   "tk": "",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    296.2740936279297,
+    619.1663208007812,
+    48.504974365234375
+   ],
+   "ic": null
+  },
+  {
+   "id": "nominal",
+   "name": "Nominal",
+   "kind": "",
+   "hub": false,
+   "cat": "thiel",
+   "grp": false,
+   "tk": "",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    495.5765075683594,
+    441.1320037841797,
+    49.87127685546875
+   ],
+   "ic": null
+  },
+  {
+   "id": "erebor",
+   "name": "Erebor Bank",
+   "kind": "",
+   "hub": false,
+   "cat": "thiel",
+   "grp": false,
+   "tk": "",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    205.7895050048828,
+    367.1525421142578,
+    44.064361572265625
+   ],
+   "ic": null
+  },
+  {
+   "id": "hims",
+   "name": "Hims & Hers Health",
+   "kind": "",
+   "hub": false,
+   "cat": "thiel",
+   "grp": false,
+   "tk": "HIMS",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    290.63792419433594,
+    406.51988220214844,
+    43.381195068359375
+   ],
+   "ic": null
+  },
+  {
+   "id": "veri",
+   "name": "Veritone",
+   "kind": "",
+   "hub": false,
+   "cat": "karp",
+   "grp": false,
+   "tk": "VERI",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    570.8285827636719,
+    458.6399841308594,
+    46.04559326171875
+   ],
+   "ic": null
+  },
+  {
+   "id": "naut",
+   "name": "Nautilus Biotechnology",
+   "kind": "",
+   "hub": false,
+   "cat": "a16z",
+   "grp": false,
+   "tk": "NAUT",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    690.8419799804688,
+    670.636474609375,
+    42.2880859375
+   ],
+   "ic": null
+  },
+  {
+   "id": "rxrx",
+   "name": "Recursion Pharmaceuticals",
+   "kind": "",
+   "hub": false,
+   "cat": "bio",
+   "grp": false,
+   "tk": "RXRX",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    699.5382690429688,
+    395.2845764160156,
+    43.03955078125
+   ],
+   "ic": null
+  },
+  {
+   "id": "ibrx",
+   "name": "ImmunityBio",
+   "kind": "",
+   "hub": false,
+   "cat": "bio",
+   "grp": false,
+   "tk": "IBRX",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    720.0142822265625,
+    453.7063903808594,
+    37.57421875
+   ],
+   "ic": null
+  },
+  {
+   "id": "abcl",
+   "name": "AbCellera Biologics",
+   "kind": "",
+   "hub": false,
+   "cat": "bio",
+   "grp": false,
+   "tk": "ABCL",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    720.0228881835938,
+    583.8989562988281,
+    37.57421875
+   ],
+   "ic": null
+  },
+  {
+   "id": "inkt",
+   "name": "MiNK Therapeutics",
+   "kind": "",
+   "hub": false,
+   "cat": "bio",
+   "grp": false,
+   "tk": "INKT",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    776.7080383300781,
+    369.3143615722656,
+    38.94061279296875
+   ],
+   "ic": null
+  },
+  {
+   "id": "bfly",
+   "name": "Butterfly Network",
+   "kind": "",
+   "hub": false,
+   "cat": "bio",
+   "grp": false,
+   "tk": "BFLY",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    720.0228881835938,
+    535.0176086425781,
+    37.57421875
+   ],
+   "ic": null
+  },
+  {
+   "id": "satl",
+   "name": "Satellogic",
+   "kind": "",
+   "hub": false,
+   "cat": "karp",
+   "grp": false,
+   "tk": "SATL",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    349.6553649902344,
+    771.9059448242188,
+    36.54949951171875
+   ],
+   "ic": null
+  },
+  {
+   "id": "net",
+   "name": "Cloudflare",
+   "kind": "",
+   "hub": false,
+   "cat": "hub",
+   "grp": false,
+   "tk": "NET",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    911.3056335449219,
+    260.95384979248047,
+    36.54949951171875
+   ],
+   "ic": null
+  },
+  {
+   "id": "united",
+   "name": "United Airlines",
+   "kind": "",
+   "hub": false,
+   "cat": "musk",
+   "grp": false,
+   "tk": "UAL",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    1299.0181274414062,
+    376.56590270996094,
+    36.5494384765625
+   ],
+   "ic": null
+  },
+  {
+   "id": "joby",
+   "name": "Joby Aviation",
+   "kind": "",
+   "hub": false,
+   "cat": "huang",
+   "grp": false,
+   "tk": "JOBY",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    1123.1087036132812,
+    579.6362915039062,
+    39.0089111328125
+   ],
+   "ic": null
+  },
+  {
+   "id": "cohr",
+   "name": "Coherent",
+   "kind": "",
+   "hub": false,
+   "cat": "huang",
+   "grp": false,
+   "tk": "COHR",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    890.0495300292969,
+    676.7289428710938,
+    43.38128662109375
+   ],
+   "ic": null
+  },
+  {
+   "id": "genb",
+   "name": "Generate Biomedicines",
+   "kind": "",
+   "hub": false,
+   "cat": "huang",
+   "grp": false,
+   "tk": "GENB",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    1037.3131408691406,
+    432.9315490722656,
+    36.54949951171875
+   ],
+   "ic": null
+  },
+  {
+   "id": "plhub",
+   "name": "파트너",
+   "kind": "group",
+   "hub": true,
+   "cat": "pl",
+   "grp": true,
+   "tk": "",
+   "vis": true,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    427.6923522949219,
+    487.7426300048828,
+    56.93072509765625
+   ],
+   "ic": null
+  },
+  {
+   "id": "sathub_tesla",
+   "name": "Tesla",
+   "kind": "group",
+   "hub": true,
+   "cat": "tsl",
+   "grp": true,
+   "tk": "",
+   "vis": true,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    1230.4385986328125,
+    460.2680969238281,
+    56.930908203125
+   ],
+   "ic": null
+  },
+  {
+   "id": "sathub_spacex",
+   "name": "SpaceX",
+   "kind": "group",
+   "hub": true,
+   "cat": "spx",
+   "grp": true,
+   "tk": "",
+   "vis": true,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    839.4684143066406,
+    414.09580993652344,
+    56.93072509765625
+   ],
+   "ic": null
+  },
+  {
+   "id": "sathub_nvidia",
+   "name": "NVIDIA",
+   "kind": "group",
+   "hub": true,
+   "cat": "nvl",
+   "grp": true,
+   "tk": "",
+   "vis": true,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    820.9644470214844,
+    522.725830078125,
+    56.93072509765625
+   ],
+   "ic": null
+  },
+  {
+   "id": "plg_a",
+   "name": "상업·기술 파트너",
+   "kind": "group",
+   "hub": true,
+   "cat": "pl",
+   "grp": true,
+   "tk": "",
+   "vis": false,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "plg_b",
+   "name": "방산 프라임·프로그램 파트너",
+   "kind": "group",
+   "hub": true,
+   "cat": "pl",
+   "grp": true,
+   "tk": "",
+   "vis": false,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "plg_c",
+   "name": "고객(정부·민간)",
+   "kind": "group",
+   "hub": true,
+   "cat": "pl",
+   "grp": true,
+   "tk": "",
+   "vis": false,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "plg_d",
+   "name": "투자·SPAC·JV",
+   "kind": "group",
+   "hub": true,
+   "cat": "pl",
+   "grp": true,
+   "tk": "",
+   "vis": false,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "plg_e",
+   "name": "AIP/FedStart·SI 파트너",
+   "kind": "group",
+   "hub": true,
+   "cat": "pl",
+   "grp": true,
+   "tk": "",
+   "vis": false,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "plg_f",
+   "name": "해외",
+   "kind": "group",
+   "hub": true,
+   "cat": "pl",
+   "grp": true,
+   "tk": "",
+   "vis": false,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "plg_g",
+   "name": "경쟁·대립",
+   "kind": "group",
+   "hub": true,
+   "cat": "pl",
+   "grp": true,
+   "tk": "",
+   "vis": false,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl15",
+   "name": "Shield AI",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": true,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    832.4812622070312,
+    637.4104614257812,
+    36.2080078125
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl18",
+   "name": "Mercury Systems",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "MRCY",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl25",
+   "name": "The Nuclear Co.",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl26",
+   "name": "McCarthy",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl40",
+   "name": "Manifest",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl41",
+   "name": "Hyperscience",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl42",
+   "name": "KODE Labs",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl43",
+   "name": "Primer.ai",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl44",
+   "name": "Qdrant",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl45",
+   "name": "SpecterOps",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl46",
+   "name": "Abacus.AI",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl47",
+   "name": "Sparta Science",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl48",
+   "name": "CalypsoAI",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl49",
+   "name": "Meaning",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl50",
+   "name": "Virtualitics",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl51",
+   "name": "NCATS",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl53",
+   "name": "DL E&C",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "375500",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl54",
+   "name": "Kolon Benit",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "pl55",
+   "name": "Waiker",
+   "kind": "",
+   "hub": false,
+   "cat": "pl",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "teslag_a",
+   "name": "배터리·부품",
+   "kind": "group",
+   "hub": true,
+   "cat": "tsl",
+   "grp": true,
+   "tk": "",
+   "vis": false,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "teslag_b",
+   "name": "충전 개방",
+   "kind": "group",
+   "hub": true,
+   "cat": "tsl",
+   "grp": true,
+   "tk": "",
+   "vis": false,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "teslag_c",
+   "name": "차량 고객",
+   "kind": "group",
+   "hub": true,
+   "cat": "tsl",
+   "grp": true,
+   "tk": "",
+   "vis": false,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "spacexg_a",
+   "name": "주파수·통신",
+   "kind": "group",
+   "hub": true,
+   "cat": "spx",
+   "grp": true,
+   "tk": "",
+   "vis": false,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "spacexg_b",
+   "name": "발사 고객",
+   "kind": "group",
+   "hub": true,
+   "cat": "spx",
+   "grp": true,
+   "tk": "",
+   "vis": false,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "nvidiag_a",
+   "name": "시스템 파트너",
+   "kind": "group",
+   "hub": true,
+   "cat": "nvl",
+   "grp": true,
+   "tk": "",
+   "vis": false,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "nvidiag_b",
+   "name": "설계 파트너",
+   "kind": "group",
+   "hub": true,
+   "cat": "nvl",
+   "grp": true,
+   "tk": "",
+   "vis": false,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "nvidiag_c",
+   "name": "클라우드·고객",
+   "kind": "group",
+   "hub": true,
+   "cat": "nvl",
+   "grp": true,
+   "tk": "",
+   "vis": false,
+   "type": "none",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "sat_tesla_0",
+   "name": "CATL",
+   "kind": "",
+   "hub": false,
+   "cat": "tsl",
+   "grp": false,
+   "tk": "300750",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "sat_spacex_0",
+   "name": "EchoStar",
+   "kind": "",
+   "hub": false,
+   "cat": "spx",
+   "grp": false,
+   "tk": "SATS",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "sat_spacex_1",
+   "name": "Axiom Space",
+   "kind": "",
+   "hub": false,
+   "cat": "spx",
+   "grp": false,
+   "tk": "",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  },
+  {
+   "id": "sat_nvidia_2",
+   "name": "Meta",
+   "kind": "",
+   "hub": false,
+   "cat": "nvl",
+   "grp": false,
+   "tk": "META",
+   "vis": false,
+   "type": "badge",
+   "href": null,
+   "par": null,
+   "sc": [
+    0,
+    0,
+    0
+   ],
+   "ic": null
+  }
+ ],
+ "errors": [],
+ "unique_images": 122
+}

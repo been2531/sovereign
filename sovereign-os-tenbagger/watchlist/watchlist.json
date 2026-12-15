@@ -1,0 +1,648 @@
+{
+ "schema_version": 1,
+ "description": "현금 대기 명단. 새 확인이 나오면 entries의 필드를 현재값으로 고치고 history에 줄을 추가한다. history는 지우거나 덮어쓰지 않는다.",
+ "disclaimer": "리서치 우선순위이며 투자 권유가 아님. 최종 판단은 중현 님.",
+ "as_of": "2026-12-09",
+ "ranking_method": [
+  "사용자 기준 4가지(정책 방향, 대체 어려운 데이터와 적용, 팔란티어 연결의 공시 확인, 방산·드론·보안·병목)",
+  "5단계 첫 진입(30%) 문턱과의 거리 + 증자 위험",
+  "가격 상승은 점수에 넣지 않음. 연결은 8-K·계약 원문일 때만 인정"
+ ],
+ "entries": [
+  {
+   "ticker": "AVAV",
+   "name": "AeroVironment",
+   "rank": 1,
+   "section": "judged",
+   "origin": "기존",
+   "stage": "4단계 후반~5단계 초입",
+   "why_rank": "방산 필수, 드론·대드론·지향성 에너지 다중 플랫폼, 마진 반등이 숫자로 나옴. 팔란티어 연결 확인 못 함",
+   "trigger": "2027 회계연도 3분기(11~1월) 실적에서 분기 영업현금흐름 플러스 여부",
+   "trigger_date": "확인 못 함 (3월 초 예상)",
+   "trigger_date_confirmed": false,
+   "entry_30_condition": "분기 영업현금흐름 플러스 + 매출총이익률 27% 이상 유지 + 확정 수주잔고 $2.0B 이상 유지, 실적 직후 급등분이 식은 뒤",
+   "kill_condition": "확정 수주잔고 감소, 또는 영업현금흐름 마이너스가 두 분기 더 이어지며 증자·차입 증가",
+   "status": "대기",
+   "sources": [
+    {
+     "label": "AVAV IR 12/8",
+     "url": "https://aerovironmentinc.gcs-web.com/node/21631/pdf",
+     "verified": true
+    },
+    {
+     "label": "12/8 실적 콜",
+     "url": "https://www.benzinga.com/content/63980677/aerovironment-q2-2027-earnings-call-transcript",
+     "verified": true
+    }
+   ],
+   "first_added": "2026-12-09",
+   "last_checked": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "rank": 1,
+     "stage": "4단계 후반~5단계 초입",
+     "status": "대기",
+     "note": "최초 등록",
+     "doc": "watchlist/2026-12-09.md"
+    }
+   ],
+   "verdict_ref": "verdicts_20261209.json",
+   "verdict_20261209": "소액 30%"
+  },
+  {
+   "ticker": "BKSY",
+   "name": "BlackSky",
+   "rank": 2,
+   "section": "waiting",
+   "origin": "신규 발굴",
+   "stage": "4단계 후반~5단계 초입",
+   "why_rank": "직접 쌓는 위성 영상 데이터를 AI 서비스로 정부·국방에 판매. 팔란티어 연결 확인 못 함. PL과 중복 노출",
+   "trigger": "4분기·연간 실적(10-K)에서 연간 영업현금흐름 플러스 전환 확인",
+   "trigger_date": "확인 못 함 (3월 예상)",
+   "trigger_date_confirmed": false,
+   "entry_30_condition": "연간 영업현금흐름 플러스 확인 + 수주잔고 $355.0M 이상 + 매출원가 비율 25% 이하 유지 + 생존용 증자 없음",
+   "kill_condition": "유상증자·ATM으로 운영자금 조달, Gen-3 지연으로 매출 둔화, 차입 약정 문제",
+   "status": "대기",
+   "sources": [
+    {
+     "label": "BKSY IR 11/5",
+     "url": "https://ir.blacksky.com/news-events/press-releases/news-details/2026/BlackSky-Reports-Third-Quarter-2026-Results/default.aspx",
+     "verified": true
+    },
+    {
+     "label": "BKSY 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000161/bksy-20260930.htm",
+     "verified": true
+    }
+   ],
+   "first_added": "2026-12-09",
+   "last_checked": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "rank": 2,
+     "stage": "4단계 후반~5단계 초입",
+     "status": "대기",
+     "note": "최초 등록",
+     "doc": "watchlist/2026-12-09.md"
+    }
+   ],
+   "verdict_ref": "verdicts_20261209.json",
+   "verdict_20261209": "대기"
+  },
+  {
+   "ticker": "RBRK",
+   "name": "Rubrik",
+   "rank": 3,
+   "section": "judged",
+   "origin": "기존",
+   "stage": "4단계 후반~5단계 초입",
+   "why_rank": "보안·데이터 보호, 현금 도는 4~5단계. 방산·팔란티어 직접 연결 확인 못 함",
+   "trigger": "4분기(1/31 결산) 실적에서 구독 ARR 가이던스 $1.900B 달성 여부",
+   "trigger_date": "확인 못 함 (3월 예상)",
+   "trigger_date_confirmed": false,
+   "entry_30_condition": "구독 ARR $1.900B 이상 확정 + 영업현금흐름 플러스 유지 + GAAP 매출총이익률 78.9% 아래로 더 안 내려감",
+   "kill_condition": "ARR이 가이던스 미달, 또는 GAAP 매출총이익률 두 분기 연속 하락",
+   "status": "대기",
+   "sources": [
+    {
+     "label": "RBRK IR 11/30",
+     "url": "https://ir.rubrik.com/news-events/press-releases/news-details/2026/Rubrik-Reports-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx",
+     "verified": true
+    },
+    {
+     "label": "RBRK 발표자료",
+     "url": "https://s203.q4cdn.com/667520861/files/doc_financials/2027/q3/RBRK-Q3-FY27-Investor-Presentation-FINAL.pdf",
+     "verified": true
+    }
+   ],
+   "first_added": "2026-12-09",
+   "last_checked": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "rank": 3,
+     "stage": "4단계 후반~5단계 초입",
+     "status": "대기",
+     "note": "최초 등록",
+     "doc": "watchlist/2026-12-09.md"
+    }
+   ],
+   "verdict_ref": "verdicts_20261209.json",
+   "verdict_20261209": "본진 70%"
+  },
+  {
+   "ticker": "S",
+   "name": "SentinelOne",
+   "rank": 4,
+   "section": "judged",
+   "origin": "기존",
+   "stage": "4단계 후반",
+   "why_rank": "보안 필수, 현금은 돌지만 선두 옆 후발이라 해자 확인 필요. 저장소의 '5 완성'은 보수적으로 낮춤",
+   "trigger": "4분기(1/31 결산) 실적에서 ARR 증가율·잉여현금흐름·GAAP 매출총이익률 확인",
+   "trigger_date": "확인 못 함 (3월 예상)",
+   "trigger_date_confirmed": false,
+   "entry_30_condition": "가격이 전환가 $31 근처 + ARR 증가율 20% 안팎 유지 + 잉여현금흐름 플러스 유지 + GAAP 매출총이익률 72.6% 아래로 안 내려감 (대기 현금 30만 원 규칙 유지)",
+   "kill_condition": "GAAP 매출총이익률 하락이 이어지고 ARR 증가율이 두 분기 연속 둔화",
+   "status": "대기",
+   "sources": [
+    {
+     "label": "S 보도자료 12/3",
+     "url": "https://www.businesswire.com/news/home/20261203542710/en/SentinelOne-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results",
+     "verified": true
+    },
+    {
+     "label": "S 실적 발표자료(8-K)",
+     "url": "https://cdn.yahoofinance.com/prod/sec-filings/0001583708/000158370826000062/sq3fy27earningspresentat.htm",
+     "verified": true
+    }
+   ],
+   "first_added": "2026-12-09",
+   "last_checked": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "rank": 4,
+     "stage": "4단계 후반",
+     "status": "대기",
+     "note": "최초 등록",
+     "doc": "watchlist/2026-12-09.md"
+    }
+   ],
+   "verdict_ref": "verdicts_20261209.json",
+   "verdict_20261209": "본진 70%"
+  },
+  {
+   "ticker": "KTOS",
+   "name": "Kratos",
+   "rank": 5,
+   "section": "judged",
+   "origin": "기존",
+   "stage": "4단계 초입",
+   "why_rank": "방산 필수, 무인기·우주·극초음속 다중 플랫폼. 영업현금흐름 아직 마이너스. 팔란티어 연결 확인 못 함",
+   "trigger": "4분기·연간 실적에서 분기 영업현금흐름 플러스 여부",
+   "trigger_date": "확인 못 함 (2월 말 예상)",
+   "trigger_date_confirmed": false,
+   "entry_30_condition": "분기 영업현금흐름 플러스 + 수주잔고 $2.650B 이상 + 자체 성장 3분기 수준(+23.2%) 유지",
+   "kill_condition": "영업현금흐름 마이너스가 세 분기 이어지는데 증자로 메움",
+   "status": "대기",
+   "sources": [
+    {
+     "label": "KTOS IR 11/5",
+     "url": "https://www.kratosdefense.com/newsroom/kratos-reports-third-quarter-2026-financial-results",
+     "verified": true
+    },
+    {
+     "label": "KTOS 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000088/ktos-20260927.htm",
+     "verified": true
+    }
+   ],
+   "first_added": "2026-12-09",
+   "last_checked": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "rank": 5,
+     "stage": "4단계 초입",
+     "status": "대기",
+     "note": "최초 등록",
+     "doc": "watchlist/2026-12-09.md"
+    }
+   ],
+   "verdict_ref": "verdicts_20261209.json",
+   "verdict_20261209": "소액 30%"
+  },
+  {
+   "ticker": "PDYN",
+   "name": "Palladyne AI",
+   "rank": 6,
+   "section": "waiting",
+   "origin": "기존",
+   "stage": "3단계 후반~4단계 초입",
+   "why_rank": "자율·군집 정책 방향, Anduril Lattice 연동(회사 발표). 현금 소진 속도 빠름. 팔란티어 연결 확인 못 함",
+   "trigger": "4분기·연간 실적에서 수주잔고 $18.7M 초과 여부와 현금 상태",
+   "trigger_date": "확인 못 함 (3월 예상)",
+   "trigger_date_confirmed": false,
+   "entry_30_condition": "수주잔고가 $18.7M 위로 두 번 연속 공시 + 증자 없이 현금이 버틴다는 확인",
+   "kill_condition": "12개월 안 ATM·공모 증자(생존용 희석), 확정 잔고 감소",
+   "status": "대기",
+   "sources": [
+    {
+     "label": "PDYN IR 11/10",
+     "url": "https://investor.palladyneai.com/news-releases/news-release-details/palladyne-ai-reports-record-third-quarter-2026-results/",
+     "verified": true
+    }
+   ],
+   "first_added": "2026-12-09",
+   "last_checked": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "rank": 6,
+     "stage": "3단계 후반~4단계 초입",
+     "status": "대기",
+     "note": "최초 등록",
+     "doc": "watchlist/2026-12-09.md"
+    }
+   ],
+   "verdict_ref": "verdicts_20261209.json",
+   "verdict_20261209": "대기"
+  },
+  {
+   "ticker": "RKLB",
+   "name": "Rocket Lab",
+   "rank": 7,
+   "section": "judged",
+   "origin": "기존",
+   "stage": "4단계 후반 (5단계 초입 신호)",
+   "why_rank": "우주 기반 방어 수요, 수주 급증. 인수·희석·Neutron 위험으로 7위",
+   "trigger": "4분기 실적에서 영업현금흐름 플러스 재확인",
+   "trigger_date": "확인 못 함 (2월 말~3월 초 예상)",
+   "trigger_date_confirmed": false,
+   "entry_30_condition": "영업현금흐름 플러스 한 번 더 + 수주잔고 $3.57B 이상 + 증자가 인수용으로만 쓰였다는 확인",
+   "kill_condition": "Neutron 추가 연기와 영업현금흐름 마이너스 복귀가 겹침",
+   "status": "대기",
+   "sources": [
+    {
+     "label": "RKLB IR 11/9",
+     "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-third-quarter-2026-financial-results-posts",
+     "verified": true
+    }
+   ],
+   "first_added": "2026-12-09",
+   "last_checked": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "rank": 7,
+     "stage": "4단계 후반 (5단계 초입 신호)",
+     "status": "대기",
+     "note": "최초 등록",
+     "doc": "watchlist/2026-12-09.md"
+    }
+   ],
+   "verdict_ref": "verdicts_20261209.json",
+   "verdict_20261209": "소액 30%"
+  },
+  {
+   "ticker": "UMAC",
+   "name": "Unusual Machines",
+   "rank": 8,
+   "section": "waiting",
+   "origin": "기존",
+   "stage": "3단계 후반",
+   "why_rank": "비중국 드론 부품 병목. 4단계 증거(반복 수주) 아직 없음",
+   "trigger": "4분기 실적에서 매출 재증가와 영업현금흐름 개선",
+   "trigger_date": "확인 못 함 (TipRanks 추정 4/1, 미확정)",
+   "trigger_date_confirmed": false,
+   "entry_30_condition": "매출이 $13.9M 위로 다시 증가 + 매출총이익률 35% 이상 + 영업현금흐름 마이너스 폭 축소",
+   "kill_condition": "매출 감소가 이어지고 재고만 쌓임, 투자 평가손실 확대",
+   "status": "대기",
+   "sources": [
+    {
+     "label": "UMAC 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1956955/000168316826008349/umac_i10q-093026.htm",
+     "verified": true
+    },
+    {
+     "label": "UMAC 주주서한 11/5",
+     "url": "https://www.nasdaq.com/press-release/unusual-machines-third-quarter-2026-shareholder-letter-2026-11-05",
+     "verified": true
+    }
+   ],
+   "first_added": "2026-12-09",
+   "last_checked": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "rank": 8,
+     "stage": "3단계 후반",
+     "status": "대기",
+     "note": "최초 등록",
+     "doc": "watchlist/2026-12-09.md"
+    }
+   ],
+   "verdict_ref": "verdicts_20261209.json",
+   "verdict_20261209": "대기"
+  },
+  {
+   "ticker": "AMPX",
+   "name": "Amprius",
+   "rank": 9,
+   "section": "waiting",
+   "origin": "신규 발굴",
+   "stage": "3단계 후반",
+   "why_rank": "비중국 드론 배터리 병목에 정확히 해당. 현금이 얇아 증자 위험",
+   "trigger": "4분기 실적에서 영업현금흐름·현금 잔액·국방부 계약 배정액",
+   "trigger_date": "확인 못 함 (3월 예상)",
+   "trigger_date_confirmed": false,
+   "entry_30_condition": "분기 영업현금흐름 플러스 전환, 또는 증자 없이 현금 유지 + 매출총이익률 27% 이상 + 국방부 계약 배정액 증가",
+   "kill_condition": "현금이 빠르게 줄면서 증자(생존용 희석)",
+   "status": "대기",
+   "sources": [
+    {
+     "label": "AMPX IR 11/10",
+     "url": "https://ir.amprius.com/news-events/press-releases/detail/177/amprius-technologies-reports-third-quarter-2026-financial-results-and-recent-business-highlights",
+     "verified": true
+    },
+    {
+     "label": "AMPX 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm",
+     "verified": true
+    }
+   ],
+   "first_added": "2026-12-09",
+   "last_checked": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "rank": 9,
+     "stage": "3단계 후반",
+     "status": "대기",
+     "note": "최초 등록",
+     "doc": "watchlist/2026-12-09.md"
+    }
+   ],
+   "verdict_ref": "verdicts_20261209.json",
+   "verdict_20261209": "대기"
+  },
+  {
+   "ticker": "EROC",
+   "name": "ERock",
+   "rank": 10,
+   "section": "waiting",
+   "origin": "기존",
+   "stage": "1~3단계",
+   "why_rank": "데이터센터 전력 병목이지만 증명이 가장 적음. 미국 정부 계약 없음",
+   "trigger": "10-K에서 내부통제 미비점 해소와 분기 영업현금흐름",
+   "trigger_date": "확인 못 함 (3월 예상)",
+   "trigger_date_confirmed": false,
+   "entry_30_condition": "내부통제 미비점 해소 확인 + 분기 영업현금흐름 플러스 + 수주잔고가 매출로 바뀌는 흐름",
+   "kill_condition": "미비점이 계속되는데 증자, 또는 1~2개 고객 편중 확인",
+   "status": "관찰",
+   "sources": [
+    {
+     "label": "EROC IR",
+     "url": "https://ir.erock.com/news-events/press-releases/detail/139/erock-reports-third-quarter-2026-results",
+     "verified": true
+    },
+    {
+     "label": "EROC 10-Q",
+     "url": "https://ir.erock.com/sec-filings/all-sec-filings/content/0001193125-26-458698/eroc-20260930.htm",
+     "verified": true
+    }
+   ],
+   "first_added": "2026-12-09",
+   "last_checked": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "rank": 10,
+     "stage": "1~3단계",
+     "status": "관찰",
+     "note": "최초 등록",
+     "doc": "watchlist/2026-12-09.md"
+    }
+   ],
+   "verdict_ref": "verdicts_20261209.json",
+   "verdict_20261209": "대기"
+  },
+  {
+   "ticker": "FLY",
+   "name": "Firefly Aerospace",
+   "rank": 11,
+   "section": "waiting",
+   "origin": "신규 발굴",
+   "stage": "4단계 후반",
+   "why_rank": "3분기 매출 $110.7M(+259.6%)·수주잔고 $1.674B(+23.9%). 골든돔 요격·발사체. 다만 9개월 영업현금 −$213.8M",
+   "trigger": "분기 영업현금흐름 플러스 또는 적자 폭 축소 + 잔고 $1.67B 유지",
+   "trigger_date": "확인 못 함 (3월 예상)",
+   "trigger_date_confirmed": false,
+   "entry_30_condition": "분기 영업현금흐름 플러스 + 잔고 $1.674B 이상 + 증자가 인수(SciTec) 목적일 때만",
+   "kill_condition": "영업현금흐름 적자가 두 분기 더 커지며 생존용 증자",
+   "status": "대기",
+   "sources": [
+    {
+     "label": "FLY 10-Q 2026-09-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1860160/000186016026000031/fly-20260930.htm",
+     "verified": true
+    }
+   ],
+   "first_added": "2026-12-09",
+   "last_checked": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "rank": 11,
+     "stage": "4단계 후반",
+     "status": "대기",
+     "note": "미검토 → 재무 원문 확인 후 대기로 편입 (3Q +259.6%, 9M OCF −$213.8M, 희석 +17.2%)",
+     "doc": "unified_rescreen_20261209.md"
+    }
+   ],
+   "verdict_ref": "verdicts_20261209.json",
+   "verdict_20261209": "대기"
+  }
+ ],
+ "held": [
+  {
+   "ticker": "PL",
+   "name": "Planet Labs",
+   "rank": null,
+   "section": "held",
+   "origin": "보유",
+   "stage": "4단계 후반",
+   "why_rank": "위성 데이터 보유, 저장소 기록의 ATM 잔여 $1.38B는 재확인 못 함",
+   "trigger": "3분기(8/1~10/31) 실적",
+   "trigger_date": "2026-12-10 장 마감 후 (확인: 회사 공지)",
+   "trigger_date_confirmed": false,
+   "entry_30_condition": "수주잔고 $814.9M 이상 + 잉여현금흐름 플러스 + ATM 추가 사용 없음",
+   "kill_condition": "ATM 대규모 사용으로 생존용 희석이 커짐",
+   "status": "보유 중",
+   "sources": [
+    {
+     "label": "PL 실적일 공지",
+     "url": "https://www.businesswire.com/news/home/20261110333526/en/Planet-to-Announce-Fiscal-Third-Quarter-2027-Results-on-Thursday-December-10-2026",
+     "verified": true
+    },
+    {
+     "label": "PL 8-K 9/3",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526381874/pl-ex99_1.htm",
+     "verified": true
+    }
+   ],
+   "first_added": "2026-12-09",
+   "last_checked": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "rank": null,
+     "stage": "4단계 후반",
+     "status": "보유 중",
+     "note": "최초 등록",
+     "doc": "watchlist/2026-12-09.md"
+    }
+   ],
+   "verdict_ref": "verdicts_20261209.json",
+   "verdict_20261209": "소액 30%"
+  },
+  {
+   "ticker": "ONDS",
+   "name": "Ondas",
+   "rank": null,
+   "section": "held",
+   "origin": "보유",
+   "stage": "4단계 (소액 30% 상한)",
+   "why_rank": "팔란티어 연결 확인(8-K, Regna AI). 9개월 영업현금흐름 −$278.0M",
+   "trigger": "10-K에서 영업현금흐름 전환과 조정 매출총이익률 회복",
+   "trigger_date": "확인 못 함 (2~3월 예상)",
+   "trigger_date_confirmed": false,
+   "entry_30_condition": "영업현금흐름 플러스 전환 전까지 70% 금지. 전환과 조정 매출총이익률 회복 확인 후 재검토",
+   "kill_condition": "영업현금흐름 적자가 이어지는데 추가 증자",
+   "status": "보유 중",
+   "sources": [
+    {
+     "label": "ONDS IR 11/12",
+     "url": "https://ir.ondas.com/press-releases/detail/341/ondas-posts-record-q3-2026-revenue-of-167-5-million-on",
+     "verified": true
+    },
+    {
+     "label": "ONDS 10-Q",
+     "url": "https://ir.ondas.com/quarterly-reports/content/0001193125-26-458517/onds-20260930.htm",
+     "verified": true
+    },
+    {
+     "label": "ONDS 8-K 3/12 (팔란티어)",
+     "url": "https://ir.ondas.com/all-sec-filings/content/0001213900-26-026689/0001213900-26-026689.pdf",
+     "verified": true
+    }
+   ],
+   "first_added": "2026-12-09",
+   "last_checked": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "rank": null,
+     "stage": "4단계 (소액 30% 상한)",
+     "status": "보유 중",
+     "note": "최초 등록",
+     "doc": "watchlist/2026-12-09.md"
+    }
+   ],
+   "verdict_ref": "verdicts_20261209.json",
+   "verdict_20261209": "소액 30%"
+  },
+  {
+   "ticker": "OUST",
+   "name": "Ouster",
+   "rank": null,
+   "section": "held",
+   "origin": "보유",
+   "stage": "3단계 끝~4단계 초입 (소액 30%)",
+   "why_rank": "12/9 원문 대조로 하드 컷 철회, 30% 정정",
+   "trigger": "10-K에서 영업현금흐름과 고객 편중",
+   "trigger_date": "확인 못 함 (2~3월 예상)",
+   "trigger_date_confirmed": false,
+   "entry_30_condition": "영업현금흐름 플러스 전환 + 고객 편중 확인. 70% 금지",
+   "kill_condition": "증자 재개(ATM 소진, 잔여 0)",
+   "status": "보유 중",
+   "sources": [
+    {
+     "label": "OUST 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/oust-20260930.htm",
+     "verified": true
+    }
+   ],
+   "first_added": "2026-12-09",
+   "last_checked": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "rank": null,
+     "stage": "3단계 끝~4단계 초입 (소액 30%)",
+     "status": "보유 중",
+     "note": "최초 등록",
+     "doc": "watchlist/2026-12-09.md"
+    }
+   ],
+   "verdict_ref": "verdicts_20261209.json",
+   "verdict_20261209": "소액 30%"
+  }
+ ],
+ "above_bar_not_waiting": [
+  {
+   "ticker": "POWL",
+   "note": "FY26 영업현금흐름 $433.7M, 수주잔고 $2.7B(+96%), 4분기 매출총이익률 34.9% (확인)",
+   "source": "https://powellindustriesinc.gcs-web.com/news-releases/news-release-details/powell-industries-announces-fourth-quarter-and-full-year-1"
+  },
+  {
+   "ticker": "저장소 기록",
+   "note": "TER VRT ISRG ANET HPSP 리노공업 HD현대일렉트릭 산일전기 등은 five_stage_final_verdict_20261209.md 기준, 이번에 재확인 안 함"
+  }
+ ],
+ "excluded_reviewed": [
+  {
+   "ticker": "BBAI",
+   "date": "2026-12-09",
+   "reason": "매출총이익률 31.2%, 9개월 영업현금흐름 −$49.8M, 확정 잔고 $76.5M뿐",
+   "source": "https://ir.bigbear.ai/news-events/press-releases/detail/150/bigbear-ai-announces-third-quarter-2026-results-and-raises"
+  },
+  {
+   "ticker": "VOYG",
+   "date": "2026-12-09",
+   "reason": "9개월 영업현금흐름 −$113.7M, 잔고 $742.1M 중 $347M이 Astrobotic 인수분",
+   "source": "https://voyagertechnologies.com/press-releases/voyager-reports-record-third-quarter-2026-revenue-bookings-and-backlog/"
+  },
+  {
+   "ticker": "RCAT",
+   "date": "2026-12-09",
+   "reason": "올해 매출 목표 철회, Gauntlet II 결과가 기대 매출에서 빠짐",
+   "source": "https://ir.redcatholdings.com/news-events/press-releases/detail/249/red-cat-reports-q3-2026-revenue-growth-of-22-yy-ytd-q3-2026-revenue-growth-of-227-yy-announced-public-purchase-to-acquire-steyr-motors-ag-and-advancement-to-dow-swarm-forge-crucible-4"
+  },
+  {
+   "ticker": "DPRO",
+   "date": "2026-12-09",
+   "reason": "3분기 매출 $2.05M(−5%), 매출총이익률 6.3%, 수주 미공시",
+   "source": "https://draganfly.com/press-release/draganfly-announces-third-quarter-results/"
+  },
+  {
+   "ticker": "LHX",
+   "date": "2026-12-09",
+   "reason": "TITAN 파트너로 확인되나 대형 성숙 프라임이라 5단계 대상 아님",
+   "source": "https://investors.palantir.com/news-details/2026/Palantir-to-Deliver-Eight-TITAN-Systems-to-the-U-S--Army"
+  }
+ ],
+ "rank_log": [
+  {
+   "date": "2026-12-09",
+   "order": [
+    "AVAV",
+    "BKSY",
+    "RBRK",
+    "S",
+    "KTOS",
+    "PDYN",
+    "RKLB",
+    "UMAC",
+    "AMPX",
+    "EROC"
+   ],
+   "doc": "watchlist/2026-12-09.md"
+  }
+ ],
+ "unified_rescreen": {
+  "doc": "unified_rescreen_20261209.md",
+  "verdicts": "verdicts_20261209.json",
+  "total_screened": 11663,
+  "judged": 107,
+  "distribution": {
+   "진본 70%": 16,
+   "소액 선점 30%": 14,
+   "대기": 11,
+   "관찰": 38,
+   "제외": 28
+  }
+ }
+}

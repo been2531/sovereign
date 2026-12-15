@@ -1,0 +1,264 @@
+{
+ "ASML": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 1,
+  "market_share_pct": 100,
+  "sole_source": true,
+  "source": "EUV sole producer, ~100% EUV share: https://maxbuffett.com/research/asml/ ; https://ryansaxe.github.io/the-nightly-build/library/the-ledger/asml.html ; c3 NOT flipped, unknown maintained 2026-12-13: ASML Q3-2026 PR (2026-10-14) planned 2027/2028 supply will not fully meet customer demand despite +30% Low-NA EUV capacity in 2027, investigating beyond +30% for 2028: https://investor.asml.com/static-files/1b28fd8d-b513-476a-85a3-58f046d8a1df ; order-to-delivery lead time reported 12-18mo range (straddles 18mo threshold, secondary): https://siliconanalysts.com/analysis/asml-euv-shipments-60-units-2026-memory-demand ; approx 18mo claim: https://www.techtimes.com/articles/329442/20261023/intel-cto-euv-tool-shortage-caps-ai-chip-supply-growth-roughly-double.htm ; strict criterion per user decision 2026-12-13: 12-18mo range straddling 18mo threshold is not a pass, c3 unknown maintained, qualitative planned-supply<demand not converted to numeric leg"
+ },
+ "NVDA": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 70,
+  "downstream_locked": true,
+  "source": "AI chip share ~70% (TrendForce est. via) https://pcnmobile.com/ai-chip-market-share-by-company-a-deep-dive-into-2025s-top-players/ ; CUDA developer/framework lock-in https://www.readsignal.io/article/nvidia-cuda-lock-in-moat"
+ },
+ "CDNS": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 3,
+  "market_share_pct": 30,
+  "source": "EDA 3-player oligopoly SNPS ~32/CDNS ~30/Siemens ~15 (2024, EC analysis via) https://statpit.com/chip-verification-industry-statistics/"
+ },
+ "ISRG": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 60,
+  "downstream_locked": true,
+  "source": "60-70% global installed base, ~80% soft-tissue (lower bound 60 used): https://reader.moneyweek.com/2026/05/08/companies-177/pugpig_index.html ; installed base 11,106 da Vinci end-2025 https://longbridge.com/en/news/307289328"
+ },
+ "SPCX": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 83,
+  "downstream_locked": true,
+  "source": "Falcon 83% of payload mass to orbit 2025 (GCAT calc): https://fourweekmba.com/ai-musk-says-falcon-lifts-85-of-payload-2026-data-show-75/ ; only US vehicle certified for NASA ISS crew https://spacexchart.com/falcon-dragon"
+ },
+ "TER": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 2,
+  "market_share_pct": 30,
+  "source": "ATE duopoly Advantest ~50/Teradyne ~30, combined ~80%: https://www.ainvest.com/news/teradyne-ai-test-equipment-real-engineering-priced-assumptions-2609/"
+ },
+ "GEV": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 3,
+  "capacity_lead_months": 60,
+  "source": "Gas turbine lead times ~5-6y (Wood Mackenzie/BNEF via), backlog+slots 122GW Q3 2026, slots to 2032: https://bendersonmedia.com/gas-turbine-shortage-ai-data-center-power-cost/ ; https://www.nashvance.com/companies/gev/"
+ },
+ "MP": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 1,
+  "capacity_lead_months": 36,
+  "downstream_locked": true,
+  "source": "Only operating US rare-earth mine/processing (scope=US, global alt=China): https://www.mining.com/mp-materials-posts-surprise-adjusted-profit/ ; DoD 100% offtake of 10X magnets 10y, commissioning 2028 https://www.nasdaq.com/articles/dod-invests-us-400-million-rare-earth-firm-mp-materials"
+ },
+ "POWL": {
+  "as_of": "2026-12-13",
+  "capacity_lead_months": 21,
+  "source": "Custom MV switchgear slot 90-100+ weeks (~21mo, lower bound): https://energy-solutions.co/supply-chain/ai-data-centers/data-center-switchgear-and-transformer-reservations ; backlog $2.70B +96% YoY same source"
+ },
+ "ANET": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 19.2,
+  "source": "DC ethernet switch share 19.2% Q3 2025 (IDC via) - below 40% threshold, negative evidence: https://cio.economictimes.indiatimes.com/news/strategy-and-management/nvidia-emerges-as-challenger-to-cisco-arista-in-ethernet-switch-market-in-3q25-idc/125944400?utm_source=top_news&utm_medium=sectionListing"
+ },
+ "LSCC": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 7,
+  "source": "FPGA share ~7% vs AMD ~51/Intel ~29 (Gartner via) - below threshold: https://pcbsync.com/fpga-comparison-intel-vs-xilinx-vs-amd/"
+ },
+ "ONTO": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 2.6,
+  "source": "Process-control share 2.6% 2025 (CSET/TechInsights via), KLA 56.8% - below threshold: https://chipsupplychain.org/metrology-and-inspection/"
+ },
+ "PANW": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 28.4,
+  "source": "Network security share 28.4% 2024 leader (Omdia via) - below 40% threshold: https://ayondo.com/en/bwr/US87874R1005/techtarget/network-security-market-grows-51-year-over-year-in-q4-2024-omdia-reports-20250326705945r1"
+ },
+ "MPWR": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 4,
+  "source": "Power semiconductor share ~4% (2022) - below threshold, stale: https://www.trefis.com/data/companies/MPWR"
+ },
+ "PLTR": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 10,
+  "source": "Negative: Analytics/BI leader Salesforce 13.2% 2025, PLTR rank10 (share<13.2, exact undisclosed); >=10 named rival groups (MSFT/SNOW/GOOGL/AMZN/Salesforce/Databricks/SAP/IBM/C3/Anduril): https://www.appsruntheworld.com/top-10-analytics-and-bi-software-vendors-and-market-forecast/ ; https://corpdigest.com/company/palantir/competitive-strategy"
+ },
+ "ATEN": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 11,
+  "source": "ADC share ~11% (F5 34-42% leader, Citrix #2, ATEN #3 2025 Dell'Oro via), below 40% - negative: https://www.verifiedmarketresearch.com/blog/leading-application-delivery-controllers/ ; https://cdn.sanity.io/media-libraries/mlg6Zwp8Ejtd/files/containers/3C2GQpFxTGWXlZjRKqzaeqWdPMb/2025-delloro-market-share-leader-award-companion.pdf"
+ },
+ "MTSI": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 10,
+  "source": "Negative: >=10 named competitors in 10-K summary (ADI/AVGO/CRDO/MRVL/MXL/MCHP/NXP/SEMTECH/SWKS/Sumitomo), data-center share <5%: https://go-intrinsic.com/summaries/MTSI ; https://api.finexus.net/api/news/earnings/124325/html"
+ },
+ "CDP": {
+  "as_of": "2026-12-13",
+  "source": "No market-share/supplier-count found; Defense/IT 93% NOI, Fort Meade/BW 45% NOI, US gov 35.4% ARR (customer dependence, opposite direction, not c2), WALT ~5y, occupancy ~94-96%: https://www.loopnet.com/company/copt-defense-properties/bpjk2pcl/ ; https://investors.copt.com/financial-information/sec-filings/content/0000860546-25-000008/0000860546-25-000008.pdf"
+ },
+ "OUST": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 5.38,
+  "source": "Global lidar share 5.38% 2025 (Hexagon 15.08/Hesai 13.74/RoboSense 8.81), below 40% - negative: https://www.gminsights.com/industry-analysis/lidar-light-detection-and-ranging-market"
+ },
+ "STDN": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 3,
+  "source": "US TRISO: STDN+BWXT+TRISO-X(X-energy)+Framatome(JV partner) =3 independent suppliers; Framatome JV partner excluded per user decision 2026-12-13 (conservative criteria); market scope narrow = US TRISO; TRISO-X fab early 2028, commercial HALEU cascades 2029: https://valueaddvc.com/blog/standard-nuclear-company-deep-dive ; https://www.druckfin.com/en/articles/standard-nuclear-deep-dive-the-picks-and-shovels-of-the-advanced-nuclear-renaiss-20260716 ; https://energy-solutions.co/supply-chain/nuclear/haleu-project-delivery-evidence"
+ },
+ "PDYN": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 6,
+  "source": "Negative: >=6 platform-agnostic autonomy vendors (Shield AI/Anduril/PDYN/Auterion/ModalAI/Carmenta) plus primes/OEMs named in 10-Q; sub-scale, no share found: https://droneintelligence.ai/intelligence/platform-agnostic-autonomy-software ; https://app.edgar.tools/filing/1826681/0001193125-26-454426/pdyn-20260930.htm"
+ },
+ "PL": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 19.2,
+  "source": "Continuous landmass imaging share 19.2% segment est. (16.8% agri/env segment; overall commercial EO fragmented, leader single-digit 7.5%) below 40% - negative; 60% claim from speculative guide rejected: https://www.verifiedmarketresearch.com/blog/top-satellite-data-services-unlocking-power-of-realtime-earth-data/ ; https://www.gminsights.com/industry-analysis/commercial-earth-observation-satellite-market"
+ },
+ "RXRX": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 2.7,
+  "source": "AI scientific discovery: RXRX+Insilico combined ~2.7% 2025 (upper bound for RXRX alone; Alphabet 11.5 leader), below 40% - negative: https://globenewswire.ca/news-release/2026/11/25/3410333/0/en/alphabet-nvidia-microsoft-and-aws-lead-the-ai-for-scientific-discovery-market-as-it-grows-to-usd-34-78-billion-by-2035.html"
+ },
+ "BFLY": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 1,
+  "source": "Handheld ultrasound share ~1% (top5 GE/Philips/Siemens/Canon/Fujifilm ~55%, GMI 2026 via), below 40% - negative: https://stooocks.com/BFLY ; https://www.dalalbytes.com/research/bfly-investment-report.html"
+ },
+ "FPS": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 9,
+  "source": "Negative: >=9 named rivals (Vertiv/Schneider/IEM/Hitachi/GE-Prolec/Hubbell/Eaton/nVent/WEG) in IPO filing summary; industry switchgear lead ~44wk 2025 (<18mo, not c3): https://www.tradingview.com/news/tradingview:3749188a42def:0-forgent-power-solutions-electrical-distribution-equipment-manufacturer-files-for-nyse-1-5b-ipo/ ; https://www.vestick.com/FPS.html"
+ },
+ "VRT": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 17.5,
+  "source": "DC cooling leader 17.5% 2025, top5 41.3% (GMI) - below 40% negative: https://www.gminsights.com/industry-analysis/data-center-cooling-market"
+ },
+ "ONDS": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 6,
+  "source": "Negative: fragmented C-UAS/drone-in-box, >=6 named rivals (Anduril/DJI/Skydio/Percepto/Dedrone/Fortem), no share found: https://omahaline.com/essays/onds"
+ },
+ "FLY": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 18,
+  "source": "Small-launch share ~18% analyst est. (weak source) - below 40% negative; rivals RKLB/ABL/Relativity/ISRO: https://orbital-intel.com/news/firefly-aerospace-record-revenue-analyst-upgrades/ ; https://koalagains.com/stocks/NASDAQ/FLY/business-and-moat"
+ },
+ "RKLB": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 32.5,
+  "source": "SCOPE CONFLICT: small-launch-vehicle share 32.5-33.5% 2025 (BIS, conservative lower bound used) vs 80%+ dedicated-small niche claims; 96% smallsats ride bigger rockets - scope decision pending: https://bisresearch.com/industry-report/small-launch-vehicle-market-report.html ; https://www.vestick.com/story/RKLB.html"
+ },
+ "IONQ": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 6.0,
+  "source": "Quantum share ~6.0% 2025 (FY25 rev vs $2.2B market), IBM 18-22% leader - below 40% negative: https://market.us/press-release/quantum-computing-top-companies"
+ },
+ "INDI": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 6,
+  "source": "Negative: 10-K named rivals Infineon/MPWR/NXP/Renesas/STM + INDI =6, no share found: https://www.edgechat.ai/indie-semiconductor"
+ },
+ "ZYME": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 1,
+  "source": "SCOPE: only approved HER2+ biliary-tract 2L therapy (Ziihera, FDA full approval 2026-11-25); Enhertu not approved this line, Lilly Ph2 - narrow-indication scope decision pending, commercialized by Jazz/BeOne: https://borealmarkets.com/zymeworks-wins-fda-approval-for-zanidatamab-in-biliary-tract-2026-11-26/"
+ },
+ "NVT": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 9,
+  "source": "DC liquid cooling ~9% 2025 (Precedence est., Vertiv ~16 leader) - below 40% negative: https://coasttocoasttribune.com/article/960292975-vertiv-schneider-electric-nvent-coolit-systems-and-boyd-lead-the-data-center-liquid-cooling-market-as-it-heads-to-usd-25-80-billion-by-2035"
+ },
+ "NXPI": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 10.8,
+  "source": "Auto semi share ~10.8% 2025 #2, Infineon ~13.7 leader (TechInsights via) - below 40% negative: https://moatmap.ai/deep-dive/NXPI/pdf"
+ },
+ "ALSN": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 60,
+  "source": "SCOPE: ~60% global fully-automatic on-highway transmission share (~80% NA); share of ALL truck transmissions ~9% - category scope decision pending: https://belcourt.vercel.app/ALSN/oligopoly ; https://www.strategicrevenueinsights.com/industry/truck-transmission-system-market"
+ },
+ "403870": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 2,
+  "source": "HPA tools: HPSP only production-qualified maker historically, YEST entered late-2025/shipped validation tool 2026 =2 suppliers; DART filing says no competing product/share unmeasurable, patent invalidated 2026-05-28 (one patent): https://ksinq.com/en/research/korea-hpsp-monopoly-on-trial/ ; https://kexportstars.com/k-tech-semicon/hpsp-403870-market-share-annealing-dart-2026/ ; c2 NOT flipped, unknown maintained 2026-12-13: no customer sole-source/locked disclosure found; YEST shipped foundry HPA Mar-2026, NAND Aug-2026, DRAM 125-wafer Nov-2026, all customer validation (not production PO), 2027 revenue target: https://www.edaily.co.kr/News/Read?newsId=02043446645649000&mediaCodeNo=257 ; Samsung 1d DRAM validation tool, no production PO yet: https://biz.chosun.com/it-science/ict/2026/11/17/4MWPKOEPTNG5NKCR7PKZLJ4D5Q/",
+  "c4_gm": {
+   "value": 0.7378,
+   "delta_pp": null,
+   "period": "ttm",
+   "source": "Q3 2026 GM 72.35%: https://stockanalysis.com/quote/kosdaq/403870/financials/?p=quarterly ; TTM GM 73.78%: https://StockAnalysis.com/quote/kosdaq/403870/statistics/",
+   "as_of": "2026-12-13",
+   "applied": true
+  }
+ },
+ "196170": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 2,
+  "source": "Hyaluronidase SC-conversion tech holders worldwide: only Halozyme + Alteogen (ALT-B4) =2 (prior source: https://www.edaily.co.kr/search/news/?keyword=%eb%a8%b8%ed%81%ac&page=29 ); c2 SCOPE-CONDITIONAL (Keytruda Qlex product line only): MSD amended 2020 non-exclusive ALT-B4 license in 2024 to exclusive rights solely for pembrolizumab line, Qlex Q3 sales $830m: https://en.edaily.co.kr/news/eda202611295018/ ; FDA-approved 2025-09-19 fixed combination pembrolizumab+berahyaluronidase alfa, enzyme developed and manufactured by Alteogen (Merck PR): https://www.keytrudahcp.com/static/pdf/KEYTRUDA_QLEX_Field_Press_Release.pdf ; FDA BLA 761467 approval record: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761467",
+  "downstream_locked": true,
+  "c4_gm": {
+   "value": 0.835,
+   "delta_pp": null,
+   "period": "ttm",
+   "source": "Q3 rev KRW119.792B gross profit KRW105.675B (88.2% calc): https://quartr.com/events/alteogen-inc-196170-q3-2026_FM08AbeC ; TTM GM 83.5%: https://bstockb.com/196170.kq-stock",
+   "as_of": "2026-12-13",
+   "applied": true
+  }
+ },
+ "AADX": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 7,
+  "sole_source": true,
+  "source": "87% sole-source contracts claim (weak secondary source, scope=own contracts); >=7 named rivals (KRMN/RKLB/RDW/DCO/LOAR/ATRO/HEI): https://koalagains.com/stocks/NYSE/AADX/competition ; https://walnutinvest.com/stocks/aadx"
+ },
+ "KTOS": {
+  "as_of": "2026-12-13",
+  "sole_source": true,
+  "source": "10-K FY2025: sole-source production BQM-167 yr21 (USAF), BQM-177 yr7 (USN), single-source MQM-178 yr13 (Army); primary jet target-drone provider all 3 services: https://app.edgar.tools/filing/1069258/0001069258-26-000013/ktos-20251228.htm"
+ },
+ "NVTS": {
+  "as_of": "2026-12-13",
+  "market_share_pct": 16.5,
+  "source": "GaN power share 16.5% 2024 #2, Innoscience 29.9 leader (TrendForce/Yole via), 2025 share lower - below 40% negative: https://www.edgechat.ai/navitas-semiconductor"
+ },
+ "LUNR": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 8,
+  "sole_source": true,
+  "source": "CLPS-2: 1 of 8 eligible lunar-delivery contractors (2026-11-07) negative for c1; sole awardee NASA NSN lunar data-relay contract 2.2 (scope=that contract): https://www.orbitalintel.org/investing/intuitive-machines-stock/ ; https://www.trendmatrix.com/stocks/LUNR"
+ },
+ "080220": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 6,
+  "source": "Negative: legacy low-power memory rivals Nanya/ESMT/Winbond/CXMT/GigaDevice/Etron + JSC >=6, easily substitutable per source, no share found: https://eco.yc3513.synology.me/?p=2305",
+  "c4_gm": {
+   "value": 0.4542,
+   "delta_pp": null,
+   "period": "ttm",
+   "source": "TTM GM 45.42% rev KRW908.31B GP KRW412.57B: https://StockAnalysis.com/quote/kosdaq/080220/statistics/ ; quarterly GM series Q1-2026 41.11/FY2025 21.16: https://atlantisdatasolutions.com/south_korea/080220/summary",
+   "as_of": "2026-12-13",
+   "applied": true
+  }
+ },
+ "KRMN": {
+  "as_of": "2026-12-13",
+  "sole_source": true,
+  "requalification_months": 18,
+  "source": "~87-90% revenue sole/single-source; mgmt: qualifying alternative generally >=18-24mo (lower bound 18 used): https://baseline.a5labs.com/app/company/KRMN.US/baseline-view ; https://marlonwhittock.substack.com/p/karman-holdings-krmn-the-company"
+ },
+ "BBAI": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 6,
+  "source": "Negative: >=6 defense-AI rivals (PLTR/C3/Leidos/CACI/Anduril/ShieldAI); single sole-source GFIM contract not counted as c2 (scope): https://ravikant.dev/research/investments/sectors/defense-ai-platforms ; https://www.droneanddefense.com/defense-stocks/bigbear-ai-vs-palantir/"
+ },
+ "QMCO": {
+  "as_of": "2026-12-13",
+  "qualified_suppliers": 6,
+  "source": "Negative: rivals Dell/HPE/IBM/NetApp/Pure/BDT >=6; LTO format co-owned with IBM/HPE: https://koalagains.com/stocks/NASDAQ/QMCO/business-and-moat ; https://tickervision.com/stocks/QMCO"
+ }
+}

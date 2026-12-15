@@ -1,0 +1,814 @@
+{
+ "version": "batch2",
+ "generated": "2026-10-03",
+ "notes": [
+  "엣지 score_class는 ranking_v3 규칙(own1.0/inv.9/hold.6/sup.4/tie.25/rel.25)과 동일, kin은 0(표시 전용)",
+  "simulated=true인 엣지만 §7 계산에 사용"
+ ],
+ "nodes": [
+  {
+   "id": "amd",
+   "name": "AMD (Advanced Micro Devices)",
+   "kind": "company",
+   "category": "huang",
+   "listing": {
+    "type": "US",
+    "exchange": "NASDAQ",
+    "tickers": [
+     "AMD"
+    ]
+   },
+   "official": {
+    "home": "https://www.amd.com",
+    "ir": "https://ir.amd.com",
+    "newsroom": "https://newsroom.amd.com"
+   },
+   "filings": {
+    "sec": {
+     "cik": 2488,
+     "edgar": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000002488&type=&dateb=&owner=include&count=40",
+     "latest": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm"
+    }
+   },
+   "x": {
+    "handle": null,
+    "candidate": "@AMD",
+    "verified": false,
+    "note": "X API 미사용 — 공식 사이트 링크로 확인 필요"
+   },
+   "status": "제안(미반영)",
+   "facts": [
+    "2Q26 매출 $11.5B(+50%), 데이터센터 $6.7B(+107%)",
+    "시총 약 $1T(WSJ 2026-09-28)"
+   ]
+  },
+  {
+   "id": "lisasu",
+   "name": "Lisa Su",
+   "kind": "person",
+   "category": "huang",
+   "official": {
+    "home": "https://www.amd.com/en/corporate/leadership/lisa-su.html"
+   },
+   "x": {
+    "handle": null,
+    "candidate": "@LisaSu",
+    "verified": false
+   },
+   "status": "제안(미반영)",
+   "facts": [
+    "AMD 의장·CEO",
+    "PCAST 위원(2026-03 White House) — Huang·Andreessen·Zuckerberg 등과 동일 위원회",
+    "Jensen Huang과 먼 친척(제2외삼촌, first cousins once removed)"
+   ]
+  },
+  {
+   "id": "feifeili",
+   "name": "Fei-Fei Li (李飛飛)",
+   "kind": "person",
+   "category": "hub",
+   "official": {
+    "home": "https://profiles.stanford.edu/fei-fei-li",
+    "alt": "https://hai.stanford.edu/people/fei-fei-li"
+   },
+   "x": {
+    "handle": null,
+    "candidate": "@drfeifei",
+    "verified": false
+   },
+   "status": "제안(미반영)",
+   "facts": [
+    "ImageNet 창시(Princeton 시절), ILSVRC 공동 조직(Stanford)",
+    "World Labs 공동창업자·CEO → 인수 종결 시 AMD EVP·Chief Scientist (Lisa Su 직속)",
+    "Twitter 이사(2020-05~2022-10, Musk 인수 후 제외)",
+    "TIME 2025 Architects of AI"
+   ]
+  },
+  {
+   "id": "worldlabs",
+   "name": "World Labs",
+   "kind": "company(private)",
+   "category": "hub",
+   "listing": {
+    "type": "private"
+   },
+   "official": {
+    "home": "https://www.worldlabs.ai"
+   },
+   "filings": {
+    "sec": null,
+    "note": "AMD 8-K Item 3.02에 World Labs Technologies, Inc.로 기재"
+   },
+   "x": {
+    "handle": null,
+    "candidate": "@theworldlabs",
+    "verified": false
+   },
+   "status": "제안(미반영)·AMD 인수 대기",
+   "facts": [
+    "2024-09 $230M(a16z·NEA·Radical 공동 리드; AMD Ventures·Intel Capital·NVentures 참여, 평가 $1B)",
+    "2026-02 $1B(Autodesk $200M, AMD·NVIDIA·Fidelity·Emerson·Sea 등; 평가 비공개, Bloomberg는 ≈$5B 협상 보도)",
+    "제품 Marble, 모델 Atlas(2026-09-01)"
+   ]
+  },
+  {
+   "id": "huggingface",
+   "name": "Hugging Face",
+   "kind": "company(private)",
+   "category": "hub",
+   "listing": {
+    "type": "private"
+   },
+   "official": {
+    "home": "https://huggingface.co"
+   },
+   "status": "제안(미반영)·NVIDIA 인수 대기",
+   "facts": [
+    "NVIDIA와 $12.93B 인수 확정계약(2026-09-02), 종결 2027 상반기 예상"
+   ]
+  },
+  {
+   "id": "ssi",
+   "name": "Safe Superintelligence (SSI)",
+   "kind": "company(private)",
+   "category": "hub",
+   "listing": {
+    "type": "private"
+   },
+   "status": "제안(미반영)",
+   "facts": [
+    "Sutskever 공동창업. 2024-09 $1B(a16z·Sequoia·DST·SV Angel·NFDG), 2025 $2B(≈$32B, Greenoaks; Alphabet·NVIDIA 참여), 2026-07 NVIDIA 전략제휴·투자(Reuters: 소식통 $5B)"
+   ]
+  },
+  {
+   "id": "sutskever",
+   "name": "Ilya Sutskever",
+   "kind": "person",
+   "status": "제안(미반영)",
+   "facts": [
+    "AlexNet 공저, OpenAI 공동창업자·수석과학자(2015~2024-05), SSI 공동창업"
+   ]
+  },
+  {
+   "id": "hinton",
+   "name": "Geoffrey Hinton",
+   "kind": "person",
+   "status": "제안(미반영)",
+   "facts": [
+    "AlexNet 지도교수(PI), 2024 노벨 물리학상"
+   ]
+  },
+  {
+   "id": "krizhevsky",
+   "name": "Alex Krizhevsky",
+   "kind": "person",
+   "status": "제안(미반영)",
+   "facts": [
+    "AlexNet 제1저자, cuda-convnet 멀티GPU 구현; DNNresearch 공동창업(2013 Google 인수)"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "a": "amd",
+   "b": "worldlabs",
+   "type": "acquisition(pending)",
+   "score_class": "inv→own(종결 시)",
+   "conf": "l",
+   "status": "pending",
+   "sources": [
+    "https://newsroom.amd.com/news/amd-acquire-world-labs/",
+    "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm",
+    "https://www.cnbc.com/2026/09/28/amd-fei-fei-li-world-labs.html"
+   ],
+   "note": "$8.2B 전액 주식, 2026-09-26 합병계약, 연말 종결 예상(규제 승인 조건). 종결 전까지 inv로 취급.",
+   "simulated": true
+  },
+  {
+   "a": "amd",
+   "b": "worldlabs",
+   "type": "strategic_investor",
+   "score_class": "inv",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://www.reuters.com/technology/artificial-intelligence/ai-godmother-fei-fei-li-raises-230-million-launch-ai-startup-2024-09-13/",
+    "https://www.worldlabs.ai/blog/funding-2026"
+   ],
+   "note": "2024 AMD Ventures, 2026 AMD 참여. ※영상의 'Lisa Su 개인 초기투자'는 공개 출처에서 확인 안 됨(회사 투자만 확인).",
+   "simulated": false
+  },
+  {
+   "a": "a16z",
+   "b": "worldlabs",
+   "type": "investor(co-lead)",
+   "score_class": "inv",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://www.reuters.com/technology/artificial-intelligence/ai-godmother-fei-fei-li-raises-230-million-launch-ai-startup-2024-09-13/",
+    "https://www.bloomberg.com/news/articles/2026-02-18/ai-pioneer-fei-fei-li-s-startup-world-labs-raises-1-billion"
+   ],
+   "note": "2024 a16z·NEA·Radical 공동 리드, 2026 라운드 참여(Bloomberg). 핵심 8노드(a16z) 직접 엣지.",
+   "simulated": true
+  },
+  {
+   "a": "nvidia",
+   "b": "worldlabs",
+   "type": "investor",
+   "score_class": "inv",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://news.crunchbase.com/ai/world-labs-launches-a16z-nventures/",
+    "https://www.worldlabs.ai/blog/funding-2026"
+   ],
+   "note": "NVentures(2024), NVIDIA(2026).",
+   "simulated": true
+  },
+  {
+   "a": "feifeili",
+   "b": "worldlabs",
+   "type": "founder_ceo",
+   "score_class": "own",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://www.worldlabs.ai/blog/funding-2026",
+    "https://www.worldlabs.ai/blog/amd-announcement"
+   ],
+   "note": "공동창업자·CEO.",
+   "simulated": true
+  },
+  {
+   "a": "lisasu",
+   "b": "amd",
+   "type": "chair_ceo",
+   "score_class": "own",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://www.amd.com/en/corporate/leadership/lisa-su.html"
+   ],
+   "note": "의장·CEO.",
+   "simulated": true
+  },
+  {
+   "a": "amd",
+   "b": "feifeili",
+   "type": "exec_pending(EVP/Chief Scientist)",
+   "score_class": "tie",
+   "conf": "p",
+   "status": "pending",
+   "sources": [
+    "https://newsroom.amd.com/news/amd-acquire-world-labs/"
+   ],
+   "note": "종결 후 Lisa Su 직속. 인물 이동 엣지(종결 전 p).",
+   "simulated": true
+  },
+  {
+   "a": "lisasu",
+   "b": "huang",
+   "type": "kin",
+   "score_class": "kin(0)",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://www.cnn.com/2023/11/05/tech/nvidia-amd-ceos-taiwan-intl-hnk",
+    "https://www.businessinsider.com/amd-ceo-lisa-su-nvidia-ceo-jensen-huang-distant-cousins-2024-12"
+   ],
+   "note": "친척. 두 사람은 성인이 된 뒤 만났다고 Su가 말함 → 점수 가중 0(표시 전용).",
+   "simulated": false
+  },
+  {
+   "a": "lisasu",
+   "b": "a16z",
+   "type": "co-member(PCAST)",
+   "score_class": "tie",
+   "conf": "p",
+   "status": "active",
+   "sources": [
+    "https://www.whitehouse.gov/releases/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/",
+    "https://www.reuters.com/business/trump-name-zuckerberg-ellison-huang-tech-panel-wsj-reports-2026-03-25/"
+   ],
+   "note": "PCAST 초기 13인: Andreessen·Brin·Catz·Dell·DeWitte(Oklo)·Ehrsam·Ellison·Friedberg·Huang·Martinis·Mumgaard(CFS)·Su·Zuckerberg. 개인(Andreessen)↔a16z 노드 매핑 가정.",
+   "simulated": true
+  },
+  {
+   "a": "lisasu",
+   "b": "huang",
+   "type": "co-member(PCAST)",
+   "score_class": "tie",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://www.whitehouse.gov/releases/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/"
+   ],
+   "note": "동일 위원회.",
+   "simulated": false
+  },
+  {
+   "a": "amd",
+   "b": "openai",
+   "type": "supply+equity_warrant",
+   "score_class": "sup",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://ir.amd.com/financial-information/sec-filings/content/0001193125-25-230895/d28189d8k.htm"
+   ],
+   "note": "6GW Instinct 구매 계약+OpenAI에 최대 1.6억 주 워런트($0.01). 2026-03-28 기준 vest 없음.",
+   "simulated": true
+  },
+  {
+   "a": "amd",
+   "b": "anthropic",
+   "type": "supply+committed_equity",
+   "score_class": "sup (+inv p, 미실행)",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://newsroom.amd.com/news/amd-anthropic-strategic-partnership/"
+   ],
+   "note": "최대 2GW MI450 + AMD가 Anthropic에 최대 $5B 지분투자를 '향후' 약속(2026-07-22).",
+   "simulated": true
+  },
+  {
+   "a": "amd",
+   "b": "oracle",
+   "type": "customer",
+   "score_class": "sup",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://www.oracle.com/news/announcement/ai-world-oracle-and-amd-expand-partnership-to-help-customers-achieve-next-generation-ai-scale-2025-10-14/"
+   ],
+   "note": "5만 GPU MI450 슈퍼클러스터(2026 Q3 가동 예정).",
+   "simulated": true
+  },
+  {
+   "a": "amd",
+   "b": "samsung",
+   "type": "supplier(HBM)",
+   "score_class": "sup",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://newsroom.amd.com/news/samsung-and-amd-expand-strategic-collaboratio/",
+    "https://news.samsung.com/global/samsung-and-amd-expand-strategic-collaboration-on-next-generation-ai-memory-solutions",
+    "https://www.reuters.com/world/asia-pacific/samsung-elec-amd-sign-mou-ai-memory-explore-foundry-partnership-2026-03-18/"
+   ],
+   "note": "2026-03-18 MOU(구속력 불명): MI455X용 HBM4 \"primary\" 공급 정렬 + EPYC Venice용 DDR5. 파운드리는 \"논의\"일 뿐 계약 없음.",
+   "simulated": true
+  },
+  {
+   "a": "amd",
+   "b": "crusoe",
+   "type": "customer(+loan backstop)",
+   "score_class": "sup",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://www.reuters.com/business/neocloud-crusoe-buy-400-million-worth-amd-chips-ai-data-centers-2025-06-12/",
+    "https://www.reuters.com/technology/amd-backstop-300-million-crusoe-loan-information-reports-2026-02-19/"
+   ],
+   "note": "MI355X 약 $4억(Crusoe CEO, Reuters 2025). 2026-02 The Information 보도: AMD가 Goldman 대출 $3억을 보증(Crusoe가 고객 못 찾으면 AMD가 칩을 되임대) — ●●○, 순환금융 플래그 후보.",
+   "simulated": true
+  },
+  {
+   "a": "amd",
+   "b": "tesla",
+   "type": "possible_customer",
+   "score_class": "rel",
+   "conf": "u",
+   "status": "unconfirmed",
+   "sources": [
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/elon-musk-implies-that-teslas-procuring-amds-instinct-mi300-for-ai"
+   ],
+   "note": "Musk의 암시 발언(●○○), 2026 계약 미공시.",
+   "simulated": true
+  },
+  {
+   "a": "amd",
+   "b": "nvidia",
+   "type": "competitor",
+   "score_class": "c(제외)",
+   "conf": "l",
+   "status": "active",
+   "sources": [],
+   "note": "경쟁 — 점수 제외(c 타입).",
+   "simulated": false
+  },
+  {
+   "a": "feifeili",
+   "b": "musk",
+   "type": "historical(Twitter board)",
+   "score_class": "rel",
+   "conf": "p",
+   "status": "historical",
+   "sources": [
+    "https://www.prnewswire.com/news-releases/twitter-appoints-dr-fei-fei-li-to-board-of-directors-301056995.html",
+    "https://en.wikipedia.org/wiki/Fei-Fei_Li"
+   ],
+   "note": "2020-05 이사 선임, 2022-10 Musk 인수 후 제외(Wikipedia ●●○).",
+   "simulated": true
+  },
+  {
+   "a": "nvidia",
+   "b": "huggingface",
+   "type": "acquisition(pending)",
+   "score_class": "own(종결 시)",
+   "conf": "l",
+   "status": "pending",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+    "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
+    "https://www.reuters.com/business/nvidia-buy-hugging-face-nearly-13-billion-big-bet-open-ai-models-2026-09-03/"
+   ],
+   "note": "8-K: 2026-09-02 확정계약, 매수가 약 $11.9B+직원 유지 지분 최대 $1.0B(총 $12.93B). 종결 2027 상반기 예상, 미 HSR 심사. 개방 유지 약속.",
+   "simulated": false
+  },
+  {
+   "a": "nvidia",
+   "b": "ssi",
+   "type": "strategic_investor",
+   "score_class": "inv",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://www.reuters.com/legal/transactional/nvidia-invest-5-billion-ilya-sutskevers-ai-startup-source-says-2026-07-27/",
+    "https://techcrunch.com/2026/07/27/ilya-sutskevers-safe-superintelligence-partners-with-nvidia-to-scale-its-ai-research/"
+   ],
+   "note": "기존 투자자+2026-07 제휴. $5B는 소식통(●●○), 공식 비공개.",
+   "simulated": true
+  },
+  {
+   "a": "a16z",
+   "b": "ssi",
+   "type": "investor",
+   "score_class": "inv",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://www.reuters.com/technology/artificial-intelligence/openai-co-founder-sutskevers-new-safety-focused-ai-startup-ssi-raises-1-billion-2024-09-04/"
+   ],
+   "note": "2024 $1B 라운드 참여.",
+   "simulated": true
+  },
+  {
+   "a": "sutskever",
+   "b": "ssi",
+   "type": "co-founder",
+   "score_class": "own",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://yourstory.com/2024/09/openai-co-founder-ilya-sutskevers-safe-superintelligence-inc-raises-usd-1b"
+   ],
+   "note": "",
+   "simulated": true
+  },
+  {
+   "a": "sutskever",
+   "b": "openai",
+   "type": "co-founder(historical)",
+   "score_class": "own",
+   "conf": "l",
+   "status": "historical",
+   "sources": [
+    "https://www.wired.com/story/openais-chief-ai-wizard-ilya-sutskever-is-leaving-the-company/",
+    "https://en.wikipedia.org/wiki/OpenAI"
+   ],
+   "note": "2015 공동창업·2024-05 퇴사.",
+   "simulated": true
+  },
+  {
+   "a": "thiel",
+   "b": "openai",
+   "type": "founding_pledge",
+   "score_class": "inv",
+   "conf": "p",
+   "status": "historical",
+   "sources": [
+    "https://en.wikipedia.org/wiki/OpenAI"
+   ],
+   "note": "2015 $1B 약정자 목록에 Thiel·Musk·Altman·Hoffman 등. 실제 수금은 2021년까지 $133M(Wikipedia ●●○). 개인 약정이라 p.",
+   "simulated": true
+  },
+  {
+   "a": "hinton",
+   "b": "sutskever",
+   "type": "doctoral_advisor",
+   "score_class": "tie",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://en.wikipedia.org/wiki/AlexNet",
+    "https://www.businessinsider.com/geoffrey-hinton-proud-student-fired-sam-altman-openai-2024-10"
+   ],
+   "note": "지도교수-제자. 자본 엣지 아님 → AI 계보(별도 그래프) 권고.",
+   "simulated": true
+  },
+  {
+   "a": "hinton",
+   "b": "krizhevsky",
+   "type": "doctoral_advisor",
+   "score_class": "tie",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://en.wikipedia.org/wiki/AlexNet"
+   ],
+   "note": "",
+   "simulated": false
+  },
+  {
+   "a": "feifeili",
+   "b": "imagenet",
+   "type": "creator",
+   "score_class": "n/a(데이터 노드)",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://www.image-net.org/static_files/papers/imagenet_cvpr09.pdf"
+   ],
+   "note": "ImageNet(CVPR 2009), ILSVRC 2010~ 공동 조직(Berg·Deng·Li).",
+   "simulated": false
+  },
+  {
+   "a": "nvidia",
+   "b": "alexnet",
+   "type": "compute_enabler(CUDA GPU)",
+   "score_class": "n/a(기술 의존)",
+   "conf": "l",
+   "status": "historical",
+   "sources": [
+    "https://proceedings.neurips.cc/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf"
+   ],
+   "note": "AlexNet은 GTX 580 2장·5~6일 학습(논문).",
+   "simulated": false
+  },
+  {
+   "a": "autodesk",
+   "b": "worldlabs",
+   "type": "investor",
+   "score_class": "inv",
+   "conf": "l",
+   "status": "active",
+   "sources": [
+    "https://adsknews.autodesk.com/en/news/autodesk-invests-in-world-labs/"
+   ],
+   "note": "$200M(2026-02). Autodesk는 현재 76개 밖 → 후보 노드.",
+   "simulated": false
+  }
+ ],
+ "simulation": {
+  "S1": {
+   "desc": "AMD·Lisa Su·Fei-Fei Li·World Labs를 연결 노드로만 추가(랭킹 대상 아님) + 표 §3의 시뮬레이션 엣지",
+   "rank_changes": [],
+   "n8_changes": [
+    [
+     "tesla",
+     67.1,
+     67.8
+    ],
+    [
+     "polymarket",
+     67.1,
+     66.4
+    ]
+   ]
+  },
+  "S2": {
+   "desc": "S1 + AMD를 77번째 기업으로 랭킹에 포함(철학 7축 전부 미확인, 네트워크 축만)",
+   "amd": {
+    "rank": 68,
+    "ph": 8.5,
+    "n8": 68.2,
+    "nl": 61.7,
+    "nc": 76.0,
+    "type": "혼합"
+   },
+   "rank_changes": [
+    [
+     "bbai",
+     69,
+     70
+    ],
+    [
+     "coinbase",
+     68,
+     69
+    ],
+    [
+     "satl",
+     71,
+     72
+    ],
+    [
+     "net",
+     70,
+     71
+    ],
+    [
+     "nasa",
+     73,
+     74
+    ],
+    [
+     "tmobile",
+     74,
+     75
+    ],
+    [
+     "united",
+     75,
+     76
+    ],
+    [
+     "kal",
+     72,
+     73
+    ],
+    [
+     "genb",
+     76,
+     77
+    ]
+   ],
+   "max_n8_shift": 1.5
+  },
+  "S3": {
+   "desc": "S2 + AMD의 mono·sos·lead·para·ai를 가설적으로 부분확인(민감도 상한 시나리오, 판정 아님)",
+   "amd": {
+    "rank": 22,
+    "ph": 52.3,
+    "ph_min": 41.8,
+    "ph_max": 61.8,
+    "n8": 68.2,
+    "key": 32.0
+   },
+   "top21_unchanged": true,
+   "shifted_down_by_1": 55
+  },
+  "S4": {
+   "desc": "S1 + Sutskever·Hinton·SSI 노드와 OpenAI(Sutskever 공동창업·Thiel 2015 pledge)·a16z/NVIDIA→SSI 엣지",
+   "rank_changes": [
+    [
+     "intel",
+     32,
+     31
+    ],
+    [
+     "generalmatter",
+     31,
+     32
+    ],
+    [
+     "saronic",
+     16,
+     18
+    ],
+    [
+     "armada",
+     17,
+     16
+    ],
+    [
+     "nominal",
+     18,
+     17
+    ],
+    [
+     "nasa",
+     73,
+     74
+    ],
+    [
+     "tmobile",
+     74,
+     75
+    ],
+    [
+     "united",
+     75,
+     76
+    ],
+    [
+     "genb",
+     76,
+     73
+    ]
+   ],
+   "n8_changes": [
+    [
+     "saronic",
+     79.6,
+     71.7
+    ],
+    [
+     "genb",
+     13.8,
+     17.8
+    ],
+    [
+     "samsung",
+     59.9,
+     62.5
+    ]
+   ]
+  }
+ },
+ "amd_acquisitions": [
+  {
+   "name": "ZT Systems",
+   "announced": "2024-08",
+   "completed": "2025-03-31",
+   "note": "랙스케일 설계. 제조 사업은 Sanmina에 매각(2025-10-27), 설계·고객지원 팀 유지",
+   "urls": [
+    "https://ir.amd.com/news-events/press-releases/detail/1240/amd-completes-acquisition-of-zt-systems",
+    "https://ir.amd.com/news-events/press-releases/detail/1263/amd-completes-divestiture-of-zt-systems-data-center-infrastructuremanufacturing-business-to-sanmina"
+   ],
+   "strength": "●●●"
+  },
+  {
+   "name": "Enosemi",
+   "completed": "2025-05",
+   "note": "실리콘 포토닉스·CPO",
+   "urls": [
+    "https://www.amd.com/en/blogs/2025/amd-acquires-enosemi-to-accelerate-co-packaged-optics-innovation.html"
+   ],
+   "strength": "●●●"
+  },
+  {
+   "name": "Brium",
+   "completed": "2025-06-04",
+   "note": "컴파일러·추론 최적화(오픈 SW)",
+   "urls": [
+    "https://www.amd.com/en/blogs/2025/amd-acquires-brium-to-strengthen-open-ai-software-ecosystem.html"
+   ],
+   "strength": "●●●"
+  },
+  {
+   "name": "Untether AI 팀",
+   "completed": "2025(월 미확인)",
+   "note": "AMD 인용 검색 요약에만 등장 — 개별 1차 URL 미확인",
+   "urls": [],
+   "strength": "●○○"
+  },
+  {
+   "name": "MK1",
+   "completed": "2025-11-10",
+   "note": "고속 추론(Flywheel, 일 1조+ 토큰)",
+   "urls": [
+    "https://www.amd.com/en/blogs/2025/amd-acquires-mk1-to-advance-ai-inference-performance.html"
+   ],
+   "strength": "●●●"
+  },
+  {
+   "name": "MEXT",
+   "completed": "2026-06-15",
+   "note": "AI 예측 메모리(데이터센터 메모리 제약). 1차 공식 URL 미확인 — LinkedIn·언론 요약",
+   "urls": [
+    "https://linkedin.com/company/mext-ai"
+   ],
+   "strength": "●○○"
+  },
+  {
+   "name": "Taalas",
+   "announced": "2026-08-06",
+   "status": "확정계약, 종결 대기",
+   "note": "추론 특화 실리콘(캐나다)",
+   "urls": [
+    "https://newsroom.amd.com/news/amd-acquires-taalas-ai-inference/"
+   ],
+   "strength": "●●●"
+  },
+  {
+   "name": "World Labs",
+   "announced": "2026-09-28(합병계약 09-26)",
+   "status": "확정계약, 연말 종결 예상",
+   "note": "$8.2B 전액 주식. 모델 연구소(3요소 중 알고리즘)",
+   "urls": [
+    "https://newsroom.amd.com/news/amd-acquire-world-labs/",
+    "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm"
+   ],
+   "strength": "●●●"
+  }
+ ],
+ "nvidia_hugging_face": {
+  "verdict": "공식 발표 사실(루머 아님). 확정계약 체결, 미종결",
+  "facts": [
+   "2026-09-02 NVIDIA 8-K: 확정계약, 매수가 약 $11.9B + 직원 리텐션 지분 최대 약 $1.0B",
+   "2026-09-03 Jensen Huang 공식 블로그: $12,930,300,000, 개방 플랫폼 유지·타 가속기 지원 약속",
+   "Reuters 2026-09-03 보도, 종결 2027 상반기 예상(규제 승인 필요), 미 HSR 심사 예상·EU 신고 여부 불확실(MLex 2026-09-23)"
+  ],
+  "urls": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+   "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
+   "https://www.reuters.com/business/nvidia-buy-hugging-face-nearly-13-billion-big-bet-open-ai-models-2026-09-03/",
+   "https://www.techpolicylaw.org/trackers/nvidia-hugging-face-acquisition"
+  ],
+  "strength": "●●●"
+ }
+}

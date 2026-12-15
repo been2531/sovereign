@@ -1,0 +1,29 @@
+{
+ "id": "hyundai",
+ "queries": [
+  "Hyundai Motor Company",
+  "Hyundai Motor America"
+ ],
+ "filter": "hyundai motor",
+ "accessed": "2026-10-04",
+ "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+ "results": [
+  {
+   "internal_id": 278838382,
+   "Award ID": "19KS7022P0481",
+   "Recipient Name": "HYUNDAI MOTOR COMPANY",
+   "Award Amount": 47301.66,
+   "Awarding Agency": "Department of State",
+   "Awarding Sub Agency": "Department of State",
+   "Start Date": "2022-08-30",
+   "End Date": "2023-02-27",
+   "Description": "VEHICLE PURCHASE",
+   "generated_internal_id": "CONT_AWD_19KS7022P0481_1900_-NONE-_-NONE-",
+   "awarding_agency_id": 315,
+   "agency_slug": "department-of-state",
+   "query": "Hyundai Motor Company",
+   "types": "A"
+  }
+ ],
+ "note_prior_fuzzy_results_discarded": "첫 조회(Hyundai Motor, Hyundai Rotem, Hyundai Heavy)는 다른 회사 이름 일치(예: General Matter≠Generation Bio, ARMADA LTD≠Armada, HD Hyundai Heavy≠Hyundai Motor, Linktec/ThinkTek≠MiNK)라 폐기하고 아래 정확 이름으로 재조회"
+}

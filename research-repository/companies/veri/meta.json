@@ -1,0 +1,13 @@
+{
+  "id": "veri",
+  "name": "Veritone",
+  "ticker": "VERI",
+  "layer": "데이터·통합",
+  "cat": "karp",
+  "listed": true,
+  "seeded_from": [
+    "src/report_rows.json",
+    "src/data.js",
+    "src/lens_data.js"
+  ]
+}

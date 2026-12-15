@@ -1,0 +1,1607 @@
+[
+ {
+  "id": "spacex",
+  "home": {
+   "url": "https://www.spacex.com",
+   "status": 200,
+   "final": "https://www.spacex.com",
+   "title": "SpaceX",
+   "ok": false,
+   "err": null,
+   "og": "SpaceX",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://ir.spacex.com",
+   "status": 200,
+   "final": "https://ir.spacex.com/investors/default.aspx",
+   "title": "SpaceX - Investor Relations",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "palantir",
+  "home": {
+   "url": "https://www.palantir.com",
+   "status": 200,
+   "final": "https://www.palantir.com",
+   "title": "Home | Palantir",
+   "ok": false,
+   "err": null,
+   "og": "Palantir",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investors.palantir.com",
+   "status": 200,
+   "final": "https://investors.palantir.com",
+   "title": "Palantir IR",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "nvidia",
+  "home": {
+   "url": "https://www.nvidia.com",
+   "status": 200,
+   "final": "https://www.nvidia.com/en-us/",
+   "title": "World Leader in Artificial Intelligence Computing | NVIDIA",
+   "ok": false,
+   "err": null,
+   "og": "NVIDIA",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investor.nvidia.com",
+   "status": 200,
+   "final": "https://investor.nvidia.com/home/default.aspx",
+   "title": "NVIDIA Corporation - Home",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "anduril",
+  "home": {
+   "url": "https://www.anduril.com",
+   "status": 200,
+   "final": "https://www.anduril.com",
+   "title": "Transforming U.S. Defense Capabilities with Advanced Technology | Anduril",
+   "ok": false,
+   "err": null,
+   "og": "Anduril",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "samsung",
+  "home": {
+   "url": "https://www.samsung.com/sec/",
+   "status": 403,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "HTTP 403",
+   "name_match": false,
+   "verdict": "blocked"
+  },
+  "ir": {
+   "url": "https://www.samsung.com/sec/ir/",
+   "status": 403,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "HTTP 403",
+   "name_match": false,
+   "verdict": "blocked"
+  }
+ },
+ {
+  "id": "oracle",
+  "home": {
+   "url": "https://www.oracle.com",
+   "status": 403,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "HTTP 403",
+   "name_match": false,
+   "verdict": "blocked"
+  },
+  "ir": {
+   "url": "https://investor.oracle.com",
+   "status": 200,
+   "final": "https://investor.oracle.com/home/default.aspx",
+   "title": "Oracle - Investor Relations",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "tesla",
+  "home": {
+   "url": "https://www.tesla.com",
+   "status": 403,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "HTTP 403",
+   "name_match": false,
+   "verdict": "blocked"
+  },
+  "ir": {
+   "url": "https://ir.tesla.com",
+   "status": 403,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "HTTP 403",
+   "name_match": false,
+   "verdict": "blocked"
+  }
+ },
+ {
+  "id": "archer",
+  "home": {
+   "url": "https://archer.com",
+   "status": 200,
+   "final": "https://archer.com",
+   "title": "Archer",
+   "ok": false,
+   "err": null,
+   "og": "Archer",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investors.archer.com",
+   "status": 200,
+   "final": "https://investors.archer.com/overview/default.aspx",
+   "title": "Archer Aviation - Investor Relations",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "skh",
+  "home": {
+   "url": "https://www.skhynix.com",
+   "status": 200,
+   "final": "https://www.skhynix.com",
+   "title": "SK hynix",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://www.skhynix.com/ir/",
+   "status": 403,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "HTTP 403",
+   "name_match": false,
+   "verdict": "blocked"
+  }
+ },
+ {
+  "id": "anthropic",
+  "home": {
+   "url": "https://www.anthropic.com",
+   "status": 200,
+   "final": "https://www.anthropic.com",
+   "title": "Home \\ Anthropic",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "hd",
+  "home": {
+   "url": "https://www.hd.com",
+   "status": 200,
+   "final": "https://www.hd.com",
+   "title": "HD현대",
+   "ok": false,
+   "err": null,
+   "og": "HD현대",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "openai",
+  "home": {
+   "url": "https://openai.com",
+   "status": 200,
+   "final": "https://openai.com",
+   "title": "OpenAI | Research &amp; Deployment",
+   "ok": false,
+   "err": null,
+   "og": "OpenAI",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "ondas",
+  "home": {
+   "url": "https://www.ondas.com",
+   "status": 200,
+   "final": "https://www.ondas.com",
+   "title": "Autonomous Drone &amp; Wireless Technology | Ondas Holdings",
+   "ok": false,
+   "err": null,
+   "og": "Ondas inc.",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://ir.ondas.com",
+   "status": 200,
+   "final": "https://ir.ondas.com",
+   "title": "Investor Relations :: Ondas Inc. (ONDS)",
+   "ok": false,
+   "err": null,
+   "og": "Ondas Inc.",
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "pdyn",
+  "home": {
+   "url": "https://www.palladyneai.com",
+   "status": 200,
+   "final": "https://www.palladyneai.com",
+   "title": "Embodied AI &amp; Robotics Software | Palladyne AI",
+   "ok": false,
+   "err": null,
+   "og": "Palladyne AI Robotics Software Platform",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investor.palladyneai.com/",
+   "status": null,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "The read operation timed out",
+   "name_match": false,
+   "verdict": "unreachable"
+  }
+ },
+ {
+  "id": "coreweave",
+  "home": {
+   "url": "https://www.coreweave.com",
+   "status": 200,
+   "final": "https://www.coreweave.com",
+   "title": "The Essential Cloud for AI | CoreWeave",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investors.coreweave.com",
+   "status": 200,
+   "final": "https://investors.coreweave.com/overview/default.aspx",
+   "title": "CoreWeave - Investor Relations",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "nebius",
+  "home": {
+   "url": "https://nebius.com",
+   "status": 200,
+   "final": "https://nebius.com",
+   "title": "The Ultimate AI Cloud",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://group.nebius.com",
+   "status": 200,
+   "final": "https://nebius.com/about",
+   "title": "About Nebius",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "intel",
+  "home": {
+   "url": "https://www.intel.com",
+   "status": 200,
+   "final": "https://www.intel.com/content/www/us/en/homepage.html",
+   "title": "Intel Inside - Built for AI",
+   "ok": false,
+   "err": "HTTP 403",
+   "name_match": true,
+   "verdict": "verified",
+   "verified_by_curl": true
+  },
+  "ir": {
+   "url": "https://www.intc.com",
+   "status": 200,
+   "final": "https://www.intc.com",
+   "title": "Investor Relations :: Intel Corporation (INTC)",
+   "ok": false,
+   "err": null,
+   "og": "Intel Corporation",
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "nokia",
+  "home": {
+   "url": "https://www.nokia.com",
+   "status": 403,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "HTTP 403",
+   "name_match": false,
+   "verdict": "blocked"
+  },
+  "ir": {
+   "url": "https://www.nokia.com/about-us/investors/",
+   "status": 403,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "HTTP 403",
+   "name_match": false,
+   "verdict": "blocked"
+  }
+ },
+ {
+  "id": "naver",
+  "home": {
+   "url": "https://www.navercorp.com",
+   "status": 200,
+   "final": "https://www.navercorp.com/main",
+   "title": "NAVER Corp.",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://www.navercorp.com/en/ir/main",
+   "status": 200,
+   "final": "https://www.navercorp.com/en/main",
+   "title": "NAVER Corp.",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "lges",
+  "home": {
+   "url": "https://www.lgensol.com",
+   "status": 200,
+   "final": "https://www.lgensol.com/en/index",
+   "title": "LG Energy Solution｜Global Battery Leader, Building the Future Energy Ecosystem",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "generalmatter",
+  "home": {
+   "url": "https://www.generalmatter.com",
+   "status": 200,
+   "final": "https://generalmatter.com/",
+   "title": "General Matter – Fueling American Power",
+   "ok": false,
+   "err": null,
+   "og": "General Matter",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "crusoe",
+  "home": {
+   "url": "https://www.crusoe.ai",
+   "status": 200,
+   "final": "https://www.crusoe.ai",
+   "title": "Crusoe | The AI factory company",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "scale",
+  "home": {
+   "url": "https://scale.com",
+   "status": 200,
+   "final": "https://scale.com",
+   "title": "Reliable AI Systems for Critical Decisions | Scale AI",
+   "ok": false,
+   "err": null,
+   "og": "Scale AI",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "neuralink",
+  "home": {
+   "url": "https://neuralink.com",
+   "status": 200,
+   "final": "https://neuralink.com",
+   "title": "Neuralink — Pioneering Brain Computer Interfaces",
+   "ok": false,
+   "err": null,
+   "og": "Neuralink",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "boring",
+  "home": {
+   "url": "https://www.boringcompany.com",
+   "status": 200,
+   "final": "https://www.boringcompany.com",
+   "title": "The Boring Company",
+   "ok": false,
+   "err": null,
+   "og": "The Boring Company",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "polymarket",
+  "home": {
+   "url": "https://polymarket.com",
+   "status": 200,
+   "final": "https://polymarket.com",
+   "title": "Polymarket | The World’s Largest Prediction Market™",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "paypal",
+  "home": {
+   "url": "https://www.paypal.com",
+   "status": 200,
+   "final": "https://www.paypal.com/us/home",
+   "title": "Pay, Send and Save Money with PayPal | PayPal US",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investor.paypal-corp.com",
+   "status": 200,
+   "final": "https://investor.paypal-corp.com/home/default.aspx",
+   "title": "PayPal Holdings, Inc. - Home",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "figure",
+  "home": {
+   "url": "https://www.figure.ai",
+   "status": 200,
+   "final": "https://www.figure.ai",
+   "title": "Figure",
+   "ok": false,
+   "err": null,
+   "og": "FigureAI",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "saronic",
+  "home": {
+   "url": "https://www.saronic.com",
+   "status": 200,
+   "final": "https://www.saronic.com",
+   "title": "Home | Saronic Technologies",
+   "ok": false,
+   "err": null,
+   "og": "Saronic Technologies",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "armada",
+  "home": {
+   "url": "https://www.armada.ai",
+   "status": 200,
+   "final": "https://www.armada.ai",
+   "title": "Armada: Solving Your Hardest Problems at the Edge",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "method",
+  "home": {
+   "url": "https://www.method.security",
+   "status": 200,
+   "final": "https://www.method.security",
+   "title": "Method Security",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "nominal",
+  "home": {
+   "url": "https://nominal.io",
+   "status": 200,
+   "final": "https://nominal.io",
+   "title": "Nominal | The unified software suite to test and operate hardware",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "varda",
+  "home": {
+   "url": "https://varda.com",
+   "status": 200,
+   "final": "https://www.varda.com/",
+   "title": "Space born, Earth bound • Varda Space Industries",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "hadrian",
+  "home": {
+   "url": "https://www.hadrian.co",
+   "status": 200,
+   "final": "https://www.hadrian.co",
+   "title": "The Future of American Production | Hadrian",
+   "ok": false,
+   "err": null,
+   "og": "Hadrian",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "erebor",
+  "home": {
+   "url": "https://erebor.com",
+   "status": 200,
+   "final": "https://erebor.com",
+   "title": "Welcome to The Lonely Mountain",
+   "ok": false,
+   "err": null,
+   "og": "The Lonely Mountain",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "hyundai",
+  "home": {
+   "url": "https://www.hyundai.com",
+   "status": 200,
+   "final": "https://www.hyundaiusa.com/us/en",
+   "title": "Hyundai USA: Cars, SUVs, &amp; Electric Vehicles | Official Site",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "lgcns",
+  "home": {
+   "url": "https://www.lgcns.com",
+   "status": 200,
+   "final": "https://www.lgcns.com/us",
+   "title": "LG CNS | USA",
+   "ok": false,
+   "err": null,
+   "og": "LG CNS",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "kt",
+  "home": {
+   "url": "https://corp.kt.com",
+   "status": 200,
+   "final": "https://corp.kt.com",
+   "title": "회사소개 | KT",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "twg",
+  "home": {
+   "url": "https://www.twgglobal.com",
+   "status": 200,
+   "final": "https://www.twgglobal.com",
+   "title": "TWG Global | Leading Investment Holding Company",
+   "ok": false,
+   "err": null,
+   "og": "TWG Global",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "hims",
+  "home": {
+   "url": "https://www.forhims.com",
+   "status": 200,
+   "final": "https://www.hims.com/",
+   "title": "Hims | Men’s Telehealth for Hair, ED, Weight Loss &amp; Mental Health | Hims",
+   "ok": false,
+   "err": null,
+   "og": "hims",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investors.forhims.com",
+   "status": 200,
+   "final": "https://investors.hims.com/overview/default.aspx",
+   "title": "Hims Inc. - Investor relations",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "leu",
+  "home": {
+   "url": "https://www.centrusenergy.com",
+   "status": 200,
+   "final": "https://www.centrusenergy.com",
+   "title": "Home - Centrus Energy Corp",
+   "ok": false,
+   "err": null,
+   "og": "Centrus Energy Corp",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investors.centrusenergy.com/",
+   "status": null,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "The read operation timed out",
+   "name_match": false,
+   "verdict": "unreachable"
+  }
+ },
+ {
+  "id": "hii",
+  "home": {
+   "url": "https://hii.com",
+   "status": 200,
+   "final": "https://www.hii.com/",
+   "title": "HII | America&#x27;s Seapower Company",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://ir.hii.com",
+   "status": 200,
+   "final": "https://ir.hii.com/overview/default.aspx",
+   "title": "Huntington Ingalls Industries, Inc. - Investor Relations",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "voyager",
+  "home": {
+   "url": "https://voyagertechnologies.com",
+   "status": 200,
+   "final": "https://voyagertechnologies.com",
+   "title": "Home | Voyager Technologies",
+   "ok": false,
+   "err": null,
+   "og": "Voyager Technologies",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investors.voyagertechnologies.com",
+   "status": 200,
+   "final": "https://investors.voyagertechnologies.com/overview/default.aspx",
+   "title": "Voyager Technologies, Inc. - Investor Relations",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "rcat",
+  "home": {
+   "url": "https://redcat.red",
+   "status": 200,
+   "final": "https://redcat.red",
+   "title": "Homepage - Red Cat",
+   "ok": false,
+   "err": null,
+   "og": "Red Cat",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://ir.redcatholdings.com/",
+   "status": 200,
+   "final": "https://ir.redcatholdings.com/",
+   "title": "Red Cat Holdings, Inc. (RCAT)",
+   "ok": false,
+   "err": null,
+   "og": "Red Cat Holdings, Inc.",
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "xe",
+  "home": {
+   "url": "https://x-energy.com",
+   "status": 200,
+   "final": "https://x-energy.com",
+   "title": "X-energy — Advanced Nuclear Reactor &amp; Fuel Design Engineering",
+   "ok": false,
+   "err": null,
+   "og": "X-energy",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investors.x-energy.com",
+   "status": null,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "The read operation timed out",
+   "name_match": false,
+   "verdict": "unreachable"
+  }
+ },
+ {
+  "id": "bbai",
+  "home": {
+   "url": "https://bigbear.ai",
+   "status": 200,
+   "final": "https://bigbear.ai",
+   "title": "Mission Ready AI Solutions - BigBear.ai",
+   "ok": false,
+   "err": null,
+   "og": "BigBear.ai",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://ir.bigbear.ai",
+   "status": 200,
+   "final": "https://ir.bigbear.ai",
+   "title": "BigBear.ai Holdings, Inc. (BBAI)",
+   "ok": false,
+   "err": null,
+   "og": "BigBear.ai Holdings, Inc.",
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "veri",
+  "home": {
+   "url": "https://www.veritone.com",
+   "status": 200,
+   "final": "https://www.veritone.com",
+   "title": "Homepage - Veritone",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investors.veritone.com/",
+   "status": 200,
+   "final": "https://investors.veritone.com/",
+   "title": "Investor Relations | Veritone, Inc. (VERI)",
+   "ok": false,
+   "err": null,
+   "og": "Veritone, Inc.",
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "asts",
+  "home": {
+   "url": "https://ast-science.com",
+   "status": 200,
+   "final": "https://ast-science.com",
+   "title": "Home - AST SpaceMobile",
+   "ok": false,
+   "err": null,
+   "og": "AST SpaceMobile",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investors.ast-science.com",
+   "status": 200,
+   "final": "https://investors.ast-science.com",
+   "title": "Investors - AST SpaceMobile",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "rklb",
+  "home": {
+   "url": "https://www.rocketlabusa.com",
+   "status": 200,
+   "final": "https://rocketlabcorp.com/",
+   "title": "Rocket Lab | The Space Company | Rocket Lab",
+   "ok": false,
+   "err": null,
+   "og": "Rocket Lab",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investors.rocketlabcorp.com",
+   "status": null,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "The read operation timed out",
+   "name_match": false,
+   "verdict": "unreachable"
+  }
+ },
+ {
+  "id": "apld",
+  "home": {
+   "url": "https://applieddigital.com",
+   "status": 200,
+   "final": "https://www.applieddigital.com/",
+   "title": "Applied Digital Corporation (APLD)",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://ir.applieddigital.com",
+   "status": 200,
+   "final": "https://ir.applieddigital.com",
+   "title": "Applied Digital Corporation (APLD)",
+   "ok": false,
+   "err": null,
+   "og": "Applied Digital Corporation",
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "amazon",
+  "home": {
+   "url": "https://www.amazon.com",
+   "status": 200,
+   "final": "https://www.amazon.com",
+   "title": "&nbsp;",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": false,
+   "verdict": "reachable_nomatch"
+  },
+  "ir": {
+   "url": "https://ir.aboutamazon.com",
+   "status": 200,
+   "final": "https://ir.aboutamazon.com/overview/default.aspx",
+   "title": "Amazon.com, Inc. - Overview",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "naut",
+  "home": {
+   "url": "https://nautilus.bio",
+   "status": 200,
+   "final": "https://www.nautilus.bio/",
+   "title": "Unlocking the proteome to fuel a new era of scientific discovery",
+   "ok": false,
+   "err": null,
+   "og": "Nautilus Biotechnology",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investors.nautilus.bio",
+   "status": null,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "The read operation timed out",
+   "name_match": false,
+   "verdict": "unreachable"
+  }
+ },
+ {
+  "id": "rxrx",
+  "home": {
+   "url": "https://www.recursion.com",
+   "status": 200,
+   "final": "https://www.recursion.com",
+   "title": "Pioneering AI Drug Discovery | Recursion",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://ir.recursion.com",
+   "status": null,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "The read operation timed out",
+   "name_match": false,
+   "verdict": "unreachable"
+  }
+ },
+ {
+  "id": "tem",
+  "home": {
+   "url": "https://www.tempus.com",
+   "status": 429,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "HTTP 429",
+   "name_match": false,
+   "verdict": "blocked"
+  },
+  "ir": {
+   "url": "https://investors.tempus.com",
+   "status": null,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "The read operation timed out",
+   "name_match": false,
+   "verdict": "unreachable"
+  }
+ },
+ {
+  "id": "ibrx",
+  "home": {
+   "url": "https://immunitybio.com",
+   "status": 200,
+   "final": "https://immunitybio.com",
+   "title": "Immunotherapy by ImmunityBio - Cancer Vaccine Research",
+   "ok": false,
+   "err": null,
+   "og": "ImmunityBio",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://ir.immunitybio.com/",
+   "status": null,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "The read operation timed out",
+   "name_match": false,
+   "verdict": "unreachable"
+  }
+ },
+ {
+  "id": "abcl",
+  "home": {
+   "url": "https://www.abcellera.com",
+   "status": 200,
+   "final": "https://www.abcellera.com",
+   "title": "AbCellera",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investors.abcellera.com",
+   "status": 200,
+   "final": "https://investors.abcellera.com/overview/default.aspx",
+   "title": "AbCellera Biologics Inc. - Investor Relations",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "inkt",
+  "home": {
+   "url": "https://www.minktherapeutics.com",
+   "status": 202,
+   "final": "https://www.minktherapeutics.com",
+   "title": null,
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": false,
+   "verdict": "reachable_nomatch"
+  },
+  "ir": null
+ },
+ {
+  "id": "bfly",
+  "home": {
+   "url": "https://www.butterflynetwork.com",
+   "status": 200,
+   "final": "https://www.butterflynetwork.com",
+   "title": "The clear answer in point-of-care ultrasound | Butterfly iQ3",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://ir.butterflynetwork.com",
+   "status": 200,
+   "final": "https://ir.butterflynetwork.com/overview/default.aspx",
+   "title": "Butterfly Network, Inc. - Investor Relations",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "coinbase",
+  "home": {
+   "url": "https://www.coinbase.com",
+   "status": 200,
+   "final": "https://www.coinbase.com",
+   "title": "Coinbase - Buy and Sell Bitcoin, Ethereum, and more with trust",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investor.coinbase.com",
+   "status": 200,
+   "final": "https://investor.coinbase.com/home/default.aspx",
+   "title": "Coinbase - Investor Relations",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "rxt",
+  "home": {
+   "url": "https://www.rackspace.com",
+   "status": 200,
+   "final": "https://www.rackspace.com",
+   "title": "Rackspace Technology | Where Enterprise AI runs and outcomes scale",
+   "ok": false,
+   "err": null,
+   "og": "Rackspace Technology",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://ir.rackspace.com",
+   "status": null,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "The read operation timed out",
+   "name_match": false,
+   "verdict": "unreachable"
+  }
+ },
+ {
+  "id": "satl",
+  "home": {
+   "url": "https://satellogic.com",
+   "status": 200,
+   "final": "https://satellogic.com",
+   "title": "Home - Satellogic",
+   "ok": false,
+   "err": null,
+   "og": "Satellogic",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investors.satellogic.com/",
+   "status": null,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "The read operation timed out",
+   "name_match": false,
+   "verdict": "unreachable"
+  }
+ },
+ {
+  "id": "net",
+  "home": {
+   "url": "https://www.cloudflare.com",
+   "status": 200,
+   "final": "https://www.cloudflare.com",
+   "title": "Cloudflare: Build for the agent era",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://cloudflare.net",
+   "status": 200,
+   "final": "https://cloudflare.net/home/default.aspx",
+   "title": "Cloudflare, Inc. - Investor Relations",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "tsmc",
+  "home": {
+   "url": "https://www.tsmc.com",
+   "status": 200,
+   "final": "https://www.tsmc.com/english",
+   "title": "Taiwan Semiconductor Manufacturing Company Limited",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investor.tsmc.com",
+   "status": 200,
+   "final": "https://investor.tsmc.com/english",
+   "title": "Investors - Taiwan Semiconductor Manufacturing Company Limited",
+   "ok": false,
+   "err": null,
+   "og": "Taiwan Semiconductor Manufacturing Company Limited",
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "micron",
+  "home": {
+   "url": "https://www.micron.com",
+   "status": 200,
+   "final": "https://www.micron.com",
+   "title": "Micron Technology | Global Leader in Memory and Storage Solutions | Micron Technology Inc.",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investors.micron.com",
+   "status": 200,
+   "final": "https://investors.micron.com/overview/default.aspx",
+   "title": "Micron Technology, Inc. - Investor Relations",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "foxconn",
+  "home": {
+   "url": "https://www.foxconn.com",
+   "status": 200,
+   "final": "https://www.foxconn.com",
+   "title": null,
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": false,
+   "verdict": "reachable_nomatch"
+  },
+  "ir": {
+   "url": "https://www.foxconn.com/en-us/investor-relations",
+   "status": 200,
+   "final": "https://www.foxconn.com/en-us",
+   "title": "Home - Hon Hai Technology Group",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "nasa",
+  "home": {
+   "url": "https://www.nasa.gov",
+   "status": 200,
+   "final": "https://www.nasa.gov",
+   "title": "NASA",
+   "ok": false,
+   "err": null,
+   "og": "NASA",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "tmobile",
+  "home": {
+   "url": "https://www.t-mobile.com",
+   "status": 200,
+   "final": "https://www.t-mobile.com",
+   "title": "T-Mobile® Official Site | Best 5G Network &amp; Unlimited Data Plans",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investor.t-mobile.com",
+   "status": null,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "The read operation timed out",
+   "name_match": false,
+   "verdict": "unreachable"
+  }
+ },
+ {
+  "id": "united",
+  "home": {
+   "url": "https://www.united.com",
+   "status": 200,
+   "final": "https://www.united.com/",
+   "title": null,
+   "ok": false,
+   "err": "The read operation timed out",
+   "name_match": true,
+   "verdict": "verified",
+   "verified_by_curl": true
+  },
+  "ir": {
+   "url": "https://ir.united.com",
+   "status": null,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "The read operation timed out",
+   "name_match": false,
+   "verdict": "unreachable"
+  }
+ },
+ {
+  "id": "panasonic",
+  "home": {
+   "url": "https://holdings.panasonic",
+   "status": 403,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "HTTP 403",
+   "name_match": false,
+   "verdict": "blocked"
+  },
+  "ir": {
+   "url": "https://holdings.panasonic/global/corporate/investors.html",
+   "status": 403,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "HTTP 403",
+   "name_match": false,
+   "verdict": "blocked"
+  }
+ },
+ {
+  "id": "rotem",
+  "home": {
+   "url": "https://www.hyundai-rotem.co.kr",
+   "status": 200,
+   "final": "https://www.hyundai-rotem.co.kr",
+   "title": "현대로템",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": null
+ },
+ {
+  "id": "kal",
+  "home": {
+   "url": "https://www.koreanair.com",
+   "status": 403,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "HTTP 403",
+   "name_match": false,
+   "verdict": "blocked"
+  },
+  "ir": null
+ },
+ {
+  "id": "joby",
+  "home": {
+   "url": "https://www.jobyaviation.com",
+   "status": 200,
+   "final": "https://www.jobyaviation.com",
+   "title": "Joby Aviation",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://ir.jobyaviation.com",
+   "status": 200,
+   "final": "https://ir.jobyaviation.com",
+   "title": "Investor Relations :: Joby Aero, Inc. (JOBY)",
+   "ok": false,
+   "err": null,
+   "og": "Joby Aero, Inc.",
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "cohr",
+  "home": {
+   "url": "https://www.coherent.com",
+   "status": 200,
+   "final": "https://www.coherent.com",
+   "title": "Global Leader in Materials, Networking, and Lasers | Coherent",
+   "ok": false,
+   "err": null,
+   "og": "Coherent Inc",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://ir.coherent.com",
+   "status": null,
+   "final": null,
+   "title": null,
+   "ok": false,
+   "err": "The read operation timed out",
+   "name_match": false,
+   "verdict": "unreachable"
+  }
+ },
+ {
+  "id": "snps",
+  "home": {
+   "url": "https://www.synopsys.com",
+   "status": 200,
+   "final": "https://www.synopsys.com",
+   "title": "Synopsys | EDA Tools, Semiconductor IP &amp; Systems Verification",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investor.synopsys.com",
+   "status": 200,
+   "final": "https://investor.synopsys.com/overview/default.aspx",
+   "title": "Synopsys, Inc. | Investor Relations &amp; Investor Resources",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "lite",
+  "home": {
+   "url": "https://www.lumentum.com",
+   "status": 200,
+   "final": "https://www.lumentum.com/en",
+   "title": "Homepage | Lumentum",
+   "ok": false,
+   "err": null,
+   "og": "Lumentum",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investor.lumentum.com",
+   "status": 200,
+   "final": "https://investor.lumentum.com/overview/default.aspx",
+   "title": "Lumentum - Investor Relations",
+   "ok": false,
+   "err": null,
+   "og": null,
+   "name_match": true,
+   "verdict": "verified"
+  }
+ },
+ {
+  "id": "genb",
+  "home": {
+   "url": "https://generatebiomedicines.com",
+   "status": 200,
+   "final": "https://generatebiomedicines.com",
+   "title": "Home | Generate:Biomedicines",
+   "ok": false,
+   "err": null,
+   "og": "Generate:Biomedicines",
+   "name_match": true,
+   "verdict": "verified"
+  },
+  "ir": {
+   "url": "https://investors.generatebiomedicines.com",
+   "status": 200,
+   "final": "https://investors.generatebiomedicines.com",
+   "title": "Home - Generate:Biomedicines",
+   "ok": false,
+   "err": null,
+   "og": "Generate:Biomedicines",
+   "name_match": true,
+   "verdict": "verified"
+  }
+ }
+]

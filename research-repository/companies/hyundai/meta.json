@@ -1,0 +1,13 @@
+{
+  "id": "hyundai",
+  "name": "현대자동차그룹",
+  "ticker": "005380",
+  "layer": "단일 사업",
+  "cat": "huang",
+  "listed": true,
+  "seeded_from": [
+    "src/report_rows.json",
+    "src/data.js",
+    "src/lens_data.js"
+  ]
+}

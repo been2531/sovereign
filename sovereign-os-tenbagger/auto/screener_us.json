@@ -1,0 +1,1057 @@
+{
+ "as_of": "2026-12-12",
+ "market": "us",
+ "source": "sec+nasdaq",
+ "size": 10338,
+ "growth_source": "SEC frames RevenueFromContractWithCustomerExcludingAssessedTax CY2026Q3 vs CY2025Q3",
+ "stats": {
+  "input": 10338,
+  "spac": 765,
+  "fund": 207,
+  "financial": 603,
+  "derivative": 53,
+  "no_cap": 3330,
+  "size": 1743,
+  "price": 35,
+  "growth": 68,
+  "keyword": 0,
+  "sector": 0,
+  "non_sovereign": 3498,
+  "out": 36,
+  "big_passed": 7,
+  "seed_added": 15,
+  "seed_missing": 0
+ },
+ "candidates": [
+  {
+   "ticker": "SPCX",
+   "name": "SPACE EXPLORATION TECHNOLOGIES CORP",
+   "cik": 1181412,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 1890076636382.0,
+   "price": 139.17,
+   "growth": 1.6138809182209468,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "space"
+   ],
+   "moat_role": "platform",
+   "moat_priority": 3,
+   "industry": "Computer Software: Programming, Data Processing",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks Inc",
+   "cik": 1327567,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 360377950000.0,
+   "price": 438.95,
+   "growth": 0.39248181083265976,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "ai_infra"
+   ],
+   "moat_role": "bottleneck",
+   "moat_priority": 2,
+   "industry": "Computer peripheral equipment",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "ANET",
+   "name": "Arista Networks, Inc.",
+   "cik": 1596532,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 237519638980.0,
+   "price": 188.0,
+   "growth": 0.5845427370792358,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "ai_infra"
+   ],
+   "moat_role": "bottleneck",
+   "moat_priority": 2,
+   "industry": "Computer Communications Equipment",
+   "sector_name": "Telecommunications",
+   "tag_source": "seed_manual"
+  },
+  {
+   "ticker": "HWM",
+   "name": "Howmet Aerospace Inc.",
+   "cik": 4281,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 88252792546.0,
+   "price": 221.93,
+   "growth": 0.29392053614169455,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "space"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Metal Fabrications",
+   "sector_name": "Industrials"
+  },
+  {
+   "ticker": "NXPI",
+   "name": "NXP Semiconductors N.V.",
+   "cik": 1413447,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 63320751645.0,
+   "price": 251.22,
+   "growth": 0.19319256224393322,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "semiconductor"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Semiconductors",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "MPWR",
+   "name": "MONOLITHIC POWER SYSTEMS, INC.",
+   "cik": 1280452,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 62834154240.0,
+   "price": 1288.43,
+   "growth": 0.6311016636461306,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "grid_power",
+    "semiconductor"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Semiconductors",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "RKLB",
+   "name": "Rocket Lab Corp",
+   "cik": 1819994,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 35772383789.0,
+   "price": 56.6,
+   "growth": 0.7270698994067577,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "space",
+    "defense"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Military/Government/Technical",
+   "sector_name": "Industrials",
+   "tag_source": "seed_manual"
+  },
+  {
+   "ticker": "LSCC",
+   "name": "LATTICE SEMICONDUCTOR CORP",
+   "cik": 855658,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 19457896786.0,
+   "price": 136.81,
+   "growth": 1.1825060555384743,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "semiconductor"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Semiconductors",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "NVT",
+   "name": "nVent Electric plc",
+   "cik": 1720635,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 17636812268.0,
+   "price": 109.14,
+   "growth": 0.43728652751423147,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "grid_power"
+   ],
+   "moat_role": "bottleneck",
+   "moat_priority": 2,
+   "industry": "Industrial Machinery/Components",
+   "sector_name": "Industrials"
+  },
+  {
+   "ticker": "IONQ",
+   "name": "IonQ, Inc.",
+   "cik": 1824920,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 13888771289.0,
+   "price": 30.005,
+   "growth": 3.3603822806401444,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "quantum"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "EDP Services",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "LECO",
+   "name": "LINCOLN ELECTRIC HOLDINGS INC",
+   "cik": 59527,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 13665969053.0,
+   "price": 252.34,
+   "growth": 0.15081975863787855,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "grid_power"
+   ],
+   "moat_role": "bottleneck",
+   "moat_priority": 2,
+   "industry": "Industrial Machinery/Components",
+   "sector_name": "Industrials"
+  },
+  {
+   "ticker": "TEM",
+   "name": "Tempus AI, Inc.",
+   "cik": 1717115,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 10733965895.0,
+   "price": 54.55,
+   "growth": 0.23138722823647684,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "ai_infra"
+   ],
+   "moat_role": "platform",
+   "moat_priority": 3,
+   "industry": "Computer Software: Programming, Data Processing",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "ALSN",
+   "name": "Allison Transmission Holdings Inc",
+   "cik": 1411207,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 10095082565.0,
+   "price": 122.91,
+   "growth": 1.2135642135642137,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "grid_power"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Auto Parts:O.E.M.",
+   "sector_name": "Consumer Discretionary"
+  },
+  {
+   "ticker": "CRSP",
+   "name": "CRISPR Therapeutics AG",
+   "cik": 1674416,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 4323326235.0,
+   "price": 44.57,
+   "growth": 13.250843644544432,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "platform_bio"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
+   "sector_name": "Health Care"
+  },
+  {
+   "ticker": "PDYN",
+   "name": "Palladyne AI Corp.",
+   "cik": 1826681,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 163135046.0,
+   "price": 3.175,
+   "growth": 8.95,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "ai_infra"
+   ],
+   "moat_role": "platform",
+   "moat_priority": 3,
+   "industry": "Computer Software: Prepackaged Software",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "ZYME",
+   "name": "Zymeworks Inc.",
+   "cik": 1937653,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 1774779066.0,
+   "price": 25.71,
+   "growth": 8.287318027087709,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "platform_bio"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Biotechnology: Pharmaceutical Preparations",
+   "sector_name": "Health Care"
+  },
+  {
+   "ticker": "STDN",
+   "name": "Standard Nuclear, Inc.",
+   "cik": 2086716,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 1036944447.0,
+   "price": 6.57,
+   "growth": 5.814218912623001,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "next_energy"
+   ],
+   "moat_role": "platform",
+   "moat_priority": 3,
+   "industry": "Major Chemicals",
+   "sector_name": "Basic Materials"
+  },
+  {
+   "ticker": "LUNR",
+   "name": "Intuitive Machines, Inc.",
+   "cik": 1844452,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 2294100593.0,
+   "price": 9.87,
+   "growth": 4.28087551728872,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "space"
+   ],
+   "moat_role": "bottleneck",
+   "moat_priority": 2,
+   "industry": "Industrial Machinery/Components",
+   "sector_name": "Industrials"
+  },
+  {
+   "ticker": "SERV",
+   "name": "Serve Robotics Inc. /DE/",
+   "cik": 1832483,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 172693538.0,
+   "price": 1.965,
+   "growth": 3.1266375545851526,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "robotics"
+   ],
+   "moat_role": "bottleneck",
+   "moat_priority": 2,
+   "industry": "Industrial Machinery/Components",
+   "sector_name": "Industrials"
+  },
+  {
+   "ticker": "FLY",
+   "name": "Firefly Aerospace Inc.",
+   "cik": 1860160,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 3505536715.0,
+   "price": 20.41,
+   "growth": 2.5961401000714797,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "space"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Military/Government/Technical",
+   "sector_name": "Industrials"
+  },
+  {
+   "ticker": "RXRX",
+   "name": "RECURSION PHARMACEUTICALS, INC.",
+   "cik": 1601830,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 1762408703.0,
+   "price": 2.83,
+   "growth": 2.584927536231884,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "platform_bio"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
+   "sector_name": "Health Care"
+  },
+  {
+   "ticker": "AUR",
+   "name": "Aurora Innovation, Inc.",
+   "cik": 1828108,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 6758398082.0,
+   "price": 3.345,
+   "growth": 2.0,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "robotics"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "EDP Services",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "MP",
+   "name": "MP Materials Corp. / DE",
+   "cik": 1801368,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 6468453509.0,
+   "price": 36.285,
+   "growth": 1.7571751349130769,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "defense",
+    "grid_power",
+    "materials"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Metal Mining",
+   "sector_name": "Basic Materials",
+   "tag_source": "seed_manual"
+  },
+  {
+   "ticker": "FPS",
+   "name": "Forgent Power Solutions, Inc.",
+   "cik": 2080126,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 6402139536.0,
+   "price": 21.03,
+   "growth": 0.6894102529706221,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "grid_power"
+   ],
+   "moat_role": "bottleneck",
+   "moat_priority": 2,
+   "industry": "Industrial Machinery/Components",
+   "sector_name": "Energy"
+  },
+  {
+   "ticker": "CDP",
+   "name": "COPT DEFENSE PROPERTIES",
+   "cik": 860546,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 3529592216.0,
+   "price": 31.12,
+   "growth": 0.582086034177961,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "defense"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Real Estate Investment Trusts",
+   "sector_name": "Real Estate"
+  },
+  {
+   "ticker": "BFLY",
+   "name": "Butterfly Network, Inc.",
+   "cik": 1804176,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 1527207637.0,
+   "price": 5.71,
+   "growth": 0.5169621666899344,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "ai_infra"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Medical Electronics",
+   "sector_name": "Health Care"
+  },
+  {
+   "ticker": "AADX",
+   "name": "Applied Aerospace & Defense, Inc.",
+   "cik": 2118195,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 1475688514.0,
+   "price": 8.56,
+   "growth": 0.485993666133403,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "space",
+    "defense"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Military/Government/Technical",
+   "sector_name": "Industrials"
+  },
+  {
+   "ticker": "QMCO",
+   "name": "QUANTUM CORP /DE/",
+   "cik": 709283,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 622040005.0,
+   "price": 15.725,
+   "growth": 0.42908395120784504,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "quantum"
+   ],
+   "moat_role": "bottleneck",
+   "moat_priority": 2,
+   "industry": "Electronic Components",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "NVTS",
+   "name": "Navitas Semiconductor Corp",
+   "cik": 1821769,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 1859601943.0,
+   "price": 6.9,
+   "growth": 0.3836036392405062,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "semiconductor"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Semiconductors",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "KTOS",
+   "name": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
+   "cik": 1069258,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 6199846618.0,
+   "price": 32.93,
+   "growth": 0.3573072497123131,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "defense",
+    "space"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Military/Government/Technical",
+   "sector_name": "Industrials",
+   "tag_source": "seed_manual"
+  },
+  {
+   "ticker": "BBAI",
+   "name": "BigBear.ai Holdings, Inc.",
+   "cik": 1836981,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 835213310.0,
+   "price": 1.735,
+   "growth": 0.31493829767975146,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "ai_infra"
+   ],
+   "moat_role": "platform",
+   "moat_priority": 3,
+   "industry": "Computer Software: Prepackaged Software",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "INDI",
+   "name": "indie Semiconductor, Inc.",
+   "cik": 1841925,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 408151724.0,
+   "price": 1.695,
+   "growth": 0.3086109248081079,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "semiconductor"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Semiconductors",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "IE",
+   "name": "Ivanhoe Electric Inc.",
+   "cik": 1879016,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 859908877.0,
+   "price": 5.387,
+   "growth": 0.2990825688073395,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "grid_power"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Metal Mining",
+   "sector_name": "Basic Materials"
+  },
+  {
+   "ticker": "ATEN",
+   "name": "A10 Networks, Inc.",
+   "cik": 1580808,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 2952607664.0,
+   "price": 36.92,
+   "growth": 0.22579738089499468,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "ai_infra"
+   ],
+   "moat_role": "bottleneck",
+   "moat_priority": 2,
+   "industry": "Computer Communications Equipment",
+   "sector_name": "Telecommunications"
+  },
+  {
+   "ticker": "QBTS",
+   "name": "D-Wave Quantum Inc.",
+   "cik": 1907982,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 3478666059.0,
+   "price": 9.23,
+   "growth": 0.20700722118213433,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "quantum"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "EDP Services",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "PRCT",
+   "name": "PROCEPT BioRobotics Corp",
+   "cik": 1588978,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 1460842112.0,
+   "price": 25.39,
+   "growth": 0.17958164820526368,
+   "instrument": "operating",
+   "screen_source": "",
+   "sector_tags": [
+    "robotics"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "industry": "Medical/Dental Instruments",
+   "sector_name": "Health Care"
+  },
+  {
+   "ticker": "PLTR",
+   "name": "Palantir Technologies Inc.",
+   "cik": 1321655,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 435444383501.0,
+   "price": 180.72,
+   "instrument": "operating",
+   "growth": 0.9587051643733087,
+   "seed": true,
+   "cap_exempt": true,
+   "screen_source": "seed",
+   "sector_tags": [
+    "ai_infra",
+    "cyber"
+   ],
+   "moat_role": "platform",
+   "moat_priority": 3,
+   "tag_source": "seed_manual",
+   "industry": "Computer Software: Prepackaged Software",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "ISRG",
+   "name": "INTUITIVE SURGICAL INC",
+   "cik": 1035267,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 137142654152.0,
+   "price": 395.63,
+   "instrument": "operating",
+   "growth": 0.21699732545606953,
+   "seed": true,
+   "cap_exempt": true,
+   "screen_source": "seed",
+   "sector_tags": [
+    "robotics"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "tag_source": "seed_manual",
+   "industry": "Industrial Specialties",
+   "sector_name": "Health Care"
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA CORP",
+   "cik": 1045810,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 3012240000000.0,
+   "price": 125.51,
+   "instrument": "operating",
+   "growth": null,
+   "seed": true,
+   "cap_exempt": true,
+   "screen_source": "seed",
+   "sector_tags": [
+    "semiconductor",
+    "ai_infra"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "tag_source": "seed_manual",
+   "industry": "Semiconductors",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "ASML",
+   "name": "ASML HOLDING NV",
+   "cik": 937966,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 480669786728.0,
+   "price": 1247.14,
+   "instrument": "operating",
+   "growth": null,
+   "seed": true,
+   "cap_exempt": true,
+   "screen_source": "seed",
+   "sector_tags": [
+    "semiconductor"
+   ],
+   "moat_role": "bottleneck",
+   "moat_priority": 2,
+   "tag_source": "seed_manual",
+   "industry": "Industrial Machinery/Components",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "VRT",
+   "name": "Vertiv Holdings Co",
+   "cik": 1674101,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 65645100572.0,
+   "price": 170.48,
+   "instrument": "operating",
+   "growth": 0.6117796546827117,
+   "seed": true,
+   "cap_exempt": true,
+   "screen_source": "seed",
+   "sector_tags": [
+    "grid_power",
+    "ai_infra"
+   ],
+   "moat_role": "bottleneck",
+   "moat_priority": 2,
+   "tag_source": "seed_manual",
+   "industry": "Industrial Machinery/Components",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "POWL",
+   "name": "POWELL INDUSTRIES INC",
+   "cik": 80420,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 5370333220.0,
+   "price": 147.3,
+   "instrument": "operating",
+   "growth": null,
+   "seed": true,
+   "cap_exempt": true,
+   "screen_source": "seed",
+   "sector_tags": [
+    "grid_power"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "tag_source": "seed_manual",
+   "industry": "Electrical Products",
+   "sector_name": "Energy"
+  },
+  {
+   "ticker": "GEV",
+   "name": "GE Vernova Inc.",
+   "cik": 1996810,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 183138002277.0,
+   "price": 691.93,
+   "instrument": "operating",
+   "growth": 0.26813120674089674,
+   "seed": true,
+   "cap_exempt": true,
+   "screen_source": "seed",
+   "sector_tags": [
+    "grid_power"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "tag_source": "seed_manual",
+   "industry": "Consumer Electronics/Appliances",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "CDNS",
+   "name": "CADENCE DESIGN SYSTEMS INC",
+   "cik": 813672,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 81575620490.0,
+   "price": 297.31,
+   "instrument": "operating",
+   "growth": 0.21994670004884842,
+   "seed": true,
+   "cap_exempt": true,
+   "screen_source": "seed",
+   "sector_tags": [
+    "simulation",
+    "semiconductor"
+   ],
+   "moat_role": "platform",
+   "moat_priority": 3,
+   "tag_source": "seed_manual",
+   "industry": "Computer Software: Prepackaged Software",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "TER",
+   "name": "TERADYNE, INC",
+   "cik": 97210,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 32951689946.0,
+   "price": 211.06,
+   "instrument": "operating",
+   "growth": null,
+   "seed": true,
+   "cap_exempt": true,
+   "screen_source": "seed",
+   "sector_tags": [
+    "semiconductor"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "tag_source": "seed_manual",
+   "industry": "Electrical Products",
+   "sector_name": "Industrials"
+  },
+  {
+   "ticker": "ONTO",
+   "name": "ONTO INNOVATION INC.",
+   "cik": 704532,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 8243958141.0,
+   "price": 167.955,
+   "instrument": "operating",
+   "growth": 0.8779154235012123,
+   "seed": true,
+   "cap_exempt": true,
+   "screen_source": "seed",
+   "sector_tags": [
+    "semiconductor"
+   ],
+   "moat_role": "bottleneck",
+   "moat_priority": 2,
+   "tag_source": "seed_manual",
+   "industry": "Industrial Machinery/Components",
+   "sector_name": "Industrials"
+  },
+  {
+   "ticker": "MTSI",
+   "name": "MACOM Technology Solutions Holdings, Inc.",
+   "cik": 1493594,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 16687472974.0,
+   "price": 217.32,
+   "instrument": "operating",
+   "growth": null,
+   "seed": true,
+   "cap_exempt": true,
+   "screen_source": "seed",
+   "sector_tags": [
+    "semiconductor"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "tag_source": "seed_manual",
+   "industry": "Semiconductors",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "KRMN",
+   "name": "Karman Holdings Inc.",
+   "cik": 2040127,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 4685066578.0,
+   "price": 35.35,
+   "instrument": "operating",
+   "growth": 0.6555379473999687,
+   "seed": true,
+   "cap_exempt": true,
+   "screen_source": "seed",
+   "sector_tags": [
+    "defense",
+    "space"
+   ],
+   "moat_role": "finished",
+   "moat_priority": 1,
+   "tag_source": "seed_manual",
+   "industry": "Military/Government/Technical",
+   "sector_name": "Industrials"
+  },
+  {
+   "ticker": "PL",
+   "name": "Planet Labs PBC",
+   "cik": 1836833,
+   "exchange": "NYSE",
+   "market": "US",
+   "market_cap": 4511715064.0,
+   "price": 12.4,
+   "instrument": "operating",
+   "growth": 0.31771974302803563,
+   "seed": true,
+   "cap_exempt": true,
+   "screen_source": "seed",
+   "sector_tags": [
+    "space"
+   ],
+   "moat_role": "bottleneck",
+   "moat_priority": 2,
+   "tag_source": "seed_manual",
+   "industry": "Radio And Television Broadcasting And Communications Equipment",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "ONDS",
+   "name": "Ondas Inc.",
+   "cik": 1646188,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 2435256887.0,
+   "price": 4.105,
+   "instrument": "operating",
+   "growth": null,
+   "seed": true,
+   "cap_exempt": true,
+   "screen_source": "seed",
+   "sector_tags": [
+    "defense",
+    "robotics"
+   ],
+   "moat_role": "bottleneck",
+   "moat_priority": 2,
+   "tag_source": "seed_manual",
+   "industry": "Radio And Television Broadcasting And Communications Equipment",
+   "sector_name": "Technology"
+  },
+  {
+   "ticker": "OUST",
+   "name": "Ouster, Inc.",
+   "cik": 1816581,
+   "exchange": "Nasdaq",
+   "market": "US",
+   "market_cap": 2019831666.0,
+   "price": 27.67,
+   "instrument": "operating",
+   "growth": 0.5009487666034156,
+   "seed": true,
+   "cap_exempt": true,
+   "screen_source": "seed",
+   "sector_tags": [
+    "robotics"
+   ],
+   "moat_role": "bottleneck",
+   "moat_priority": 2,
+   "tag_source": "seed_manual",
+   "industry": "Industrial Machinery/Components",
+   "sector_name": "Industrials"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "revenue_q": [
+  {
+   "period": "2025-12-31",
+   "val": 2487800000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": 2709000000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": 3035700000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": 3657600000.0
+  }
+ ],
+ "gross_profit_q": [
+  {
+   "period": "2025-12-31",
+   "val": 1563800000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": 1676800000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": 1910300000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": 2325700000.0
+  }
+ ],
+ "operating_income_q": [
+  {
+   "period": "2025-12-31",
+   "val": 1032900000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": 1157800000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": 1378000000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": 1642400000.0
+  }
+ ],
+ "net_income_q": [
+  {
+   "period": "2025-12-31",
+   "val": 955800000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": 1022900000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": 1212900000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": 1560400000.0
+  }
+ ],
+ "ocf_q": [
+  {
+   "period": "2025-12-31",
+   "val": 1261900000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": 1693500000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": 1083000000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": 1200900000.0
+  }
+ ],
+ "capex_q": [
+  {
+   "period": "2025-12-31",
+   "val": -37000000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": -54500000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": -29700000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": -100700000.0
+  }
+ ],
+ "cash": 14359000000.0,
+ "short_term_debt": 0.0,
+ "total_debt": 0.0,
+ "ticker": "ANET",
+ "name": "Arista Networks",
+ "market": "US",
+ "price": 193.32,
+ "market_cap": 244240939402.0,
+ "sector_tags": [
+  "ai_infra",
+  "cyber"
+ ],
+ "moat_role": "platform",
+ "shares_series": [],
+ "facts_source": [
+  "nasdaq_financials"
+ ],
+ "sources": [],
+ "revenue_fy": 9005700000.0,
+ "revenue_fy_prev": 7003100000.0,
+ "text": {
+  "text_scanned": true,
+  "going_concern_doubt": false,
+  "form": "10-Q",
+  "filed": "2026-11-05"
+ },
+ "top_customer_pct": 0.42,
+ "recurring_revenue_share": 0.55,
+ "platform_verified": true,
+ "_fixture_note": "2026-12-10 드라이런 때 Nasdaq 재무 API(분기·연간)와 Yahoo 주식수에서 받은 실제 값. 금액 단위 USD. 최대 2곳 42%는 2026-12-09 리서치 문서 값."
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://thiel-network-dashboard.local/schema/edge.schema.json",
+  "title": "NetworkEdge",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "source", "target", "type", "confidence"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "source": { "type": "string", "minLength": 1 },
+    "target": { "type": "string", "minLength": 1 },
+    "type": { "type": "string", "minLength": 1 },
+    "confidence": {
+      "type": "string",
+      "enum": ["확인", "부분확인", "미확인"]
+    },
+    "start": {
+      "type": ["string", "null"],
+      "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+    },
+    "end": {
+      "type": ["string", "null"],
+      "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+    },
+    "period_raw": { "type": ["string", "null"] },
+    "evidence": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "strength": { "type": ["string", "null"] },
+    "note": { "type": ["string", "null"] }
+  }
+}

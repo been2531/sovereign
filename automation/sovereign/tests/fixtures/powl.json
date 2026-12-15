@@ -1,0 +1,139 @@
+{
+ "revenue_q": [
+  {
+   "period": "2025-12-31",
+   "val": 251184000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": 296615000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": 311740000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": 396707000.0
+  }
+ ],
+ "gross_profit_q": [
+  {
+   "period": "2025-12-31",
+   "val": 71418000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": 87936000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": 95299000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": 138329000.0
+  }
+ ],
+ "operating_income_q": [
+  {
+   "period": "2025-12-31",
+   "val": 42771000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": 57581000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": 64076000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": 100560000.0
+  }
+ ],
+ "net_income_q": [
+  {
+   "period": "2025-12-31",
+   "val": 41390000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": 45887000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": 52160000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": 81548000.0
+  }
+ ],
+ "ocf_q": [
+  {
+   "period": "2025-12-31",
+   "val": 43638000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": 51173000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": 100227000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": 238652000.0
+  }
+ ],
+ "capex_q": [
+  {
+   "period": "2025-12-31",
+   "val": -2029000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": -1832000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": -6525000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": -8075000.0
+  }
+ ],
+ "cash": 868002000.0,
+ "short_term_debt": 0.0,
+ "total_debt": 0.0,
+ "ticker": "POWL",
+ "name": "Powell Industries",
+ "market": "US",
+ "price": 158.99,
+ "market_cap": 5796532781.0,
+ "sector_tags": [
+  "grid_power",
+  "ai_infra"
+ ],
+ "moat_role": "bottleneck",
+ "shares_series": [],
+ "facts_source": [
+  "nasdaq_financials"
+ ],
+ "sources": [],
+ "revenue_fy": 1256246000.0,
+ "revenue_fy_prev": 1104318000.0,
+ "text": {
+  "text_scanned": true,
+  "going_concern_doubt": false,
+  "form": "10-K",
+  "filed": "2026-11-20",
+  "program_of_record": true
+ },
+ "por_verified": true,
+ "_fixture_note": "2026-12-10 드라이런 때 Nasdaq 재무 API(분기·연간)와 Yahoo 주식수에서 받은 실제 값. 금액 단위 USD. 수주잔고 $2.7B(+96%)는 2026-12-09 리서치 문서 값."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "skh",
+  "name": "SK하이닉스",
+  "ticker": "000660",
+  "layer": "부품",
+  "cat": "huang",
+  "listed": true,
+  "seeded_from": [
+    "src/report_rows.json",
+    "src/leap_events.json",
+    "src/milestones.json",
+    "src/lens_data.js",
+    "src/data.js",
+    "src/app.js",
+    "src/proof_manual.js"
+  ]
+}

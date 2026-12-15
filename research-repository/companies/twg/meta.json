@@ -1,0 +1,17 @@
+{
+  "id": "twg",
+  "name": "TWG Global",
+  "ticker": "비상장",
+  "layer": "단일 사업",
+  "cat": "karp",
+  "listed": false,
+  "seeded_from": [
+    "src/report_rows.json",
+    "src/leap_events.json",
+    "src/milestones.json",
+    "src/lens_data.js",
+    "src/data.js",
+    "src/app.js",
+    "src/proof_manual.js"
+  ]
+}

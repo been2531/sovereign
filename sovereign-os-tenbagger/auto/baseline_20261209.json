@@ -1,0 +1,323 @@
+{
+ "schema_version": 2,
+ "as_of": "2026-12-09",
+ "source": "sovereign-os-tenbagger/five_stage_final_verdict_20261209.md",
+ "note": "2026-12-09 사람이 1차 공시로 확정한 최종 판정표. 자동 파이프라인 diff의 기준 스냅샷.",
+ "verdicts": {
+  "POWL": {
+   "ticker": "POWL",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "POWL"
+  },
+  "ONTO": {
+   "ticker": "ONTO",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "ONTO"
+  },
+  "MTSI": {
+   "ticker": "MTSI",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "MTSI"
+  },
+  "CIEN": {
+   "ticker": "CIEN",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "CIEN"
+  },
+  "TER": {
+   "ticker": "TER",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "TER"
+  },
+  "ISRG": {
+   "ticker": "ISRG",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "ISRG"
+  },
+  "ANET": {
+   "ticker": "ANET",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "ANET"
+  },
+  "VRT": {
+   "ticker": "VRT",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "VRT"
+  },
+  "GEV": {
+   "ticker": "GEV",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "GEV"
+  },
+  "CDNS": {
+   "ticker": "CDNS",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "CDNS"
+  },
+  "S": {
+   "ticker": "S",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "S"
+  },
+  "RBRK": {
+   "ticker": "RBRK",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "RBRK"
+  },
+  "HPSP": {
+   "ticker": "HPSP",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "HPSP"
+  },
+  "리노공업": {
+   "ticker": "리노공업",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "리노공업"
+  },
+  "HD현대일렉트릭": {
+   "ticker": "HD현대일렉트릭",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "HD현대일렉트릭"
+  },
+  "산일전기": {
+   "ticker": "산일전기",
+   "verdict": "본진 70%",
+   "rank": 3,
+   "stage": 5,
+   "name": "산일전기"
+  },
+  "KTOS": {
+   "ticker": "KTOS",
+   "verdict": "소액 선점 30%",
+   "rank": 2,
+   "stage": 4,
+   "name": "KTOS"
+  },
+  "NVT": {
+   "ticker": "NVT",
+   "verdict": "소액 선점 30%",
+   "rank": 2,
+   "stage": 4,
+   "name": "NVT"
+  },
+  "IESC": {
+   "ticker": "IESC",
+   "verdict": "소액 선점 30%",
+   "rank": 2,
+   "stage": 4,
+   "name": "IESC"
+  },
+  "PL": {
+   "ticker": "PL",
+   "verdict": "소액 선점 30%",
+   "rank": 2,
+   "stage": 4,
+   "name": "PL"
+  },
+  "MP": {
+   "ticker": "MP",
+   "verdict": "소액 선점 30%",
+   "rank": 2,
+   "stage": 4,
+   "name": "MP"
+  },
+  "RKLB": {
+   "ticker": "RKLB",
+   "verdict": "소액 선점 30%",
+   "rank": 2,
+   "stage": 4,
+   "name": "RKLB"
+  },
+  "AVAV": {
+   "ticker": "AVAV",
+   "verdict": "소액 선점 30%",
+   "rank": 2,
+   "stage": 4,
+   "name": "AVAV"
+  },
+  "TMDX": {
+   "ticker": "TMDX",
+   "verdict": "소액 선점 30%",
+   "rank": 2,
+   "stage": 4,
+   "name": "TMDX"
+  },
+  "대덕전자": {
+   "ticker": "대덕전자",
+   "verdict": "소액 선점 30%",
+   "rank": 2,
+   "stage": 4,
+   "name": "대덕전자"
+  },
+  "이수페타시스": {
+   "ticker": "이수페타시스",
+   "verdict": "소액 선점 30%",
+   "rank": 2,
+   "stage": 4,
+   "name": "이수페타시스"
+  },
+  "ONDS": {
+   "ticker": "ONDS",
+   "verdict": "소액 선점 30%",
+   "rank": 2,
+   "stage": 4,
+   "name": "ONDS"
+  },
+  "OUST": {
+   "ticker": "OUST",
+   "verdict": "소액 선점 30%",
+   "rank": 2,
+   "stage": 4,
+   "name": "OUST"
+  },
+  "PDYN": {
+   "ticker": "PDYN",
+   "verdict": "관찰",
+   "rank": 1,
+   "stage": 2,
+   "name": "PDYN"
+  },
+  "CAMT": {
+   "ticker": "CAMT",
+   "verdict": "관찰",
+   "rank": 1,
+   "stage": 2,
+   "name": "CAMT"
+  },
+  "LSCC": {
+   "ticker": "LSCC",
+   "verdict": "관찰",
+   "rank": 1,
+   "stage": 2,
+   "name": "LSCC"
+  },
+  "FN": {
+   "ticker": "FN",
+   "verdict": "관찰",
+   "rank": 1,
+   "stage": 2,
+   "name": "FN"
+  },
+  "KLIC": {
+   "ticker": "KLIC",
+   "verdict": "관찰",
+   "rank": 1,
+   "stage": 2,
+   "name": "KLIC"
+  },
+  "현대로템": {
+   "ticker": "현대로템",
+   "verdict": "관찰",
+   "rank": 1,
+   "stage": 2,
+   "name": "현대로템"
+  },
+  "LIG디펜스앤에어로스페이스": {
+   "ticker": "LIG디펜스앤에어로스페이스",
+   "verdict": "관찰",
+   "rank": 1,
+   "stage": 2,
+   "name": "LIG디펜스앤에어로스페이스"
+  },
+  "한화에어로스페이스": {
+   "ticker": "한화에어로스페이스",
+   "verdict": "관찰",
+   "rank": 1,
+   "stage": 2,
+   "name": "한화에어로스페이스"
+  },
+  "알테오젠": {
+   "ticker": "알테오젠",
+   "verdict": "관찰",
+   "rank": 1,
+   "stage": 2,
+   "name": "알테오젠"
+  },
+  "KRMN": {
+   "ticker": "KRMN",
+   "verdict": "제외",
+   "rank": 0,
+   "stage": 0,
+   "name": "KRMN"
+  },
+  "ALAB": {
+   "ticker": "ALAB",
+   "verdict": "제외",
+   "rank": 0,
+   "stage": 0,
+   "name": "ALAB"
+  },
+  "CRDO": {
+   "ticker": "CRDO",
+   "verdict": "제외",
+   "rank": 0,
+   "stage": 0,
+   "name": "CRDO"
+  },
+  "SYM": {
+   "ticker": "SYM",
+   "verdict": "제외",
+   "rank": 0,
+   "stage": 0,
+   "name": "SYM"
+  },
+  "AAOI": {
+   "ticker": "AAOI",
+   "verdict": "제외",
+   "rank": 0,
+   "stage": 0,
+   "name": "AAOI"
+  },
+  "파두": {
+   "ticker": "파두",
+   "verdict": "제외",
+   "rank": 0,
+   "stage": 0,
+   "name": "파두"
+  },
+  "VRNS": {
+   "ticker": "VRNS",
+   "verdict": "관찰",
+   "rank": 1,
+   "stage": 2,
+   "name": "VRNS"
+  },
+  "LITE": {
+   "ticker": "LITE",
+   "verdict": "관찰",
+   "rank": 1,
+   "stage": 2,
+   "name": "LITE"
+  }
+ }
+}

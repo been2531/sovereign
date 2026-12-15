@@ -1,0 +1,75 @@
+{
+ "id": "satl",
+ "queries": [
+  "Satellogic"
+ ],
+ "filter": "satellogic",
+ "accessed": "2026-10-04",
+ "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+ "results": [
+  {
+   "internal_id": 291809284,
+   "Award ID": "80HQTR24FA087",
+   "Recipient Name": "SATELLOGIC FEDERAL, LLC",
+   "Award Amount": 1598724.0,
+   "Awarding Agency": "National Aeronautics and Space Administration",
+   "Awarding Sub Agency": "National Aeronautics and Space Administration",
+   "Start Date": "2024-09-27",
+   "End Date": "2025-12-26",
+   "Description": "COMMERCIAL SMALLSAT DATA ACQUISITION (CSDA) PROGRAM",
+   "generated_internal_id": "CONT_AWD_80HQTR24FA087_8000_80HQTR24DA016_8000",
+   "awarding_agency_id": 862,
+   "agency_slug": "national-aeronautics-and-space-administration",
+   "query": "Satellogic",
+   "types": "A"
+  },
+  {
+   "internal_id": 353007147,
+   "Award ID": "80HQTR26FA014",
+   "Recipient Name": "SATELLOGIC FEDERAL, LLC",
+   "Award Amount": 299376.0,
+   "Awarding Agency": "National Aeronautics and Space Administration",
+   "Awarding Sub Agency": "National Aeronautics and Space Administration",
+   "Start Date": "2025-11-25",
+   "End Date": "2026-11-24",
+   "Description": "COMMERCIAL SATELLITE DATA ACQUISITION (CSDA) PROGRAM. TASK ORDER FOR DISASTER RESPONSE SATELLITE DATA",
+   "generated_internal_id": "CONT_AWD_80HQTR26FA014_8000_80HQTR24DA016_8000",
+   "awarding_agency_id": 862,
+   "agency_slug": "national-aeronautics-and-space-administration",
+   "query": "Satellogic",
+   "types": "A"
+  },
+  {
+   "internal_id": 363156867,
+   "Award ID": "80HQTR26FA080",
+   "Recipient Name": "SATELLOGIC FEDERAL, LLC",
+   "Award Amount": 142560.0,
+   "Awarding Agency": "National Aeronautics and Space Administration",
+   "Awarding Sub Agency": "National Aeronautics and Space Administration",
+   "Start Date": "2026-09-15",
+   "End Date": "2027-09-14",
+   "Description": "CSDA PROGRAM: EVALUATION TASK ORDER",
+   "generated_internal_id": "CONT_AWD_80HQTR26FA080_8000_80HQTR24DA016_8000",
+   "awarding_agency_id": 862,
+   "agency_slug": "national-aeronautics-and-space-administration",
+   "query": "Satellogic",
+   "types": "A"
+  },
+  {
+   "internal_id": 291809276,
+   "Award ID": "80HQTR24FA077",
+   "Recipient Name": "SATELLOGIC FEDERAL, LLC",
+   "Award Amount": 500.0,
+   "Awarding Agency": "National Aeronautics and Space Administration",
+   "Awarding Sub Agency": "National Aeronautics and Space Administration",
+   "Start Date": "2024-09-20",
+   "End Date": "2024-09-27",
+   "Description": "COMMERCIAL SMALLSAT DATA ACQUISITION (CSDA) PROGRAM, MULTIPLE AWARD IDIQ CONTRACT - DELIVERY OF METADATA FOR ARCHIVE",
+   "generated_internal_id": "CONT_AWD_80HQTR24FA077_8000_80HQTR24DA016_8000",
+   "awarding_agency_id": 862,
+   "agency_slug": "national-aeronautics-and-space-administration",
+   "query": "Satellogic",
+   "types": "A"
+  }
+ ]
+}

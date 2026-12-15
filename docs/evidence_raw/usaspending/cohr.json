@@ -1,0 +1,91 @@
+{
+ "id": "cohr",
+ "queries": [
+  "Coherent Corp"
+ ],
+ "filter": "coherent",
+ "accessed": "2026-10-04",
+ "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+ "results": [
+  {
+   "internal_id": 349280880,
+   "Award ID": "W911QX24P0236",
+   "Recipient Name": "COHERENT CORP",
+   "Award Amount": 29120.0,
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "Department of the Army",
+   "Start Date": "2024-09-12",
+   "End Date": "2024-11-07",
+   "Description": "ZINC SULFIDE (ZNS) TEST PIECES",
+   "generated_internal_id": "CONT_AWD_W911QX24P0236_9700_-NONE-_-NONE-",
+   "awarding_agency_id": 1173,
+   "agency_slug": "department-of-defense",
+   "query": "Coherent Corp",
+   "types": "A"
+  },
+  {
+   "internal_id": 291839290,
+   "Award ID": "80NSSC22PA771",
+   "Recipient Name": "COHERENT CORP",
+   "Award Amount": 11396.0,
+   "Awarding Agency": "National Aeronautics and Space Administration",
+   "Awarding Sub Agency": "National Aeronautics and Space Administration",
+   "Start Date": "2022-05-06",
+   "End Date": "2023-03-27",
+   "Description": "PURCHASE ORDER FOR ZINC SELENIDE (ZNSE) FACETED LENSES FOR CARBON DIOXIDE LASER",
+   "generated_internal_id": "CONT_AWD_80NSSC22PA771_8000_-NONE-_-NONE-",
+   "awarding_agency_id": 862,
+   "agency_slug": "national-aeronautics-and-space-administration",
+   "query": "Coherent Corp",
+   "types": "A"
+  },
+  {
+   "internal_id": 310220878,
+   "Award ID": "N0038322PP227",
+   "Recipient Name": "COHERENT CORP",
+   "Award Amount": 6984.0,
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "Department of the Navy",
+   "Start Date": "2022-04-04",
+   "End Date": "2025-08-26",
+   "Description": "FIBER,MODULE",
+   "generated_internal_id": "CONT_AWD_N0038322PP227_9700_-NONE-_-NONE-",
+   "awarding_agency_id": 1173,
+   "agency_slug": "department-of-defense",
+   "query": "Coherent Corp",
+   "types": "A"
+  },
+  {
+   "internal_id": 266749109,
+   "Award ID": "FA86501721727",
+   "Recipient Name": "COHERENT CORP",
+   "Award Amount": 20802062.0,
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "Department of the Air Force",
+   "Start Date": "2017-04-05",
+   "End Date": "2026-10-06",
+   "Description": "TAS::57 3600::TAS DEVELOPMENT OF LARGE SILICON CARBIDE (SIC) SUBSTRATES AND HOMOEPITAXIAL PROCESSES",
+   "generated_internal_id": "ASST_NON_FA86501721727_097",
+   "awarding_agency_id": 1173,
+   "agency_slug": "department-of-defense",
+   "query": "Coherent Corp",
+   "types": "02"
+  },
+  {
+   "internal_id": 260361672,
+   "Award ID": "DEEE0011163",
+   "Recipient Name": "COHERENT CORP",
+   "Award Amount": 3590446.0,
+   "Awarding Agency": "Department of Energy",
+   "Awarding Sub Agency": "Department of Energy",
+   "Start Date": "2024-06-01",
+   "End Date": "2025-05-31",
+   "Description": "THE PURPOSE OF THIS PROJECT IS TO DEVELOP BATTERIES USING A NOVEL SULFUR CATHODE TECHNOLOGY. EXPECTED DELIVERABLES INCLUDE DELIVERING 10 CELLS FOR TESTING TO CONFIRM RECIPIENT RESULTS REPORTED. INTENDED BENEFICIARIES WOULD INCLUDE THE UNITED STATES AS BATTERY R&D IS ADVANCED USING LOW COST, EASILY SOURCED MATERIALS.",
+   "generated_internal_id": "ASST_NON_DEEE0011163_089",
+   "awarding_agency_id": 930,
+   "agency_slug": "department-of-energy",
+   "query": "Coherent Corp",
+   "types": "02"
+  }
+ ]
+}

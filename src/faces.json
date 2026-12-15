@@ -1,0 +1,128 @@
+{
+"thiel": {
+"f": "thiel.jpg",
+"file": "Peter Thiel by Gage Skidmore.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Peter_Thiel_by_Gage_Skidmore.jpg",
+"lic": "CC BY-SA 3.0",
+"lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+"by": "Gage Skidmore",
+"qid": "Q705525"
+},
+"musk": {
+"f": "musk.jpg",
+"file": "Elon Musk (54816836217) (cropped 2) (b).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Elon_Musk_%2854816836217%29_%28cropped_2%29_%28b%29.jpg",
+"lic": "CC BY-SA 4.0",
+"lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"by": "Gage Skidmore",
+"qid": "Q317521"
+},
+"huang": {
+"f": "huang.jpg",
+"file": "Jen-Hsun Huang 2025.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Jen-Hsun_Huang_2025.jpg",
+"lic": "Public domain",
+"lic_url": "",
+"by": "The White House",
+"qid": "Q305177"
+},
+"karp": {
+"f": "karp.jpg",
+"file": "Alex Karp attends AI Summit (53302457013) 4-5 ratio.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Alex_Karp_attends_AI_Summit_%2853302457013%29_4-5_ratio.jpg",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "UK Government",
+"qid": "Q19560940"
+},
+"vance": {
+"f": "vance.jpg",
+"file": "March 2026 Official Vice Presidential Portrait of JD Vance.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg",
+"lic": "Public domain",
+"lic_url": "",
+"by": "Emily J. Higgins",
+"qid": "Q28935729"
+},
+"sacks": {
+"f": "sacks.jpg",
+"file": "David Sacks in March 2025.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:David_Sacks_in_March_2025.jpg",
+"lic": "Public domain",
+"lic_url": "",
+"by": "The White House",
+"qid": "Q5238174"
+},
+"kratsios": {
+"f": "kratsios.jpg",
+"file": "Michael Kratsios (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Michael_Kratsios_%28cropped%29.jpg",
+"lic": "Public domain",
+"lic_url": "",
+"by": "Shealeah Craighead",
+"qid": "Q50754818"
+},
+"marc": {
+"f": "marc.jpg",
+"file": "Marc Andreessen-9 (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Marc_Andreessen-9_(cropped).jpg",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "JD Lasica",
+"qid": "Q62882"
+},
+"horowitz": {
+"f": "horowitz.jpg",
+"file": "TechCrunch Disrupt San Francisco 2018 - day 2 (42713740520) (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2018_-_day_2_(42713740520)_(cropped).jpg",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "TechCrunch",
+"qid": "Q4885859"
+},
+"trump": {
+"f": "trump.jpg",
+"file": "Official Presidential Portrait of President Donald J. Trump (2025) (square cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(square_cropped).jpg",
+"lic": "Public domain",
+"lic_url": "",
+"by": "Daniel Torok / The White House",
+"qid": "Q22686"
+},
+"hegseth": {
+"f": "hegseth.jpg",
+"file": "Secretary of Defense Pete Hegseth official portrait (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Secretary_of_Defense_Pete_Hegseth_official_portrait_(cropped).jpg",
+"lic": "Public domain",
+"lic_url": "",
+"by": "Chad J. McNeeley / U.S. Department of Defense",
+"qid": "Q7172014"
+},
+"krishnan": {
+"f": "krishnan.jpg",
+"file": "TechCrunch Disrupt NY 2017 - Day 1 (cropped) - Sriram Krishnan.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_NY_2017_-_Day_1_(cropped)_-_Sriram_Krishnan.jpg",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "TechCrunch",
+"qid": "Q110065107"
+},
+"lonsdale": {
+"f": "lonsdale.jpg",
+"file": "Joe Lonsdale.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Joe_Lonsdale.jpg",
+"lic": "CC BY 2.0",
+"lic_url": "https://creativecommons.org/licenses/by/2.0",
+"by": "Brian Ach/Getty Images for TechCrunch",
+"qid": "Q6210988"
+},
+"luckey": {
+"f": "luckey.jpg",
+"file": "CES 2026 - Palmer Luckey 01 (cropped).jpg",
+"page": "https://commons.wikimedia.org/wiki/File:CES_2026_-_Palmer_Luckey_01_(cropped).jpg",
+"lic": "CC BY-SA 4.0",
+"lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"by": "Xuthoria",
+"qid": "Q16269109"
+}
+}

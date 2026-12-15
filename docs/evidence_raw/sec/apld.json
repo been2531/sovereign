@@ -1,0 +1,1263 @@
+{
+"id": "apld",
+"ticker": "APLD",
+"cik": 1144879,
+"name": "Applied Digital Corp.",
+"sic": "Services-Computer Processing & Data Preparation",
+"fy_end": "0531",
+"state": "NV",
+"filings": [
+{
+"form": "DEF 14A",
+"date": "2026-09-25",
+"acc": "0001493152-26-044325",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226044325/formdef14a.htm"
+},
+{
+"form": "SCHEDULE 13G/A",
+"date": "2026-07-31",
+"acc": "0002100121-26-000907",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000210012126000907/xslSCHEDULE_13G_X02/primary_doc.xml"
+},
+{
+"form": "10-K",
+"date": "2026-07-29",
+"acc": "0001144879-26-000048",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm"
+},
+{
+"form": "SCHEDULE 13G/A",
+"date": "2026-07-27",
+"acc": "0002012383-26-002264",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000201238326002264/xslSCHEDULE_13G_X02/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13D/A",
+"date": "2026-07-08",
+"acc": "0001493152-26-032572",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226032572/xslSCHEDULE_13D_X02/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13D/A",
+"date": "2026-06-26",
+"acc": "0001493152-26-030373",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226030373/xslSCHEDULE_13D_X02/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13D",
+"date": "2026-05-12",
+"acc": "0001493152-26-022569",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226022569/xslSCHEDULE_13D_X02/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13G/A",
+"date": "2026-05-12",
+"acc": "0001595888-26-000042",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000159588826000042/xslSCHEDULE_13G_X02/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13G",
+"date": "2026-04-28",
+"acc": "0002100121-26-000111",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000210012126000111/xslSCHEDULE_13G_X02/primary_doc.xml"
+},
+{
+"form": "10-Q",
+"date": "2026-04-08",
+"acc": "0001144879-26-000030",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000030/apld-20260228.htm"
+},
+{
+"form": "SCHEDULE 13G/A",
+"date": "2026-03-26",
+"acc": "0000102909-26-000601",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000010290926000601/xslSCHEDULE_13G_X02/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13G/A",
+"date": "2026-02-17",
+"acc": "0001214659-26-001746",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000121465926001746/xslSCHEDULE_13G_X01/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13G/A",
+"date": "2026-02-12",
+"acc": "0001595888-26-000016",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000159588826000016/xslSCHEDULE_13G_X01/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13G/A",
+"date": "2026-01-30",
+"acc": "0000102909-26-000079",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000010290926000079/xslSCHEDULE_13G_X01/primary_doc.xml"
+},
+{
+"form": "10-Q",
+"date": "2026-01-08",
+"acc": "0001144879-26-000006",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000006/apld-20251130.htm"
+},
+{
+"form": "SCHEDULE 13D/A",
+"date": "2026-01-08",
+"acc": "0001493152-26-000978",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226000978/xslSCHEDULE_13D_X01/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13G/A",
+"date": "2025-11-13",
+"acc": "0001595888-25-000146",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000159588825000146/xslSCHEDULE_13G_X01/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13D/A",
+"date": "2025-11-04",
+"acc": "0001493152-25-020786",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225020786/xslSCHEDULE_13D_X01/primary_doc.xml"
+},
+{
+"form": "10-Q",
+"date": "2025-10-09",
+"acc": "0001144879-25-000069",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487925000069/apld-20250831.htm"
+},
+{
+"form": "DEF 14A",
+"date": "2025-09-22",
+"acc": "0001493152-25-014495",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225014495/formdef14a.htm"
+},
+{
+"form": "SCHEDULE 13D/A",
+"date": "2025-09-05",
+"acc": "0001641172-25-026783",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000164117225026783/xslSCHEDULE_13D_X01/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13G/A",
+"date": "2025-08-14",
+"acc": "0001595888-25-000114",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000159588825000114/xslSCHEDULE_13G_X01/primary_doc.xml"
+},
+{
+"form": "10-K",
+"date": "2025-07-30",
+"acc": "0001144879-25-000021",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487925000021/apld-20250531.htm"
+},
+{
+"form": "SCHEDULE 13G",
+"date": "2025-06-17",
+"acc": "0001595888-25-000103",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000159588825000103/xslSCHEDULE_13G_X01/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13G/A",
+"date": "2025-06-12",
+"acc": "0001415889-25-017073",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000141588925017073/xslSCHEDULE_13G_X01/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13G",
+"date": "2025-06-04",
+"acc": "0001415889-25-015627",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000141588925015627/xslSCHEDULE_13G_X01/primary_doc.xml"
+},
+{
+"form": "10-Q",
+"date": "2025-04-14",
+"acc": "0001628280-25-017684",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000162828025017684/apld-20250228.htm"
+},
+{
+"form": "SCHEDULE 13D/A",
+"date": "2025-03-28",
+"acc": "0001641172-25-001404",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000164117225001404/xslSCHEDULE_13D_X01/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13G/A",
+"date": "2025-02-14",
+"acc": "0000902664-25-001059",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000090266425001059/xslSCHEDULE_13G_X01/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13G",
+"date": "2025-02-14",
+"acc": "0001214659-25-002654",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000121465925002654/xslSCHEDULE_13G_X01/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13G",
+"date": "2025-02-04",
+"acc": "0002012383-25-000648",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000201238325000648/xslSCHEDULE_13G_X01/primary_doc.xml"
+},
+{
+"form": "SCHEDULE 13G",
+"date": "2025-01-30",
+"acc": "0000932471-25-000093",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000093247125000093/xslSCHEDULE_13G_X01/primary_doc.xml"
+},
+{
+"form": "10-Q",
+"date": "2025-01-14",
+"acc": "0001144879-25-000006",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487925000006/apld-20241130.htm"
+},
+{
+"form": "SC 13D/A",
+"date": "2024-11-29",
+"acc": "0001493152-24-048172",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315224048172/formsc13da.htm"
+},
+{
+"form": "SC 13G/A",
+"date": "2024-11-12",
+"acc": "0001422848-24-000372",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000142284824000372/SEC13G_Filing.htm"
+},
+{
+"form": "SC 13G/A",
+"date": "2024-11-08",
+"acc": "0001193125-24-254185",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000119312524254185/d880824dsc13ga.htm"
+},
+{
+"form": "SC 13G",
+"date": "2024-11-07",
+"acc": "0000902664-24-006320",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000090266424006320/p24-3056sc13g.htm"
+},
+{
+"form": "S-1",
+"date": "2024-10-23",
+"acc": "0001493152-24-042178",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315224042178/forms-1.htm"
+},
+{
+"form": "DEF 14A",
+"date": "2024-10-23",
+"acc": "0001493152-24-042122",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315224042122/formdef14a.htm"
+},
+{
+"form": "S-1",
+"date": "2024-10-18",
+"acc": "0001493152-24-041455",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315224041455/forms-1.htm"
+}
+],
+"eightk": [
+{
+"form": "8-K",
+"date": "2026-07-27",
+"acc": "0001144879-26-000044",
+"items": "2.02,9.01",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000044/apld-20260727.htm"
+},
+{
+"form": "8-K",
+"date": "2026-06-26",
+"acc": "0001493152-26-030333",
+"items": "1.01,2.03,3.02,9.01",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226030333/form8-k.htm"
+},
+{
+"form": "8-K",
+"date": "2026-06-16",
+"acc": "0001493152-26-028899",
+"items": "1.01,2.03,9.01",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226028899/form8-k.htm"
+},
+{
+"form": "8-K",
+"date": "2026-06-09",
+"acc": "0001493152-26-027984",
+"items": "7.01,9.01",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226027984/form8-k.htm"
+},
+{
+"form": "8-K",
+"date": "2026-06-09",
+"acc": "0001493152-26-027979",
+"items": "8.01,9.01",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226027979/form8-k.htm"
+},
+{
+"form": "8-K",
+"date": "2026-06-09",
+"acc": "0001493152-26-027857",
+"items": "7.01,8.01,9.01",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226027857/form8-k.htm"
+},
+{
+"form": "8-K",
+"date": "2026-05-05",
+"acc": "0001493152-26-021333",
+"items": "1.01,2.01,7.01,9.01",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226021333/form8-k.htm"
+},
+{
+"form": "8-K",
+"date": "2026-04-23",
+"acc": "0001144879-26-000036",
+"items": "7.01,9.01",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000036/apld-20260423.htm"
+},
+{
+"form": "8-K",
+"date": "2026-04-16",
+"acc": "0001493152-26-017092",
+"items": "5.02",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226017092/form8-k.htm"
+},
+{
+"form": "8-K",
+"date": "2026-04-08",
+"acc": "0001144879-26-000029",
+"items": "2.02,9.01",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000029/apld-20260408.htm"
+},
+{
+"form": "8-K",
+"date": "2026-03-10",
+"acc": "0001493152-26-009538",
+"items": "1.01,2.03,5.02,9.01",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226009538/form8-k.htm"
+},
+{
+"form": "8-K",
+"date": "2026-03-04",
+"acc": "0001493152-26-008849",
+"items": "1.01,2.03,9.01",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226008849/form8-k.htm"
+}
+],
+"form4_n_recent": 206,
+"form4": [
+{
+"form": "4",
+"date": "2026-09-14",
+"acc": "0001900445-26-000004",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000190044526000004/xslF345X06/wk-form4_1789418949.xml"
+},
+{
+"form": "4",
+"date": "2026-08-06",
+"acc": "0001628280-26-054432",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000162828026054432/xslF345X06/wk-form4_1786049520.xml"
+},
+{
+"form": "4",
+"date": "2026-08-04",
+"acc": "0001628280-26-052805",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000162828026052805/xslF345X06/wk-form4_1785881838.xml"
+},
+{
+"form": "4",
+"date": "2026-08-04",
+"acc": "0001391935-26-000005",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000139193526000005/xslF345X06/wk-form4_1785878526.xml"
+},
+{
+"form": "4",
+"date": "2026-08-04",
+"acc": "0002050897-26-000002",
+"items": "",
+"url": "https://www.sec.gov/Archives/edgar/data/1144879/000205089726000002/xslF345X06/wk-form4_1785875372.xml"
+}
+],
+"facts": {
+"CashAndCashEquivalentsAtCarryingValue:USD": [
+{
+"end": "2025-05-31",
+"val": 41552000,
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-10-09",
+"start": null,
+"accn": "0001144879-25-000069"
+},
+{
+"end": "2025-05-31",
+"val": 41552000,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": null,
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2025-05-31",
+"val": 43950000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": null,
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2025-05-31",
+"val": 43950000,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": null,
+"accn": "0001144879-26-000048"
+},
+{
+"end": "2025-08-31",
+"val": 73911000,
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-10-09",
+"start": null,
+"accn": "0001144879-25-000069"
+},
+{
+"end": "2025-11-30",
+"val": 1913436000,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": null,
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2026-02-28",
+"val": 1730440000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": null,
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2026-05-31",
+"val": 1591988000,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": null,
+"accn": "0001144879-26-000048"
+}
+],
+"NetCashProvidedByUsedInOperatingActivities:USD": [
+{
+"end": "2025-02-28",
+"val": -122257000,
+"fy": 2025,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2025-04-14",
+"start": "2024-06-01",
+"accn": "0001628280-25-017684"
+},
+{
+"end": "2025-02-28",
+"val": -122257000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": "2024-06-01",
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2025-05-31",
+"val": -115402000,
+"fy": 2025,
+"fp": "FY",
+"form": "10-K",
+"filed": "2025-07-30",
+"start": "2024-06-01",
+"accn": "0001144879-25-000021"
+},
+{
+"end": "2025-05-31",
+"val": -115402000,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": "2024-06-01",
+"accn": "0001144879-26-000048"
+},
+{
+"end": "2025-08-31",
+"val": -82023000,
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-10-09",
+"start": "2025-06-01",
+"accn": "0001144879-25-000069"
+},
+{
+"end": "2025-11-30",
+"val": -97868000,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": "2025-06-01",
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2026-02-28",
+"val": -42860000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": "2025-06-01",
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2026-05-31",
+"val": 89685000,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": "2025-06-01",
+"accn": "0001144879-26-000048"
+}
+],
+"NetIncomeLoss:USD": [
+{
+"end": "2024-08-31",
+"val": -4247000,
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-10-09",
+"start": "2024-06-01",
+"accn": "0001144879-25-000069"
+},
+{
+"end": "2024-11-30",
+"val": -142973000,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": "2024-06-01",
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2024-11-30",
+"val": -138726000,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": "2024-09-01",
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2025-05-31",
+"val": -233680000,
+"fy": null,
+"fp": null,
+"form": "DEF 14A",
+"filed": "2026-09-25",
+"start": "2024-06-01",
+"accn": "0001493152-26-044325"
+},
+{
+"end": "2025-08-31",
+"val": -16926000,
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-10-09",
+"start": "2025-06-01",
+"accn": "0001144879-25-000069"
+},
+{
+"end": "2025-11-30",
+"val": -31376000,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": "2025-06-01",
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2025-11-30",
+"val": -14450000,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": "2025-09-01",
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2026-05-31",
+"val": -250263000,
+"fy": null,
+"fp": null,
+"form": "DEF 14A",
+"filed": "2026-09-25",
+"start": "2025-06-01",
+"accn": "0001493152-26-044325"
+}
+],
+"OperatingIncomeLoss:USD": [
+{
+"end": "2025-05-31",
+"val": -16845000,
+"fy": 2025,
+"fp": "FY",
+"form": "10-K",
+"filed": "2025-07-30",
+"start": "2024-06-01",
+"accn": "0001144879-25-000021"
+},
+{
+"end": "2025-05-31",
+"val": -72175000,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": "2024-06-01",
+"accn": "0001144879-26-000048"
+},
+{
+"end": "2025-08-31",
+"val": -22293000,
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-10-09",
+"start": "2025-06-01",
+"accn": "0001144879-25-000069"
+},
+{
+"end": "2025-11-30",
+"val": -53249000,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": "2025-06-01",
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2025-11-30",
+"val": -30957000,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": "2025-09-01",
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2026-02-28",
+"val": -111643000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": "2025-06-01",
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2026-02-28",
+"val": -85667000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": "2025-12-01",
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2026-05-31",
+"val": -236462000,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": "2025-06-01",
+"accn": "0001144879-26-000048"
+}
+],
+"PaymentsToAcquirePropertyPlantAndEquipment:USD": [],
+"RevenueFromContractWithCustomerExcludingAssessedTax:USD": [
+{
+"end": "2025-02-28",
+"val": 52921000,
+"fy": 2025,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2025-04-14",
+"start": "2024-12-01",
+"accn": "0001628280-25-017684"
+},
+{
+"end": "2025-02-28",
+"val": 52921000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": "2024-12-01",
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2025-05-31",
+"val": 144193000,
+"fy": 2025,
+"fp": "FY",
+"form": "10-K",
+"filed": "2025-07-30",
+"start": "2024-06-01",
+"accn": "0001144879-25-000021"
+},
+{
+"end": "2025-08-31",
+"val": 64216000,
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-10-09",
+"start": "2025-06-01",
+"accn": "0001144879-25-000069"
+},
+{
+"end": "2025-11-30",
+"val": 190805000,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": "2025-06-01",
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2025-11-30",
+"val": 126589000,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": "2025-09-01",
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2026-02-28",
+"val": 352562000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": "2025-06-01",
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2026-02-28",
+"val": 126637000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": "2025-12-01",
+"accn": "0001144879-26-000030"
+}
+],
+"ShareBasedCompensation:USD": [
+{
+"end": "2025-02-28",
+"val": 10233000,
+"fy": 2025,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2025-04-14",
+"start": "2024-06-01",
+"accn": "0001628280-25-017684"
+},
+{
+"end": "2025-02-28",
+"val": 10233000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": "2024-06-01",
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2025-05-31",
+"val": 22704000,
+"fy": 2025,
+"fp": "FY",
+"form": "10-K",
+"filed": "2025-07-30",
+"start": "2024-06-01",
+"accn": "0001144879-25-000021"
+},
+{
+"end": "2025-05-31",
+"val": 22704000,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": "2024-06-01",
+"accn": "0001144879-26-000048"
+},
+{
+"end": "2025-08-31",
+"val": 15465000,
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-10-09",
+"start": "2025-06-01",
+"accn": "0001144879-25-000069"
+},
+{
+"end": "2025-11-30",
+"val": 44592000,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": "2025-06-01",
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2026-02-28",
+"val": 94741000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": "2025-06-01",
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2026-05-31",
+"val": 220135000,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": "2025-06-01",
+"accn": "0001144879-26-000048"
+}
+],
+"StockholdersEquity:USD": [
+{
+"end": "2025-05-31",
+"val": 497688000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": null,
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2025-05-31",
+"val": 497688000,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": null,
+"accn": "0001144879-26-000048"
+},
+{
+"end": "2025-08-31",
+"val": 1044260000,
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-10-09",
+"start": null,
+"accn": "0001144879-25-000069"
+},
+{
+"end": "2025-08-31",
+"val": 1044260000,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": null,
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2025-11-30",
+"val": 1449629000,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": null,
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2025-11-30",
+"val": 1449629000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": null,
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2026-02-28",
+"val": 1581221000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": null,
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2026-05-31",
+"val": 1717476000,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": null,
+"accn": "0001144879-26-000048"
+}
+],
+"WeightedAverageNumberOfDilutedSharesOutstanding:shares": [
+{
+"end": "2025-05-31",
+"val": 201194451,
+"fy": 2025,
+"fp": "FY",
+"form": "10-K",
+"filed": "2025-07-30",
+"start": "2024-06-01",
+"accn": "0001144879-25-000021"
+},
+{
+"end": "2025-05-31",
+"val": 201194451,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": "2024-06-01",
+"accn": "0001144879-26-000048"
+},
+{
+"end": "2025-08-31",
+"val": 255892902,
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-10-09",
+"start": "2025-06-01",
+"accn": "0001144879-25-000069"
+},
+{
+"end": "2025-11-30",
+"val": 266599490,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": "2025-06-01",
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2025-11-30",
+"val": 277423733,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": "2025-09-01",
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2026-02-28",
+"val": 271670830,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": "2025-06-01",
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2026-02-28",
+"val": 281982553,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": "2025-12-01",
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2026-05-31",
+"val": 275194755,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": "2025-06-01",
+"accn": "0001144879-26-000048"
+}
+],
+"LongTermDebt:USD": [],
+"PaymentsToAcquireProductiveAssets:USD": [
+{
+"end": "2025-02-28",
+"val": 483340000,
+"fy": 2025,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2025-04-14",
+"start": "2024-06-01",
+"accn": "0001628280-25-017684"
+},
+{
+"end": "2025-02-28",
+"val": 483340000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": "2024-06-01",
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2025-05-31",
+"val": 681603000,
+"fy": 2025,
+"fp": "FY",
+"form": "10-K",
+"filed": "2025-07-30",
+"start": "2024-06-01",
+"accn": "0001144879-25-000021"
+},
+{
+"end": "2025-05-31",
+"val": 681603000,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": "2024-06-01",
+"accn": "0001144879-26-000048"
+},
+{
+"end": "2025-08-31",
+"val": 249420000,
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-10-09",
+"start": "2025-06-01",
+"accn": "0001144879-25-000069"
+},
+{
+"end": "2025-11-30",
+"val": 801490000,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": "2025-06-01",
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2026-02-28",
+"val": 1576697000,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": "2025-06-01",
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2026-05-31",
+"val": 2865765000,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": "2025-06-01",
+"accn": "0001144879-26-000048"
+}
+],
+"Revenues:USD": [
+{
+"end": "2025-05-31",
+"val": 228569000,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": "2024-06-01",
+"accn": "0001144879-26-000048"
+},
+{
+"end": "2026-05-31",
+"val": 611311000,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": "2025-06-01",
+"accn": "0001144879-26-000048"
+}
+],
+"EntityCommonStockSharesOutstanding:shares": [
+{
+"end": "2024-10-08",
+"val": 215359125,
+"fy": 2025,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2024-10-09",
+"start": null,
+"accn": "0001144879-24-000253"
+},
+{
+"end": "2025-01-13",
+"val": 222903471,
+"fy": 2025,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2025-01-14",
+"start": null,
+"accn": "0001144879-25-000006"
+},
+{
+"end": "2025-04-11",
+"val": 224717713,
+"fy": 2025,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2025-04-14",
+"start": null,
+"accn": "0001628280-25-017684"
+},
+{
+"end": "2025-07-29",
+"val": 261519794,
+"fy": 2025,
+"fp": "FY",
+"form": "10-K",
+"filed": "2025-07-30",
+"start": null,
+"accn": "0001144879-25-000021"
+},
+{
+"end": "2025-10-08",
+"val": 279685875,
+"fy": 2026,
+"fp": "Q1",
+"form": "10-Q",
+"filed": "2025-10-09",
+"start": null,
+"accn": "0001144879-25-000069"
+},
+{
+"end": "2026-01-07",
+"val": 279585823,
+"fy": 2026,
+"fp": "Q2",
+"form": "10-Q",
+"filed": "2026-01-08",
+"start": null,
+"accn": "0001144879-26-000006"
+},
+{
+"end": "2026-04-07",
+"val": 285769539,
+"fy": 2026,
+"fp": "Q3",
+"form": "10-Q",
+"filed": "2026-04-08",
+"start": null,
+"accn": "0001144879-26-000030"
+},
+{
+"end": "2026-07-28",
+"val": 291469112,
+"fy": 2026,
+"fp": "FY",
+"form": "10-K",
+"filed": "2026-07-29",
+"start": null,
+"accn": "0001144879-26-000048"
+}
+]
+},
+"facts_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001144879.json",
+"submissions_url": "https://data.sec.gov/submissions/CIK0001144879.json"
+}

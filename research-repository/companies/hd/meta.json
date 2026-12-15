@@ -1,0 +1,17 @@
+{
+  "id": "hd",
+  "name": "HD현대중공업 / HD현대",
+  "ticker": "329180 · 267250",
+  "layer": "엣지·자율",
+  "cat": "karp",
+  "listed": true,
+  "seeded_from": [
+    "src/report_rows.json",
+    "src/leap_events.json",
+    "src/milestones.json",
+    "src/lens_data.js",
+    "src/data.js",
+    "src/app.js",
+    "src/proof_manual.js"
+  ]
+}

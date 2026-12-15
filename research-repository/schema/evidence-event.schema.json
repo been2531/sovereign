@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://thiel-network-dashboard.local/schema/evidence-event.schema.json",
+  "title": "EvidenceEvent",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "company_id", "date", "slot", "claim", "status", "source_class", "url", "as_of_ok"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "이벤트 고유 id. 예: palantir-2026-08-31-titan"
+    },
+    "company_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "slot": {
+      "type": "string",
+      "enum": ["mono", "sos", "para", "net", "gov", "fin", "lead", "secret", "other"]
+    },
+    "claim": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 280,
+      "description": "한 줄 주장 (한국어 또는 영어)"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["확인", "부분확인", "미확인"]
+    },
+    "source_class": {
+      "type": "string",
+      "enum": ["sec", "gov", "ir", "press", "news", "wiki", "other"]
+    },
+    "url": {
+      "type": "string",
+      "description": "http(s) URL 또는 빈 문자열"
+    },
+    "as_of_ok": {
+      "type": "boolean",
+      "description": "true면 as-of 되감기(date≤as_of)에 사용 가능. 누수·사후 해석이면 false."
+    },
+    "notes": { "type": "string", "maxLength": 500 }
+  }
+}

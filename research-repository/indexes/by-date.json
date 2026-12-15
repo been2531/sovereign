@@ -1,0 +1,2707 @@
+{
+  "version": 1,
+  "generated": "2026-10-12",
+  "date_count": 220,
+  "dates": {
+    "1993-12-31": [
+      {
+        "id": "nvidia-net-1993-12-31-huang-found",
+        "company_id": "nvidia",
+        "slot": "net"
+      }
+    ],
+    "2000-03-03": [
+      {
+        "id": "paypal-rrsrc-2000-03-03-0",
+        "company_id": "paypal",
+        "slot": "other"
+      }
+    ],
+    "2003-12-31": [
+      {
+        "id": "palantir-net-2003-12-31-thiel-found",
+        "company_id": "palantir",
+        "slot": "net"
+      }
+    ],
+    "2004-12-31": [
+      {
+        "id": "tesla-net-2004-12-31-musk-join",
+        "company_id": "tesla",
+        "slot": "net"
+      }
+    ],
+    "2006-12-31": [
+      {
+        "id": "nvidia-net-2006-12-31-huang-std",
+        "company_id": "nvidia",
+        "slot": "net"
+      }
+    ],
+    "2020-09-15": [
+      {
+        "id": "cdns-usaspending-2020",
+        "company_id": "cdns",
+        "slot": "other"
+      }
+    ],
+    "2020-12-08": [
+      {
+        "id": "varda-rrsrc-2020-12-08-0",
+        "company_id": "varda",
+        "slot": "other"
+      }
+    ],
+    "2021-01-20": [
+      {
+        "id": "hims-datasrc-2021-01-20-1",
+        "company_id": "hims",
+        "slot": "other"
+      }
+    ],
+    "2021-02-01": [
+      {
+        "id": "xe-leap-2021-02-01-capex",
+        "company_id": "xe",
+        "slot": "lead"
+      }
+    ],
+    "2021-02-02": [
+      {
+        "id": "xe-ms-xe-6",
+        "company_id": "xe",
+        "slot": "gov"
+      }
+    ],
+    "2021-03-02": [
+      {
+        "id": "hims-datasrc-2021-03-02-2",
+        "company_id": "hims",
+        "slot": "other"
+      }
+    ],
+    "2021-04-12": [
+      {
+        "id": "arm-nvidia-grace-2021",
+        "company_id": "arm",
+        "slot": "other"
+      }
+    ],
+    "2021-08-01": [
+      {
+        "id": "archer-ms-achr-2",
+        "company_id": "archer",
+        "slot": "other"
+      }
+    ],
+    "2022-02-01": [
+      {
+        "id": "satl-ms-satl-1",
+        "company_id": "satl",
+        "slot": "gov"
+      }
+    ],
+    "2022-04-20": [
+      {
+        "id": "boring-rrsrc-2022-04-20-0",
+        "company_id": "boring",
+        "slot": "other"
+      }
+    ],
+    "2023-01-01": [
+      {
+        "id": "ondas-ms-onds-1",
+        "company_id": "ondas",
+        "slot": "other"
+      }
+    ],
+    "2023-06-01": [
+      {
+        "id": "kt-usaspending-army-2023-06-01",
+        "company_id": "kt",
+        "slot": "gov"
+      }
+    ],
+    "2023-09-15": [
+      {
+        "id": "pdyn-ms-pdyn-5",
+        "company_id": "pdyn",
+        "slot": "gov"
+      }
+    ],
+    "2024-01-08": [
+      {
+        "id": "rklb-leap-2024-01-08-lock",
+        "company_id": "rklb",
+        "slot": "lead"
+      },
+      {
+        "id": "rklb-ms-rklb-1",
+        "company_id": "rklb",
+        "slot": "fin"
+      }
+    ],
+    "2024-03-13": [
+      {
+        "id": "figure-ms-fig-f1",
+        "company_id": "figure",
+        "slot": "other"
+      }
+    ],
+    "2024-03-29": [
+      {
+        "id": "nominal-ms-nom-1",
+        "company_id": "nominal",
+        "slot": "gov"
+      }
+    ],
+    "2024-04-01": [
+      {
+        "id": "ondas-ms-onds-2",
+        "company_id": "ondas",
+        "slot": "other"
+      }
+    ],
+    "2024-05-21": [
+      {
+        "id": "scale-rrsrc-2024-05-21-0",
+        "company_id": "scale",
+        "slot": "other"
+      }
+    ],
+    "2024-06-30": [
+      {
+        "id": "klac-cycle-fy24",
+        "company_id": "klac",
+        "slot": "fin"
+      }
+    ],
+    "2024-07-11": [
+      {
+        "id": "armada-datasrc-2024-07-11-6",
+        "company_id": "armada",
+        "slot": "other"
+      }
+    ],
+    "2024-07-26": [
+      {
+        "id": "apld-leap-2024-07-26-lock",
+        "company_id": "apld",
+        "slot": "lead"
+      }
+    ],
+    "2024-08-08": [
+      {
+        "id": "msft-palantir-azure-2024",
+        "company_id": "msft",
+        "slot": "other"
+      }
+    ],
+    "2024-09-05": [
+      {
+        "id": "apld-datasrc-2024-09-05-1",
+        "company_id": "apld",
+        "slot": "other"
+      }
+    ],
+    "2024-10-01": [
+      {
+        "id": "leapjson-apld-loi-false-alarm-window",
+        "company_id": "apld",
+        "slot": "lead"
+      }
+    ],
+    "2024-11-01": [
+      {
+        "id": "archer-ms-achr-3",
+        "company_id": "archer",
+        "slot": "other"
+      },
+      {
+        "id": "archer-ms-achr-9",
+        "company_id": "archer",
+        "slot": "gov"
+      }
+    ],
+    "2024-11-12": [
+      {
+        "id": "ondas-ms-onds-4",
+        "company_id": "ondas",
+        "slot": "other"
+      }
+    ],
+    "2024-11-18": [
+      {
+        "id": "anello-leap-2024-11-18-design",
+        "company_id": "anello",
+        "slot": "lead"
+      }
+    ],
+    "2024-11-22": [
+      {
+        "id": "amazon-ms-amzn-u1",
+        "company_id": "amazon",
+        "slot": "gov"
+      }
+    ],
+    "2024-12-10": [
+      {
+        "id": "micron-leap-2024-12-10-capex",
+        "company_id": "micron",
+        "slot": "lead"
+      }
+    ],
+    "2024-12-12": [
+      {
+        "id": "crusoe-rrsrc-2024-12-12-0",
+        "company_id": "crusoe",
+        "slot": "other"
+      }
+    ],
+    "2024-12-18": [
+      {
+        "id": "micron-leap-2024-12-18-lock",
+        "company_id": "micron",
+        "slot": "lead"
+      }
+    ],
+    "2024-12-31": [
+      {
+        "id": "asml-slot-para-2024-12-31",
+        "company_id": "asml",
+        "slot": "para"
+      },
+      {
+        "id": "cdns-trendforce-eda-2024",
+        "company_id": "cdns",
+        "slot": "mono"
+      }
+    ],
+    "2025-01-01": [
+      {
+        "id": "varda-afrl-idv-2025-01-01",
+        "company_id": "varda",
+        "slot": "sos"
+      }
+    ],
+    "2025-01-06": [
+      {
+        "id": "ionq-qubitekk-close-2025-01-06",
+        "company_id": "ionq",
+        "slot": "sos"
+      }
+    ],
+    "2025-01-16": [
+      {
+        "id": "anduril-ms-andr-1",
+        "company_id": "anduril",
+        "slot": "other"
+      }
+    ],
+    "2025-01-29": [
+      {
+        "id": "tesla-ms-tsla-1",
+        "company_id": "tesla",
+        "slot": "other"
+      }
+    ],
+    "2025-02-01": [
+      {
+        "id": "archer-ms-achr-4",
+        "company_id": "archer",
+        "slot": "other"
+      }
+    ],
+    "2025-02-03": [
+      {
+        "id": "palantir-ms-pltr-1",
+        "company_id": "palantir",
+        "slot": "fin"
+      }
+    ],
+    "2025-02-06": [
+      {
+        "id": "hii-ms-hii-1",
+        "company_id": "hii",
+        "slot": "fin"
+      },
+      {
+        "id": "leu-ms-leu-4",
+        "company_id": "leu",
+        "slot": "fin"
+      }
+    ],
+    "2025-02-19": [
+      {
+        "id": "armada-ms-arm-1",
+        "company_id": "armada",
+        "slot": "gov"
+      }
+    ],
+    "2025-02-20": [
+      {
+        "id": "pdyn-ms-pdyn-1",
+        "company_id": "pdyn",
+        "slot": "fin"
+      }
+    ],
+    "2025-03-01": [
+      {
+        "id": "saronic-warp-speed-2025-03-01",
+        "company_id": "saronic",
+        "slot": "para"
+      }
+    ],
+    "2025-03-05": [
+      {
+        "id": "asml-leap-2025-03-05-design",
+        "company_id": "asml",
+        "slot": "lead"
+      },
+      {
+        "id": "twg-rrsrc-2025-03-05-0",
+        "company_id": "twg",
+        "slot": "other"
+      }
+    ],
+    "2025-03-07": [
+      {
+        "id": "frog-fact-usaspending-dcsa",
+        "company_id": "frog",
+        "slot": "gov"
+      }
+    ],
+    "2025-03-18": [
+      {
+        "id": "micron-leap-2025-03-18-design",
+        "company_id": "micron",
+        "slot": "lead"
+      }
+    ],
+    "2025-03-31": [
+      {
+        "id": "rcat-ms-rcat-1",
+        "company_id": "rcat",
+        "slot": "gov"
+      }
+    ],
+    "2025-04-30": [
+      {
+        "id": "ionq-idq-close-2025-04-30",
+        "company_id": "ionq",
+        "slot": "sos"
+      }
+    ],
+    "2025-05-01": [
+      {
+        "id": "cdns-nvidia-blackwell-2025",
+        "company_id": "cdns",
+        "slot": "other"
+      },
+      {
+        "id": "klac-nvidia-stack-2025",
+        "company_id": "klac",
+        "slot": "other"
+      }
+    ],
+    "2025-05-05": [
+      {
+        "id": "twg-ms-twg-f1",
+        "company_id": "twg",
+        "slot": "other"
+      }
+    ],
+    "2025-05-07": [
+      {
+        "id": "sndk-leap-2025-05-07-price",
+        "company_id": "sndk",
+        "slot": "lead"
+      }
+    ],
+    "2025-05-09": [
+      {
+        "id": "inkt-ms-inkt-f1",
+        "company_id": "inkt",
+        "slot": "gov"
+      }
+    ],
+    "2025-05-13": [
+      {
+        "id": "varda-company-about-2025-05-13",
+        "company_id": "varda",
+        "slot": "lead"
+      },
+      {
+        "id": "varda-w3-reentry-2025-05-13",
+        "company_id": "varda",
+        "slot": "mono"
+      }
+    ],
+    "2025-05-28": [
+      {
+        "id": "kal-ms-kal-u1",
+        "company_id": "kal",
+        "slot": "gov"
+      },
+      {
+        "id": "nvidia-ms-nvda-1",
+        "company_id": "nvidia",
+        "slot": "fin"
+      }
+    ],
+    "2025-05-30": [
+      {
+        "id": "ionq-lightsynq-close-2025-05-30",
+        "company_id": "ionq",
+        "slot": "sos"
+      }
+    ],
+    "2025-06-01": [
+      {
+        "id": "crwd-nvidia-ai-2025",
+        "company_id": "crwd",
+        "slot": "other"
+      }
+    ],
+    "2025-06-02": [
+      {
+        "id": "apld-leap-2025-06-02-lock",
+        "company_id": "apld",
+        "slot": "lead"
+      }
+    ],
+    "2025-06-06": [
+      {
+        "id": "polymarket-rrsrc-2025-06-06-1",
+        "company_id": "polymarket",
+        "slot": "other"
+      }
+    ],
+    "2025-06-12": [
+      {
+        "id": "neuralink-ms-nl-f1",
+        "company_id": "neuralink",
+        "slot": "other"
+      }
+    ],
+    "2025-06-23": [
+      {
+        "id": "tmobile-datasrc-2025-06-23-1",
+        "company_id": "tmobile",
+        "slot": "other"
+      },
+      {
+        "id": "varda-faa-w4-license-2025-06-23",
+        "company_id": "varda",
+        "slot": "mono"
+      }
+    ],
+    "2025-06-24": [
+      {
+        "id": "veri-business-updates-2025-06-24",
+        "company_id": "veri",
+        "slot": "mono"
+      }
+    ],
+    "2025-07-09": [
+      {
+        "id": "ionq-public-offering-2025-07-09",
+        "company_id": "ionq",
+        "slot": "fin"
+      }
+    ],
+    "2025-07-10": [
+      {
+        "id": "varda-series-c-2025-07-10",
+        "company_id": "varda",
+        "slot": "fin"
+      }
+    ],
+    "2025-07-11": [
+      {
+        "id": "ionq-capella-close-2025-07-11",
+        "company_id": "ionq",
+        "slot": "sos"
+      }
+    ],
+    "2025-07-17": [
+      {
+        "id": "hadrian-series-c-2025-07-17",
+        "company_id": "hadrian",
+        "slot": "fin"
+      }
+    ],
+    "2025-07-23": [
+      {
+        "id": "tesla-ms-tsla-3",
+        "company_id": "tesla",
+        "slot": "fin"
+      },
+      {
+        "id": "tmobile-ms-tmus-1",
+        "company_id": "tmobile",
+        "slot": "fin"
+      }
+    ],
+    "2025-07-25": [
+      {
+        "id": "hyundai-nvidia-ai-factory-2025-07-25",
+        "company_id": "hyundai",
+        "slot": "mono"
+      },
+      {
+        "id": "kt-palantir-newsroom-2025-07-25",
+        "company_id": "kt",
+        "slot": "para"
+      },
+      {
+        "id": "kt-palantir-partnership-2025-07-25",
+        "company_id": "kt",
+        "slot": "mono"
+      },
+      {
+        "id": "kt-palantir-partnership-page",
+        "company_id": "kt",
+        "slot": "sos"
+      }
+    ],
+    "2025-07-28": [
+      {
+        "id": "samsung-datasrc-2025-07-28-0",
+        "company_id": "samsung",
+        "slot": "other"
+      }
+    ],
+    "2025-07-30": [
+      {
+        "id": "lges-ms-lges-1",
+        "company_id": "lges",
+        "slot": "gov"
+      }
+    ],
+    "2025-08-01": [
+      {
+        "id": "ondas-ms-onds-5",
+        "company_id": "ondas",
+        "slot": "other"
+      },
+      {
+        "id": "polymarket-ms-pm-f1",
+        "company_id": "polymarket",
+        "slot": "other"
+      },
+      {
+        "id": "rotem-ms-rot-1",
+        "company_id": "rotem",
+        "slot": "gov"
+      }
+    ],
+    "2025-08-04": [
+      {
+        "id": "rotem-datasrc-2025-08-04-4",
+        "company_id": "rotem",
+        "slot": "other"
+      }
+    ],
+    "2025-08-05": [
+      {
+        "id": "generalmatter-datasrc-2025-08-05-0",
+        "company_id": "generalmatter",
+        "slot": "other"
+      },
+      {
+        "id": "hd-ms-hd-u1",
+        "company_id": "hd",
+        "slot": "gov"
+      },
+      {
+        "id": "voyager-ms-voyg-1",
+        "company_id": "voyager",
+        "slot": "fin"
+      }
+    ],
+    "2025-08-13": [
+      {
+        "id": "cohr-ms-cohr-1",
+        "company_id": "cohr",
+        "slot": "fin"
+      }
+    ],
+    "2025-08-15": [
+      {
+        "id": "leapjson-intel-secure-enclave-2025-08",
+        "company_id": "intel",
+        "slot": "lead"
+      }
+    ],
+    "2025-08-22": [
+      {
+        "id": "intel-ms-intc-1",
+        "company_id": "intel",
+        "slot": "fin"
+      }
+    ],
+    "2025-08-27": [
+      {
+        "id": "nvidia-ms-nvda-2",
+        "company_id": "nvidia",
+        "slot": "fin"
+      }
+    ],
+    "2025-08-28": [
+      {
+        "id": "micron-datasrc-2025-08-28-7",
+        "company_id": "micron",
+        "slot": "other"
+      }
+    ],
+    "2025-09-12": [
+      {
+        "id": "skh-ms-skh-1",
+        "company_id": "skh",
+        "slot": "other"
+      }
+    ],
+    "2025-09-16": [
+      {
+        "id": "ionq-oxford-close-2025-09-16",
+        "company_id": "ionq",
+        "slot": "mono"
+      }
+    ],
+    "2025-09-18": [
+      {
+        "id": "intel-rrsrc-2025-09-18-0",
+        "company_id": "intel",
+        "slot": "other"
+      }
+    ],
+    "2025-09-30": [
+      {
+        "id": "nebius-leap-2025-09-30-capex",
+        "company_id": "nebius",
+        "slot": "lead"
+      }
+    ],
+    "2025-10-02": [
+      {
+        "id": "ionq-vector-close-2025-10-02",
+        "company_id": "ionq",
+        "slot": "sos"
+      }
+    ],
+    "2025-10-06": [
+      {
+        "id": "sndk-datasrc-2025-10-06-3",
+        "company_id": "sndk",
+        "slot": "other"
+      },
+      {
+        "id": "wdc-datasrc-2025-10-06-3",
+        "company_id": "wdc",
+        "slot": "other"
+      }
+    ],
+    "2025-10-16": [
+      {
+        "id": "snow-fact-palantir-partnership",
+        "company_id": "snow",
+        "slot": "net"
+      }
+    ],
+    "2025-10-17": [
+      {
+        "id": "tsmc-datasrc-2025-10-17-6",
+        "company_id": "tsmc",
+        "slot": "other"
+      },
+      {
+        "id": "tsmc-ms-tsm-1",
+        "company_id": "tsmc",
+        "slot": "other"
+      }
+    ],
+    "2025-10-26": [
+      {
+        "id": "amat-datasrc-2025-10-26-1",
+        "company_id": "amat",
+        "slot": "other"
+      }
+    ],
+    "2025-10-28": [
+      {
+        "id": "nokia-ms-nok-1",
+        "company_id": "nokia",
+        "slot": "fin"
+      },
+      {
+        "id": "substrate-leap-2025-10-28-capex",
+        "company_id": "substrate",
+        "slot": "lead"
+      },
+      {
+        "id": "substrate-gc-invest-2025-10-28",
+        "company_id": "substrate",
+        "slot": "net"
+      }
+    ],
+    "2025-10-30": [
+      {
+        "id": "hii-ms-hii-3",
+        "company_id": "hii",
+        "slot": "other"
+      }
+    ],
+    "2025-10-31": [
+      {
+        "id": "snps-datasrc-2025-10-31-2",
+        "company_id": "snps",
+        "slot": "other"
+      }
+    ],
+    "2025-11-02": [
+      {
+        "id": "avgo-datasrc-2025-11-02-1",
+        "company_id": "avgo",
+        "slot": "other"
+      }
+    ],
+    "2025-11-03": [
+      {
+        "id": "palantir-ms-pltr-2",
+        "company_id": "palantir",
+        "slot": "fin"
+      },
+      {
+        "id": "voyager-ms-voyg-3",
+        "company_id": "voyager",
+        "slot": "other"
+      }
+    ],
+    "2025-11-13": [
+      {
+        "id": "ondas-ms-onds-10",
+        "company_id": "ondas",
+        "slot": "other"
+      },
+      {
+        "id": "rcat-ms-rcat-2",
+        "company_id": "rcat",
+        "slot": "fin"
+      },
+      {
+        "id": "rcat-ms-rcat-5",
+        "company_id": "rcat",
+        "slot": "gov"
+      }
+    ],
+    "2025-11-19": [
+      {
+        "id": "method-datasrc-2025-11-19-2",
+        "company_id": "method",
+        "slot": "other"
+      },
+      {
+        "id": "method-ms-meth-1",
+        "company_id": "method",
+        "slot": "gov"
+      },
+      {
+        "id": "nvidia-ms-nvda-3",
+        "company_id": "nvidia",
+        "slot": "fin"
+      }
+    ],
+    "2025-11-25": [
+      {
+        "id": "figure-ms-fig-f2",
+        "company_id": "figure",
+        "slot": "other"
+      }
+    ],
+    "2025-12-04": [
+      {
+        "id": "armada-datasrc-2025-12-04-3",
+        "company_id": "armada",
+        "slot": "other"
+      },
+      {
+        "id": "veri-armada-edge-2025-12-04",
+        "company_id": "veri",
+        "slot": "other"
+      }
+    ],
+    "2025-12-25": [
+      {
+        "id": "anduril-ms-andr-5",
+        "company_id": "anduril",
+        "slot": "gov"
+      }
+    ],
+    "2025-12-31": [
+      {
+        "id": "abcl-datasrc-2025-12-31-1",
+        "company_id": "abcl",
+        "slot": "other"
+      },
+      {
+        "id": "amazon-datasrc-2025-12-31-6",
+        "company_id": "amazon",
+        "slot": "other"
+      },
+      {
+        "id": "asml-slot-mono-2025-12-31",
+        "company_id": "asml",
+        "slot": "mono"
+      },
+      {
+        "id": "asts-datasrc-2025-12-31-6",
+        "company_id": "asts",
+        "slot": "other"
+      },
+      {
+        "id": "bfly-datasrc-2025-12-31-0",
+        "company_id": "bfly",
+        "slot": "other"
+      },
+      {
+        "id": "coreweave-datasrc-2025-12-31-1",
+        "company_id": "coreweave",
+        "slot": "other"
+      },
+      {
+        "id": "fly-scitec-forge-10k-2025",
+        "company_id": "fly",
+        "slot": "para"
+      },
+      {
+        "id": "gd-datasrc-2025-12-31-0",
+        "company_id": "gd",
+        "slot": "other"
+      },
+      {
+        "id": "gev-slot-mono-2025-12-31",
+        "company_id": "gev",
+        "slot": "mono"
+      },
+      {
+        "id": "googl-sec-10k-2025",
+        "company_id": "googl",
+        "slot": "fin"
+      },
+      {
+        "id": "hii-rrsrc-2025-12-31-0",
+        "company_id": "hii",
+        "slot": "other"
+      },
+      {
+        "id": "hims-datasrc-2025-12-31-9",
+        "company_id": "hims",
+        "slot": "other"
+      },
+      {
+        "id": "hyundai-dart-2025-12-31",
+        "company_id": "hyundai",
+        "slot": "lead"
+      },
+      {
+        "id": "hyundai-dart-slot-2025-12-31",
+        "company_id": "hyundai",
+        "slot": "sos"
+      },
+      {
+        "id": "ibrx-datasrc-2025-12-31-3",
+        "company_id": "ibrx",
+        "slot": "other"
+      },
+      {
+        "id": "inkt-datasrc-2025-12-31-0",
+        "company_id": "inkt",
+        "slot": "other"
+      },
+      {
+        "id": "leu-slot-mono-2025-12-31",
+        "company_id": "leu",
+        "slot": "mono"
+      },
+      {
+        "id": "lmt-datasrc-2025-12-31-2",
+        "company_id": "lmt",
+        "slot": "other"
+      },
+      {
+        "id": "lmt-datasrc-2025-12-31-4",
+        "company_id": "lmt",
+        "slot": "other"
+      },
+      {
+        "id": "naut-datasrc-2025-12-31-4",
+        "company_id": "naut",
+        "slot": "other"
+      },
+      {
+        "id": "net-datasrc-2025-12-31-7",
+        "company_id": "net",
+        "slot": "other"
+      },
+      {
+        "id": "nokia-slot-mono-2025-12-31",
+        "company_id": "nokia",
+        "slot": "mono"
+      },
+      {
+        "id": "palantir-slot-mono-2025-12-31",
+        "company_id": "palantir",
+        "slot": "mono"
+      },
+      {
+        "id": "panasonic-datasrc-2025-12-31-7",
+        "company_id": "panasonic",
+        "slot": "other"
+      },
+      {
+        "id": "paypal-datasrc-2025-12-31-1",
+        "company_id": "paypal",
+        "slot": "other"
+      },
+      {
+        "id": "pdyn-datasrc-2025-12-31-1",
+        "company_id": "pdyn",
+        "slot": "other"
+      },
+      {
+        "id": "rcat-slot-mono-2025-12-31",
+        "company_id": "rcat",
+        "slot": "mono"
+      },
+      {
+        "id": "rklb-rrsrc-2025-12-31-0",
+        "company_id": "rklb",
+        "slot": "other"
+      },
+      {
+        "id": "rtx-datasrc-2025-12-31-0",
+        "company_id": "rtx",
+        "slot": "other"
+      },
+      {
+        "id": "rxt-datasrc-2025-12-31-3",
+        "company_id": "rxt",
+        "slot": "other"
+      },
+      {
+        "id": "satl-datasrc-2025-12-31-1",
+        "company_id": "satl",
+        "slot": "other"
+      },
+      {
+        "id": "tem-rrsrc-2025-12-31-0",
+        "company_id": "tem",
+        "slot": "other"
+      },
+      {
+        "id": "tesla-rrsrc-2025-12-31-0",
+        "company_id": "tesla",
+        "slot": "other"
+      },
+      {
+        "id": "vrt-proof-2025-12-31-0",
+        "company_id": "vrt",
+        "slot": "other"
+      }
+    ],
+    "2026-01-01": [
+      {
+        "id": "htfl-fact-aetna",
+        "company_id": "heartflow",
+        "slot": "other"
+      },
+      {
+        "id": "leapjson-wdc-mem-peer-control",
+        "company_id": "wdc",
+        "slot": "lead"
+      }
+    ],
+    "2026-01-21": [
+      {
+        "id": "method-ms-meth-2",
+        "company_id": "method",
+        "slot": "gov"
+      }
+    ],
+    "2026-01-25": [
+      {
+        "id": "avgo-datasrc-2026-01-25-3",
+        "company_id": "avgo",
+        "slot": "other"
+      },
+      {
+        "id": "nvidia-slot-mono-2026-01-25",
+        "company_id": "nvidia",
+        "slot": "mono"
+      }
+    ],
+    "2026-01-26": [
+      {
+        "id": "coreweave-rrsrc-2026-01-26-0",
+        "company_id": "coreweave",
+        "slot": "other"
+      },
+      {
+        "id": "ionq-skyloom-close-2026-01-26",
+        "company_id": "ionq",
+        "slot": "sos"
+      }
+    ],
+    "2026-01-28": [
+      {
+        "id": "neuralink-proof-2026-01-28-0",
+        "company_id": "neuralink",
+        "slot": "other"
+      },
+      {
+        "id": "tesla-datasrc-2026-01-28-0",
+        "company_id": "tesla",
+        "slot": "other"
+      },
+      {
+        "id": "tesla-ms-tsla-4",
+        "company_id": "tesla",
+        "slot": "fin"
+      }
+    ],
+    "2026-01-30": [
+      {
+        "id": "ionq-seed-close-2026-01-30",
+        "company_id": "ionq",
+        "slot": "sos"
+      }
+    ],
+    "2026-02-01": [
+      {
+        "id": "archer-ms-achr-6",
+        "company_id": "archer",
+        "slot": "other"
+      },
+      {
+        "id": "samsung-ms-sec-1",
+        "company_id": "samsung",
+        "slot": "fin"
+      }
+    ],
+    "2026-02-02": [
+      {
+        "id": "palantir-ms-pltr-3",
+        "company_id": "palantir",
+        "slot": "fin"
+      }
+    ],
+    "2026-02-04": [
+      {
+        "id": "ionq-wolfpack-short-2026-02-04",
+        "company_id": "ionq",
+        "slot": "fin"
+      }
+    ],
+    "2026-02-05": [
+      {
+        "id": "hii-ms-hii-2",
+        "company_id": "hii",
+        "slot": "fin"
+      }
+    ],
+    "2026-02-06": [
+      {
+        "id": "erebor-datasrc-2026-02-06-4",
+        "company_id": "erebor",
+        "slot": "other"
+      },
+      {
+        "id": "erebor-ms-erb-f1",
+        "company_id": "erebor",
+        "slot": "fin"
+      }
+    ],
+    "2026-02-07": [
+      {
+        "id": "hims-datasrc-2026-02-07-5",
+        "company_id": "hims",
+        "slot": "other"
+      }
+    ],
+    "2026-02-10": [
+      {
+        "id": "leu-ms-leu-1",
+        "company_id": "leu",
+        "slot": "fin"
+      }
+    ],
+    "2026-02-11": [
+      {
+        "id": "tem-va-mvp-2026-02-11",
+        "company_id": "tem",
+        "slot": "gov"
+      }
+    ],
+    "2026-02-13": [
+      {
+        "id": "vrt-leap-2026-02-13-lock",
+        "company_id": "vrt",
+        "slot": "lead"
+      }
+    ],
+    "2026-02-19": [
+      {
+        "id": "snps-datasrc-2026-02-19-8",
+        "company_id": "snps",
+        "slot": "other"
+      }
+    ],
+    "2026-02-22": [
+      {
+        "id": "asts-datasrc-2026-02-22-3",
+        "company_id": "asts",
+        "slot": "other"
+      },
+      {
+        "id": "asts-ms-asts-1",
+        "company_id": "asts",
+        "slot": "other"
+      }
+    ],
+    "2026-02-25": [
+      {
+        "id": "nvidia-ms-nvda-4",
+        "company_id": "nvidia",
+        "slot": "fin"
+      }
+    ],
+    "2026-03-02": [
+      {
+        "id": "cohr-ms-cohr-4",
+        "company_id": "cohr",
+        "slot": "fin"
+      },
+      {
+        "id": "lite-leap-2026-03-02-design",
+        "company_id": "lite",
+        "slot": "lead"
+      }
+    ],
+    "2026-03-04": [
+      {
+        "id": "anthropic-rrsrc-2026-03-04-0",
+        "company_id": "anthropic",
+        "slot": "other"
+      },
+      {
+        "id": "generalmatter-ms-gm-1",
+        "company_id": "generalmatter",
+        "slot": "gov"
+      }
+    ],
+    "2026-03-05": [
+      {
+        "id": "nominal-ff-b2-2026-03-05",
+        "company_id": "nominal",
+        "slot": "para"
+      },
+      {
+        "id": "nominal-ff-gnw-2026-03-05",
+        "company_id": "nominal",
+        "slot": "net"
+      },
+      {
+        "id": "nominal-ms-nom-2",
+        "company_id": "nominal",
+        "slot": "other"
+      },
+      {
+        "id": "pdyn-ms-pdyn-2",
+        "company_id": "pdyn",
+        "slot": "fin"
+      }
+    ],
+    "2026-03-09": [
+      {
+        "id": "hims-ms-hims-1",
+        "company_id": "hims",
+        "slot": "fin"
+      },
+      {
+        "id": "voyager-ms-voyg-2",
+        "company_id": "voyager",
+        "slot": "fin"
+      }
+    ],
+    "2026-03-10": [
+      {
+        "id": "samsung-datasrc-2026-03-10-6",
+        "company_id": "samsung",
+        "slot": "other"
+      }
+    ],
+    "2026-03-11": [
+      {
+        "id": "lgcns-datasrc-2026-03-11-0",
+        "company_id": "lgcns",
+        "slot": "other"
+      }
+    ],
+    "2026-03-13": [
+      {
+        "id": "naver-datasrc-2026-03-13-4",
+        "company_id": "naver",
+        "slot": "other"
+      }
+    ],
+    "2026-03-16": [
+      {
+        "id": "micron-ms-mu-2",
+        "company_id": "micron",
+        "slot": "fin"
+      },
+      {
+        "id": "vrt-nvidia-dsx-2026-03-16",
+        "company_id": "vrt",
+        "slot": "sos"
+      }
+    ],
+    "2026-03-17": [
+      {
+        "id": "lges-rrsrc-2026-03-17-0",
+        "company_id": "lges",
+        "slot": "other"
+      }
+    ],
+    "2026-03-18": [
+      {
+        "id": "leapjson-hadrian-redriver-2026-03",
+        "company_id": "hadrian",
+        "slot": "lead"
+      },
+      {
+        "id": "hadrian-redriver-gov-2026-03-18",
+        "company_id": "hadrian",
+        "slot": "gov"
+      }
+    ],
+    "2026-03-20": [
+      {
+        "id": "hii-slot-para-2026-03-20",
+        "company_id": "hii",
+        "slot": "para"
+      }
+    ],
+    "2026-03-23": [
+      {
+        "id": "anduril-ms-andr-2",
+        "company_id": "anduril",
+        "slot": "other"
+      },
+      {
+        "id": "ondas-ms-onds-9",
+        "company_id": "ondas",
+        "slot": "other"
+      }
+    ],
+    "2026-03-24": [
+      {
+        "id": "nominal-mach-2026-03-24",
+        "company_id": "nominal",
+        "slot": "net"
+      }
+    ],
+    "2026-03-26": [
+      {
+        "id": "lmt-datasrc-2026-03-26-5",
+        "company_id": "lmt",
+        "slot": "other"
+      }
+    ],
+    "2026-03-31": [
+      {
+        "id": "arm-riscv-risk",
+        "company_id": "arm",
+        "slot": "other"
+      },
+      {
+        "id": "kt-dart-ceo-2026-03-31",
+        "company_id": "kt",
+        "slot": "lead"
+      },
+      {
+        "id": "saronic-series-d-2026-03-31",
+        "company_id": "saronic",
+        "slot": "fin"
+      },
+      {
+        "id": "saronic-team-2026-03-31",
+        "company_id": "saronic",
+        "slot": "lead"
+      }
+    ],
+    "2026-04-02": [
+      {
+        "id": "gev-datasrc-2026-04-02-4",
+        "company_id": "gev",
+        "slot": "other"
+      }
+    ],
+    "2026-04-06": [
+      {
+        "id": "rklb-datasrc-2026-04-06-9",
+        "company_id": "rklb",
+        "slot": "other"
+      }
+    ],
+    "2026-04-17": [
+      {
+        "id": "voyager-slot-para-2026-04-17",
+        "company_id": "voyager",
+        "slot": "para"
+      }
+    ],
+    "2026-04-21": [
+      {
+        "id": "joby-datasrc-2026-04-21-1",
+        "company_id": "joby",
+        "slot": "other"
+      }
+    ],
+    "2026-04-22": [
+      {
+        "id": "pdyn-datasrc-2026-04-22-5",
+        "company_id": "pdyn",
+        "slot": "other"
+      }
+    ],
+    "2026-04-23": [
+      {
+        "id": "palantir-rrsrc-2026-04-23-3",
+        "company_id": "palantir",
+        "slot": "other"
+      }
+    ],
+    "2026-04-27": [
+      {
+        "id": "xe-ms-xe-1",
+        "company_id": "xe",
+        "slot": "gov"
+      }
+    ],
+    "2026-04-28": [
+      {
+        "id": "bbai-datasrc-2026-04-28-5",
+        "company_id": "bbai",
+        "slot": "other"
+      }
+    ],
+    "2026-04-29": [
+      {
+        "id": "ibrx-datasrc-2026-04-29-4",
+        "company_id": "ibrx",
+        "slot": "other"
+      }
+    ],
+    "2026-04-30": [
+      {
+        "id": "rcat-datasrc-2026-04-30-4",
+        "company_id": "rcat",
+        "slot": "other"
+      },
+      {
+        "id": "rxrx-datasrc-2026-04-30-5",
+        "company_id": "rxrx",
+        "slot": "other"
+      },
+      {
+        "id": "rxt-datasrc-2026-04-30-4",
+        "company_id": "rxt",
+        "slot": "other"
+      }
+    ],
+    "2026-05-01": [
+      {
+        "id": "archer-ms-achr-8",
+        "company_id": "archer",
+        "slot": "other"
+      }
+    ],
+    "2026-05-04": [
+      {
+        "id": "palantir-ms-pltr-4",
+        "company_id": "palantir",
+        "slot": "gov"
+      },
+      {
+        "id": "leapjson-voyager-q1-2026-05",
+        "company_id": "voyager",
+        "slot": "lead"
+      }
+    ],
+    "2026-05-07": [
+      {
+        "id": "archer-uae-rtc-2026-05-07",
+        "company_id": "archer",
+        "slot": "gov"
+      },
+      {
+        "id": "rcat-ms-rcat-3",
+        "company_id": "rcat",
+        "slot": "fin"
+      },
+      {
+        "id": "rotem-ms-rot-2",
+        "company_id": "rotem",
+        "slot": "gov"
+      }
+    ],
+    "2026-05-12": [
+      {
+        "id": "nvidia-rrsrc-2026-05-12-3",
+        "company_id": "nvidia",
+        "slot": "other"
+      }
+    ],
+    "2026-05-13": [
+      {
+        "id": "anduril-ms-andr-4",
+        "company_id": "anduril",
+        "slot": "gov"
+      }
+    ],
+    "2026-05-18": [
+      {
+        "id": "openai-rrsrc-2026-05-18-0",
+        "company_id": "openai",
+        "slot": "other"
+      }
+    ],
+    "2026-05-19": [
+      {
+        "id": "armada-datasrc-2026-05-19-2",
+        "company_id": "armada",
+        "slot": "other"
+      },
+      {
+        "id": "armada-ms-arm-2",
+        "company_id": "armada",
+        "slot": "other"
+      }
+    ],
+    "2026-05-20": [
+      {
+        "id": "nvidia-ms-nvda-5",
+        "company_id": "nvidia",
+        "slot": "fin"
+      }
+    ],
+    "2026-05-28": [
+      {
+        "id": "anthropic-datasrc-2026-05-28-1",
+        "company_id": "anthropic",
+        "slot": "other"
+      }
+    ],
+    "2026-05-31": [
+      {
+        "id": "apld-rrsrc-2026-05-31-1",
+        "company_id": "apld",
+        "slot": "other"
+      }
+    ],
+    "2026-06-01": [
+      {
+        "id": "caris-inf-detect",
+        "company_id": "caris",
+        "slot": "other"
+      }
+    ],
+    "2026-06-04": [
+      {
+        "id": "googl-palantir-gcp-2026",
+        "company_id": "googl",
+        "slot": "other"
+      },
+      {
+        "id": "xe-ms-xe-4",
+        "company_id": "xe",
+        "slot": "gov"
+      }
+    ],
+    "2026-06-08": [
+      {
+        "id": "panasonic-datasrc-2026-06-08-2",
+        "company_id": "panasonic",
+        "slot": "other"
+      }
+    ],
+    "2026-06-09": [
+      {
+        "id": "ibrx-datasrc-2026-06-09-2",
+        "company_id": "ibrx",
+        "slot": "other"
+      }
+    ],
+    "2026-06-12": [
+      {
+        "id": "spacex-ms-spcx-1",
+        "company_id": "spacex",
+        "slot": "fin"
+      }
+    ],
+    "2026-06-17": [
+      {
+        "id": "abcl-ms-abcl-f1",
+        "company_id": "abcl",
+        "slot": "fin"
+      },
+      {
+        "id": "anduril-ms-andr-3",
+        "company_id": "anduril",
+        "slot": "other"
+      }
+    ],
+    "2026-06-24": [
+      {
+        "id": "micron-ms-mu-f2",
+        "company_id": "micron",
+        "slot": "fin"
+      }
+    ],
+    "2026-06-25": [
+      {
+        "id": "leapjson-micron-alloc-outcome-2026-06",
+        "company_id": "micron",
+        "slot": "lead"
+      }
+    ],
+    "2026-06-27": [
+      {
+        "id": "lite-datasrc-2026-06-27-3",
+        "company_id": "lite",
+        "slot": "other"
+      }
+    ],
+    "2026-06-28": [
+      {
+        "id": "lrcx-datasrc-2026-06-28-0",
+        "company_id": "lrcx",
+        "slot": "other"
+      }
+    ],
+    "2026-06-29": [
+      {
+        "id": "tem-va-mvp-2026-06-29",
+        "company_id": "tem",
+        "slot": "gov"
+      }
+    ],
+    "2026-06-30": [
+      {
+        "id": "amazon-datasrc-2026-06-30-2",
+        "company_id": "amazon",
+        "slot": "other"
+      },
+      {
+        "id": "leapjson-amazon-aws-growth-control",
+        "company_id": "amazon",
+        "slot": "lead"
+      },
+      {
+        "id": "ambiq-fact-ocf",
+        "company_id": "ambiq",
+        "slot": "fin"
+      },
+      {
+        "id": "archer-q2-liquidity-2026-06-30",
+        "company_id": "archer",
+        "slot": "fin"
+      },
+      {
+        "id": "asts-datasrc-2026-06-30-4",
+        "company_id": "asts",
+        "slot": "other"
+      },
+      {
+        "id": "bbai-slot-mono-2026-06-30",
+        "company_id": "bbai",
+        "slot": "mono"
+      },
+      {
+        "id": "bfly-datasrc-2026-06-30-2",
+        "company_id": "bfly",
+        "slot": "other"
+      },
+      {
+        "id": "caris-fact-db-moat",
+        "company_id": "caris",
+        "slot": "mono"
+      },
+      {
+        "id": "caris-fact-ocf-shares",
+        "company_id": "caris",
+        "slot": "fin"
+      },
+      {
+        "id": "cohr-datasrc-2026-06-30-3",
+        "company_id": "cohr",
+        "slot": "other"
+      },
+      {
+        "id": "coinbase-datasrc-2026-06-30-4",
+        "company_id": "coinbase",
+        "slot": "other"
+      },
+      {
+        "id": "ddog-fact-10q",
+        "company_id": "ddog",
+        "slot": "fin"
+      },
+      {
+        "id": "genb-datasrc-2026-06-30-2",
+        "company_id": "genb",
+        "slot": "other"
+      },
+      {
+        "id": "gev-slot-sos-2026-06-30",
+        "company_id": "gev",
+        "slot": "sos"
+      },
+      {
+        "id": "hii-rrsrc-2026-06-30-1",
+        "company_id": "hii",
+        "slot": "other"
+      },
+      {
+        "id": "joby-datasrc-2026-06-30-2",
+        "company_id": "joby",
+        "slot": "other"
+      },
+      {
+        "id": "leu-leap-2026-06-30-lock",
+        "company_id": "leu",
+        "slot": "lead"
+      },
+      {
+        "id": "leu-slot-sos-2026-06-30",
+        "company_id": "leu",
+        "slot": "sos"
+      },
+      {
+        "id": "msft-sec-10q-2026",
+        "company_id": "msft",
+        "slot": "fin"
+      },
+      {
+        "id": "nebius-fin-atm-2026-06-30",
+        "company_id": "nebius",
+        "slot": "fin"
+      },
+      {
+        "id": "net-datasrc-2026-06-30-4",
+        "company_id": "net",
+        "slot": "other"
+      },
+      {
+        "id": "pdyn-slot-mono-2026-06-30",
+        "company_id": "pdyn",
+        "slot": "mono"
+      },
+      {
+        "id": "polymarket-datasrc-2026-06-30-7",
+        "company_id": "polymarket",
+        "slot": "other"
+      },
+      {
+        "id": "rcat-datasrc-2026-06-30-3",
+        "company_id": "rcat",
+        "slot": "other"
+      },
+      {
+        "id": "rcat-runway-2026-06-30",
+        "company_id": "rcat",
+        "slot": "fin"
+      },
+      {
+        "id": "rklb-datasrc-2026-06-30-6",
+        "company_id": "rklb",
+        "slot": "other"
+      },
+      {
+        "id": "rxrx-datasrc-2026-06-30-1",
+        "company_id": "rxrx",
+        "slot": "other"
+      },
+      {
+        "id": "satl-datasrc-2026-06-30-0",
+        "company_id": "satl",
+        "slot": "other"
+      },
+      {
+        "id": "spacex-slot-para-2026-06-30",
+        "company_id": "spacex",
+        "slot": "para"
+      },
+      {
+        "id": "tem-rrsrc-2026-06-30-1",
+        "company_id": "tem",
+        "slot": "other"
+      },
+      {
+        "id": "tesla-rrsrc-2026-06-30-1",
+        "company_id": "tesla",
+        "slot": "other"
+      },
+      {
+        "id": "vrt-datasrc-2026-06-30-1",
+        "company_id": "vrt",
+        "slot": "other"
+      },
+      {
+        "id": "xe-rrsrc-2026-06-30-1",
+        "company_id": "xe",
+        "slot": "other"
+      }
+    ],
+    "2026-07-01": [
+      {
+        "id": "saronic-corsair-coco-2026-07-01",
+        "company_id": "saronic",
+        "slot": "gov"
+      }
+    ],
+    "2026-07-03": [
+      {
+        "id": "sndk-datasrc-2026-07-03-0",
+        "company_id": "sndk",
+        "slot": "other"
+      },
+      {
+        "id": "stx-datasrc-2026-07-03-0",
+        "company_id": "stx",
+        "slot": "other"
+      },
+      {
+        "id": "wdc-datasrc-2026-07-03-0",
+        "company_id": "wdc",
+        "slot": "other"
+      }
+    ],
+    "2026-07-15": [
+      {
+        "id": "asml-fin-2q26-installed-base",
+        "company_id": "asml",
+        "slot": "fin"
+      },
+      {
+        "id": "united-ms-ual-1",
+        "company_id": "united",
+        "slot": "other"
+      }
+    ],
+    "2026-07-16": [
+      {
+        "id": "asts-proof-2026-07-16-1",
+        "company_id": "asts",
+        "slot": "other"
+      },
+      {
+        "id": "saronic-port-alpha-2026-07-16",
+        "company_id": "saronic",
+        "slot": "other"
+      },
+      {
+        "id": "tsmc-ms-tsm-f1",
+        "company_id": "tsmc",
+        "slot": "fin"
+      },
+      {
+        "id": "tsmc-fin-2q26-sec",
+        "company_id": "tsmc",
+        "slot": "fin"
+      },
+      {
+        "id": "veri-sc13d-2026-07-16",
+        "company_id": "veri",
+        "slot": "lead"
+      }
+    ],
+    "2026-07-17": [
+      {
+        "id": "samsung-ms-sec-2",
+        "company_id": "samsung",
+        "slot": "other"
+      }
+    ],
+    "2026-07-22": [
+      {
+        "id": "gev-leap-2026-07-22-lock",
+        "company_id": "gev",
+        "slot": "lead"
+      },
+      {
+        "id": "tesla-rrsrc-2026-07-22-2",
+        "company_id": "tesla",
+        "slot": "other"
+      }
+    ],
+    "2026-07-23": [
+      {
+        "id": "googl-fin-q2-2026",
+        "company_id": "googl",
+        "slot": "fin"
+      },
+      {
+        "id": "googl-ai-tpu-2026",
+        "company_id": "googl",
+        "slot": "other"
+      },
+      {
+        "id": "intel-ms-intc-2",
+        "company_id": "intel",
+        "slot": "fin"
+      }
+    ],
+    "2026-07-24": [
+      {
+        "id": "rotem-ms-rot-3",
+        "company_id": "rotem",
+        "slot": "fin"
+      }
+    ],
+    "2026-07-26": [
+      {
+        "id": "amat-datasrc-2026-07-26-0",
+        "company_id": "amat",
+        "slot": "other"
+      },
+      {
+        "id": "skh-ms-skh-3",
+        "company_id": "skh",
+        "slot": "gov"
+      }
+    ],
+    "2026-07-27": [
+      {
+        "id": "cdns-q2-2026-fin",
+        "company_id": "cdns",
+        "slot": "fin"
+      },
+      {
+        "id": "naver-ms-nav-1",
+        "company_id": "naver",
+        "slot": "other"
+      }
+    ],
+    "2026-07-28": [
+      {
+        "id": "klac-fy26-q4",
+        "company_id": "klac",
+        "slot": "fin"
+      },
+      {
+        "id": "klac-6x-claim",
+        "company_id": "klac",
+        "slot": "mono"
+      },
+      {
+        "id": "naut-ms-naut-1",
+        "company_id": "naut",
+        "slot": "gov"
+      },
+      {
+        "id": "naver-datasrc-2026-07-28-2",
+        "company_id": "naver",
+        "slot": "other"
+      },
+      {
+        "id": "paypal-ms-pypl-1",
+        "company_id": "paypal",
+        "slot": "fin"
+      }
+    ],
+    "2026-07-29": [
+      {
+        "id": "apld-ms-apld-f1",
+        "company_id": "apld",
+        "slot": "fin"
+      },
+      {
+        "id": "hd-ms-hd-3",
+        "company_id": "hd",
+        "slot": "gov"
+      },
+      {
+        "id": "hii-rrsrc-2026-07-29-3",
+        "company_id": "hii",
+        "slot": "other"
+      },
+      {
+        "id": "msft-fy26-q4-azure",
+        "company_id": "msft",
+        "slot": "fin"
+      },
+      {
+        "id": "msft-capex-cfo-2026",
+        "company_id": "msft",
+        "slot": "other"
+      },
+      {
+        "id": "msft-openai-rpo",
+        "company_id": "msft",
+        "slot": "other"
+      },
+      {
+        "id": "skh-ms-skh-2",
+        "company_id": "skh",
+        "slot": "fin"
+      }
+    ],
+    "2026-07-30": [
+      {
+        "id": "amazon-ms-amzn-f1",
+        "company_id": "amazon",
+        "slot": "fin"
+      },
+      {
+        "id": "arm-q1-fye27",
+        "company_id": "arm",
+        "slot": "fin"
+      },
+      {
+        "id": "arm-dc-royalty-usd",
+        "company_id": "arm",
+        "slot": "fin"
+      },
+      {
+        "id": "bbai-ms-bbai-f1",
+        "company_id": "bbai",
+        "slot": "gov"
+      },
+      {
+        "id": "bfly-ms-bfly-f1",
+        "company_id": "bfly",
+        "slot": "fin"
+      },
+      {
+        "id": "coinbase-ms-coin-1",
+        "company_id": "coinbase",
+        "slot": "fin"
+      },
+      {
+        "id": "samsung-ms-sec-4",
+        "company_id": "samsung",
+        "slot": "other"
+      },
+      {
+        "id": "tem-ms-tem-f1",
+        "company_id": "tem",
+        "slot": "gov"
+      }
+    ],
+    "2026-07-31": [
+      {
+        "id": "crwd-sec-rev-yoy",
+        "company_id": "crwd",
+        "slot": "fin"
+      },
+      {
+        "id": "ionq-skywater-close-2026-07-31",
+        "company_id": "ionq",
+        "slot": "mono"
+      },
+      {
+        "id": "panw-sec-10k-2026",
+        "company_id": "panw",
+        "slot": "fin"
+      },
+      {
+        "id": "snps-datasrc-2026-07-31-5",
+        "company_id": "snps",
+        "slot": "other"
+      }
+    ],
+    "2026-08-01": [
+      {
+        "id": "almr-fact-2q26",
+        "company_id": "alamar",
+        "slot": "fin"
+      },
+      {
+        "id": "ambiq-fact-2q26",
+        "company_id": "ambiq",
+        "slot": "fin"
+      },
+      {
+        "id": "caris-fact-2q26",
+        "company_id": "caris",
+        "slot": "fin"
+      },
+      {
+        "id": "genb-ms-genb-f1",
+        "company_id": "genb",
+        "slot": "fin"
+      },
+      {
+        "id": "nebius-ms-nbis-1",
+        "company_id": "nebius",
+        "slot": "gov"
+      },
+      {
+        "id": "unity-fact-2q26",
+        "company_id": "unity",
+        "slot": "fin"
+      }
+    ],
+    "2026-08-02": [
+      {
+        "id": "avgo-datasrc-2026-08-02-0",
+        "company_id": "avgo",
+        "slot": "other"
+      }
+    ],
+    "2026-08-03": [
+      {
+        "id": "mrcy-palantir-foundry-2026-08-03",
+        "company_id": "mrcy",
+        "slot": "para"
+      },
+      {
+        "id": "palantir-ms-pltr-5",
+        "company_id": "palantir",
+        "slot": "fin"
+      }
+    ],
+    "2026-08-04": [
+      {
+        "id": "spacex-ms-spcx-3",
+        "company_id": "spacex",
+        "slot": "fin"
+      },
+      {
+        "id": "leapjson-stx-price-up-2026-08",
+        "company_id": "stx",
+        "slot": "lead"
+      }
+    ],
+    "2026-08-05": [
+      {
+        "id": "ionq-q2-organic-2026-08-05",
+        "company_id": "ionq",
+        "slot": "fin"
+      },
+      {
+        "id": "leu-ms-leu-3",
+        "company_id": "leu",
+        "slot": "gov"
+      },
+      {
+        "id": "rxrx-ms-rxrx-f1",
+        "company_id": "rxrx",
+        "slot": "fin"
+      },
+      {
+        "id": "satl-ms-satl-2",
+        "company_id": "satl",
+        "slot": "other"
+      }
+    ],
+    "2026-08-06": [
+      {
+        "company_id": "camt"
+      },
+      {
+        "id": "ddog-fact-2q26",
+        "company_id": "ddog",
+        "slot": "fin"
+      },
+      {
+        "id": "ddog-fact-founder-ceo",
+        "company_id": "ddog",
+        "slot": "lead"
+      },
+      {
+        "id": "ddog-fact-10q-kpi-2q26",
+        "company_id": "ddog",
+        "slot": "fin"
+      },
+      {
+        "id": "ddog-fact-10q-ai-cohort",
+        "company_id": "ddog",
+        "slot": "other"
+      },
+      {
+        "company_id": "form"
+      },
+      {
+        "id": "frog-ir-2q26-research",
+        "company_id": "frog",
+        "slot": "other"
+      },
+      {
+        "id": "frog-fact-8k-2q26",
+        "company_id": "frog",
+        "slot": "fin"
+      },
+      {
+        "id": "ibrx-ms-ibrx-f1",
+        "company_id": "ibrx",
+        "slot": "fin"
+      },
+      {
+        "id": "joby-ms-joby-1",
+        "company_id": "joby",
+        "slot": "fin"
+      },
+      {
+        "company_id": "lasertec"
+      },
+      {
+        "company_id": "lscc"
+      },
+      {
+        "id": "net-ms-net-3",
+        "company_id": "net",
+        "slot": "other"
+      },
+      {
+        "id": "net-fact-10q-kpi-2q26",
+        "company_id": "net",
+        "slot": "mono"
+      },
+      {
+        "id": "net-fact-call-2q26",
+        "company_id": "net",
+        "slot": "mono"
+      },
+      {
+        "company_id": "nvmi"
+      },
+      {
+        "company_id": "pdfs"
+      },
+      {
+        "id": "pdyn-ms-pdyn-3",
+        "company_id": "pdyn",
+        "slot": "other"
+      },
+      {
+        "id": "rcat-ms-rcat-4",
+        "company_id": "rcat",
+        "slot": "gov"
+      },
+      {
+        "company_id": "rmbs"
+      },
+      {
+        "id": "rxt-ms-rxt-f1",
+        "company_id": "rxt",
+        "slot": "fin"
+      },
+      {
+        "company_id": "sitm"
+      },
+      {
+        "id": "team-fact-8k-q4fy26",
+        "company_id": "team",
+        "slot": "fin"
+      },
+      {
+        "id": "team-fact-letter-rovo",
+        "company_id": "team",
+        "slot": "other"
+      },
+      {
+        "company_id": "tokohka"
+      },
+      {
+        "company_id": "tsem"
+      }
+    ],
+    "2026-08-09": [
+      {
+        "id": "archer-boeing-epa-2026-08-09",
+        "company_id": "archer",
+        "slot": "sos"
+      }
+    ],
+    "2026-08-10": [
+      {
+        "id": "almr-fact-gates",
+        "company_id": "alamar",
+        "slot": "other"
+      },
+      {
+        "id": "asts-ms-asts-2",
+        "company_id": "asts",
+        "slot": "fin"
+      },
+      {
+        "id": "hims-ms-hims-2",
+        "company_id": "hims",
+        "slot": "fin"
+      },
+      {
+        "id": "ionq-sec-q2-2026-08-10",
+        "company_id": "ionq",
+        "slot": "fin"
+      },
+      {
+        "id": "net-ms-net-2",
+        "company_id": "net",
+        "slot": "other"
+      },
+      {
+        "id": "rklb-ms-rklb-2",
+        "company_id": "rklb",
+        "slot": "fin"
+      }
+    ],
+    "2026-08-11": [
+      {
+        "id": "lite-ms-lite-2",
+        "company_id": "lite",
+        "slot": "fin"
+      },
+      {
+        "id": "openlight-leap-2026-08-11-design",
+        "company_id": "openlight",
+        "slot": "lead"
+      }
+    ],
+    "2026-08-12": [
+      {
+        "id": "abcl-offer-2026-08-12",
+        "company_id": "abcl",
+        "slot": "fin"
+      },
+      {
+        "id": "cohr-ms-cohr-3",
+        "company_id": "cohr",
+        "slot": "fin"
+      },
+      {
+        "id": "coreweave-ms-crwv-1",
+        "company_id": "coreweave",
+        "slot": "fin"
+      },
+      {
+        "id": "foxconn-datasrc-2026-08-12-2",
+        "company_id": "foxconn",
+        "slot": "other"
+      },
+      {
+        "id": "foxconn-ms-fox-f1",
+        "company_id": "foxconn",
+        "slot": "fin"
+      }
+    ],
+    "2026-08-13": [
+      {
+        "id": "hawk-fact-2q26",
+        "company_id": "hawkeye360",
+        "slot": "fin"
+      },
+      {
+        "id": "hawk-inf-cluster",
+        "company_id": "hawkeye360",
+        "slot": "other"
+      },
+      {
+        "id": "htfl-fact-2q26",
+        "company_id": "heartflow",
+        "slot": "fin"
+      },
+      {
+        "id": "ondas-ms-onds-11",
+        "company_id": "ondas",
+        "slot": "other"
+      },
+      {
+        "id": "veri-q2-2026-08-13",
+        "company_id": "veri",
+        "slot": "fin"
+      },
+      {
+        "id": "veri-secret-gc-10q-2026-08-13",
+        "company_id": "veri",
+        "slot": "secret"
+      }
+    ],
+    "2026-08-17": [
+      {
+        "id": "leapjson-sndk-fy2026-outcome-2026-08",
+        "company_id": "sndk",
+        "slot": "lead"
+      }
+    ],
+    "2026-08-18": [
+      {
+        "id": "ondas-ms-onds-14",
+        "company_id": "ondas",
+        "slot": "gov"
+      },
+      {
+        "id": "panw-fy26-ng-arr",
+        "company_id": "panw",
+        "slot": "fin"
+      },
+      {
+        "id": "panw-fy27-guide",
+        "company_id": "panw",
+        "slot": "fin"
+      },
+      {
+        "id": "panw-organic-growth",
+        "company_id": "panw",
+        "slot": "other"
+      }
+    ],
+    "2026-08-26": [
+      {
+        "id": "nvidia-ms-nvda-6",
+        "company_id": "nvidia",
+        "slot": "fin"
+      }
+    ],
+    "2026-08-27": [
+      {
+        "id": "crwd-q2-fy27-arr",
+        "company_id": "crwd",
+        "slot": "fin"
+      }
+    ],
+    "2026-08-31": [
+      {
+        "id": "anduril-ms-andr-6",
+        "company_id": "anduril",
+        "slot": "gov"
+      },
+      {
+        "id": "palantir-ms-pltr-6",
+        "company_id": "palantir",
+        "slot": "gov"
+      }
+    ],
+    "2026-09-01": [
+      {
+        "id": "anduril-datasrc-2026-09-01-2",
+        "company_id": "anduril",
+        "slot": "other"
+      },
+      {
+        "id": "palantir-rrsrc-2026-09-01-1",
+        "company_id": "palantir",
+        "slot": "other"
+      }
+    ],
+    "2026-09-02": [
+      {
+        "id": "snow-fact-8k-q2fy27",
+        "company_id": "snow",
+        "slot": "fin"
+      }
+    ],
+    "2026-09-04": [
+      {
+        "id": "snow-fact-sec-dilution",
+        "company_id": "snow",
+        "slot": "fin"
+      }
+    ],
+    "2026-09-08": [
+      {
+        "id": "pdyn-ms-pdyn-4",
+        "company_id": "pdyn",
+        "slot": "other"
+      },
+      {
+        "id": "stx-datasrc-2026-09-08-2",
+        "company_id": "stx",
+        "slot": "other"
+      }
+    ],
+    "2026-09-09": [
+      {
+        "id": "leu-ms-leu-5",
+        "company_id": "leu",
+        "slot": "gov"
+      },
+      {
+        "id": "tsmc-mono-foundry-2026-09-09",
+        "company_id": "tsmc",
+        "slot": "mono"
+      }
+    ],
+    "2026-09-10": [
+      {
+        "id": "boring-ms-tbc-f1",
+        "company_id": "boring",
+        "slot": "other"
+      },
+      {
+        "id": "method-leap-2026-09-10-design",
+        "company_id": "method",
+        "slot": "lead"
+      },
+      {
+        "id": "method-para-cardinal-2026-09-10",
+        "company_id": "method",
+        "slot": "para"
+      },
+      {
+        "id": "method-ms-meth-3",
+        "company_id": "method",
+        "slot": "other"
+      }
+    ],
+    "2026-09-14": [
+      {
+        "id": "ondas-ms-onds-15",
+        "company_id": "ondas",
+        "slot": "fin"
+      }
+    ],
+    "2026-09-16": [
+      {
+        "id": "samsung-ms-sec-3",
+        "company_id": "samsung",
+        "slot": "other"
+      }
+    ],
+    "2026-09-17": [
+      {
+        "id": "leu-ms-leu-6",
+        "company_id": "leu",
+        "slot": "gov"
+      },
+      {
+        "id": "ondas-ms-onds-19",
+        "company_id": "ondas",
+        "slot": "other"
+      }
+    ],
+    "2026-09-18": [
+      {
+        "id": "naut-ms-naut-3",
+        "company_id": "naut",
+        "slot": "other"
+      }
+    ],
+    "2026-09-19": [
+      {
+        "id": "oracle-rrsrc-2026-09-19-1",
+        "company_id": "oracle",
+        "slot": "other"
+      }
+    ],
+    "2026-09-23": [
+      {
+        "id": "ionq-nvidia-aqrc-2026-09-23",
+        "company_id": "ionq",
+        "slot": "sos"
+      },
+      {
+        "id": "ondas-ms-onds-16",
+        "company_id": "ondas",
+        "slot": "other"
+      }
+    ],
+    "2026-09-24": [
+      {
+        "id": "archer-ms-achr-10",
+        "company_id": "archer",
+        "slot": "other"
+      },
+      {
+        "id": "lrcx-datasrc-2026-09-24-2",
+        "company_id": "lrcx",
+        "slot": "other"
+      },
+      {
+        "id": "xe-ms-xe-5",
+        "company_id": "xe",
+        "slot": "fin"
+      }
+    ],
+    "2026-09-26": [
+      {
+        "id": "veri-atm-424b5-2026-09-26",
+        "company_id": "veri",
+        "slot": "fin"
+      }
+    ],
+    "2026-09-28": [
+      {
+        "id": "ondas-ms-onds-17",
+        "company_id": "ondas",
+        "slot": "gov"
+      }
+    ],
+    "2026-09-29": [
+      {
+        "id": "anduril-ms-andr-7",
+        "company_id": "anduril",
+        "slot": "gov"
+      },
+      {
+        "id": "kt-2q26-ir-2026-09-29",
+        "company_id": "kt",
+        "slot": "fin"
+      },
+      {
+        "id": "voyager-ms-voyg-5",
+        "company_id": "voyager",
+        "slot": "other"
+      }
+    ],
+    "2026-09-30": [
+      {
+        "id": "coinbase-ms-coin-2",
+        "company_id": "coinbase",
+        "slot": "gov"
+      },
+      {
+        "id": "ondas-ms-onds-18",
+        "company_id": "ondas",
+        "slot": "gov"
+      },
+      {
+        "id": "snps-ms-snps-f1",
+        "company_id": "snps",
+        "slot": "fin"
+      }
+    ],
+    "2026-10-01": [
+      {
+        "id": "armada-leap-2026-10-01-design",
+        "company_id": "armada",
+        "slot": "lead"
+      },
+      {
+        "id": "armada-para-sovereign-os-2026-10-01",
+        "company_id": "armada",
+        "slot": "para"
+      }
+    ],
+    "2026-10-05": [
+      {
+        "id": "ondas-ms-onds-20",
+        "company_id": "ondas",
+        "slot": "gov"
+      },
+      {
+        "id": "ondas-ms-onds-25",
+        "company_id": "ondas",
+        "slot": "other"
+      }
+    ],
+    "2026-10-06": [
+      {
+        "id": "ionq-qldpc-blog-2026-10-06",
+        "company_id": "ionq",
+        "slot": "mono"
+      }
+    ],
+    "2026-10-07": [
+      {
+        "id": "ionq-darpa-qbi-stage-c-2026-10-07",
+        "company_id": "ionq",
+        "slot": "gov"
+      },
+      {
+        "id": "ondas-ms-onds-21",
+        "company_id": "ondas",
+        "slot": "gov"
+      },
+      {
+        "id": "ondas-ms-onds-22",
+        "company_id": "ondas",
+        "slot": "other"
+      }
+    ],
+    "2026-10-08": [
+      {
+        "id": "ondas-ms-onds-23",
+        "company_id": "ondas",
+        "slot": "fin"
+      },
+      {
+        "id": "ondas-ms-onds-24",
+        "company_id": "ondas",
+        "slot": "fin"
+      }
+    ],
+    "2026-10-09": [
+      {
+        "id": "arm-sec-404",
+        "company_id": "arm",
+        "slot": "fin"
+      },
+      {
+        "id": "cdns-china-rev",
+        "company_id": "cdns",
+        "slot": "other"
+      },
+      {
+        "id": "crwd-shares-tag-fix",
+        "company_id": "crwd",
+        "slot": "fin"
+      },
+      {
+        "id": "crwd-fed-aggregate",
+        "company_id": "crwd",
+        "slot": "other"
+      },
+      {
+        "id": "googl-gov-none-2026",
+        "company_id": "googl",
+        "slot": "other"
+      },
+      {
+        "id": "klac-shares-tag-fix",
+        "company_id": "klac",
+        "slot": "fin"
+      },
+      {
+        "id": "panw-thiel-graph",
+        "company_id": "panw",
+        "slot": "other"
+      }
+    ],
+    "2026-10-11": [
+      {
+        "id": "ddog-fact-usaspending",
+        "company_id": "ddog",
+        "slot": "gov"
+      },
+      {
+        "id": "frog-inference-proof",
+        "company_id": "frog",
+        "slot": "other"
+      },
+      {
+        "id": "net-fact-w3techs-2026-10",
+        "company_id": "net",
+        "slot": "mono"
+      },
+      {
+        "id": "net-inference-mono-4of5",
+        "company_id": "net",
+        "slot": "mono"
+      },
+      {
+        "id": "snow-inference-lead",
+        "company_id": "snow",
+        "slot": "lead"
+      },
+      {
+        "id": "team-inference-lead",
+        "company_id": "team",
+        "slot": "lead"
+      }
+    ]
+  }
+}

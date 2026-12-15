@@ -1,0 +1,108 @@
+{
+ "samsung": {
+  "ir": {
+   "url": "https://www.samsung.com/sec/ir/",
+   "by": "webfetch_2026-10-03",
+   "note": "투자자 정보 │ Samsung 대한민국"
+  },
+  "home": {
+   "url": "https://www.samsung.com/sec/",
+   "by": "webfetch_2026-10-03(ir 페이지와 동일 사이트)",
+   "note": "Samsung 대한민국"
+  }
+ },
+ "oracle": {
+  "home": {
+   "url": "https://www.oracle.com",
+   "by": "webfetch_2026-10-03",
+   "note": "Oracle 로고/연락처가 표시된 점검 안내 페이지(응답 본문 약함)"
+  }
+ },
+ "intel": {
+  "home": {
+   "url": "https://www.intel.com",
+   "by": "webfetch_2026-10-03",
+   "note": "Intel Inside - Built for AI"
+  }
+ },
+ "nokia": {
+  "ir": {
+   "url": "https://www.nokia.com/about-us/investors/",
+   "by": "webfetch_2026-10-03",
+   "note": "Investor relations | Nokia.com"
+  },
+  "home": {
+   "url": "https://www.nokia.com",
+   "by": "webfetch_2026-10-03(ir 페이지와 동일 사이트)",
+   "note": "Nokia.com"
+  }
+ },
+ "panasonic": {
+  "ir": {
+   "url": "https://holdings.panasonic/global/corporate/investors.html",
+   "by": "webfetch_2026-10-03",
+   "note": "Investor Relations - Panasonic Holdings"
+  },
+  "home": {
+   "url": "https://holdings.panasonic",
+   "by": "webfetch_2026-10-03(ir 페이지와 동일 사이트)",
+   "note": "Panasonic Holdings"
+  }
+ },
+ "tesla": {
+  "ir": {
+   "url": "https://ir.tesla.com",
+   "by": "websearch_2026-10-03",
+   "note": "검색 결과 공식 IR 사이트로 확인"
+  }
+ },
+ "pdyn": {
+  "ir": {
+   "url": "https://investor.palladyneai.com/",
+   "by": "websearch_2026-10-03",
+   "note": "검색 결과 공식 IR 사이트로 확인"
+  }
+ },
+ "rcat": {
+  "ir": {
+   "url": "https://ir.redcatholdings.com/",
+   "by": "websearch_2026-10-03",
+   "note": "검색 결과 공식 IR 사이트로 확인"
+  }
+ },
+ "veri": {
+  "ir": {
+   "url": "https://investors.veritone.com/",
+   "by": "websearch_2026-10-03",
+   "note": "검색 결과 공식 IR 사이트로 확인"
+  }
+ },
+ "satl": {
+  "ir": {
+   "url": "https://investors.satellogic.com/",
+   "by": "websearch_2026-10-03",
+   "note": "검색 결과 공식 IR 사이트로 확인"
+  }
+ },
+ "skh": {
+  "ir": {
+   "url": "https://www.skhynix.com/ir/",
+   "by": "websearch_2026-10-03",
+   "note": "검색 결과 공식 IR 사이트로 확인"
+  }
+ },
+ "ibrx": {
+  "ir": {
+   "url": "https://ir.immunitybio.com/",
+   "by": "websearch_2026-10-03",
+   "note": "검색 결과 공식 IR 사이트로 확인"
+  }
+ },
+ "leu": {
+  "ir": {
+   "url": "https://investors.centrusenergy.com/",
+   "by": "websearch_2026-10-03",
+   "note": "검색 결과 공식 IR 사이트로 확인"
+  }
+ }
+}

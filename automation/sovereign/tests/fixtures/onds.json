@@ -1,0 +1,171 @@
+{
+ "revenue_q": [
+  {
+   "period": "2025-12-31",
+   "val": 30111000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": 50122000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": 83772000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": 167489000.0
+  }
+ ],
+ "gross_profit_q": [
+  {
+   "period": "2025-12-31",
+   "val": 12731000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": 24658000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": 36131000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": 35013000.0
+  }
+ ],
+ "operating_income_q": [
+  {
+   "period": "2025-12-31",
+   "val": -23321000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": -42671000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": -162946000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": -189504000.0
+  }
+ ],
+ "net_income_q": [
+  {
+   "period": "2025-12-31",
+   "val": -99664000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": 362948000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": -88244000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": -62565000.0
+  }
+ ],
+ "ocf_q": [
+  {
+   "period": "2025-12-31",
+   "val": -12730000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": -51298000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": -86081000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": -140648000.0
+  }
+ ],
+ "capex_q": [
+  {
+   "period": "2025-12-31",
+   "val": -1597000.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": -1332000.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": -7761000.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": -10107000.0
+  }
+ ],
+ "cash": 820336000.0,
+ "short_term_debt": 1802000.0,
+ "total_debt": 6108000.0,
+ "ticker": "ONDS",
+ "name": "Ondas Holdings",
+ "market": "US",
+ "price": 3.945,
+ "market_cap": 2333555856.0,
+ "sector_tags": [
+  "robotics",
+  "defense"
+ ],
+ "moat_role": "bottleneck",
+ "shares_series": [
+  {
+   "period": "2025-09-30",
+   "val": 329515817.0
+  },
+  {
+   "period": "2025-12-31",
+   "val": 380763481.0
+  },
+  {
+   "period": "2026-03-31",
+   "val": 469062109.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": 529838610.0
+  },
+  {
+   "period": "2026-09-30",
+   "val": 590159870.0
+  }
+ ],
+ "facts_source": [
+  "nasdaq_financials"
+ ],
+ "sources": [
+  {
+   "label": "10-Q 2026-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"
+  }
+ ],
+ "shares": 590159870.0,
+ "revenue_fy": 50731000.0,
+ "revenue_fy_prev": 7193000.0,
+ "text": {
+  "text_scanned": true,
+  "going_concern_doubt": false,
+  "going_concern_mentions": 0,
+  "program_of_record": true,
+  "atm_or_shelf": false,
+  "form": "10-Q",
+  "filed": "2026-11-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"
+ },
+ "organic_growth_pct": 0.64,
+ "top_customer_pct": null,
+ "_fixture_note": "2026-12-10 드라이런 때 Nasdaq 재무 API(분기·연간)와 Yahoo 주식수에서 받은 실제 값. 금액 단위 USD. 10-Q 원문 backlog $835M(+36%)·유기 성장 +64%는 2026-12-09 리서치 문서에서 옮김.",
+ "backlog_growth_pct": 0.36
+}

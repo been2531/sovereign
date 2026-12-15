@@ -1,0 +1,91 @@
+{
+ "id": "net",
+ "queries": [
+  "Cloudflare"
+ ],
+ "filter": "cloudflare",
+ "accessed": "2026-10-04",
+ "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+ "results": [
+  {
+   "internal_id": 281086664,
+   "Award ID": "47QFRA23C0001",
+   "Recipient Name": "CLOUDFLARE, INC.",
+   "Award Amount": 4173831.31,
+   "Awarding Agency": "General Services Administration",
+   "Awarding Sub Agency": "Federal Acquisition Service",
+   "Start Date": "2022-11-29",
+   "End Date": "2026-11-28",
+   "Description": "GOV TOP LEVEL DOMAIN REGISTRY AND DNS SERVICE",
+   "generated_internal_id": "CONT_AWD_47QFRA23C0001_4732_-NONE-_-NONE-",
+   "awarding_agency_id": 614,
+   "agency_slug": "general-services-administration",
+   "query": "Cloudflare",
+   "types": "A"
+  },
+  {
+   "internal_id": 362379451,
+   "Award ID": "1333ND26PNB100338",
+   "Recipient Name": "CLOUDFLARE, INC.",
+   "Award Amount": 50000.0,
+   "Awarding Agency": "Department of Commerce",
+   "Awarding Sub Agency": "National Institute of Standards and Technology",
+   "Start Date": "2026-07-18",
+   "End Date": "2026-09-17",
+   "Description": "CLOUDFLARE SUPPORT SERVICES",
+   "generated_internal_id": "CONT_AWD_1333ND26PNB100338_1341_-NONE-_-NONE-",
+   "awarding_agency_id": 183,
+   "agency_slug": "department-of-commerce",
+   "query": "Cloudflare",
+   "types": "A"
+  },
+  {
+   "internal_id": 357198747,
+   "Award ID": "HQ085926FG106",
+   "Recipient Name": "CLOUDFLARE, INC.",
+   "Award Amount": 500.0,
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "Missile Defense Agency",
+   "Start Date": "2026-01-21",
+   "End Date": "2035-12-28",
+   "Description": "SCALABLE HOMELAND INNOVATIVE ENTERPRISE LAYERED DEFENSE (SHIELD) INITIAL ORDER.",
+   "generated_internal_id": "CONT_AWD_HQ085926FG106_9700_HQ085926DG200_9700",
+   "awarding_agency_id": 1173,
+   "agency_slug": "department-of-defense",
+   "query": "Cloudflare",
+   "types": "A"
+  },
+  {
+   "internal_id": 253726001,
+   "Award ID": "80NSSC22M0302",
+   "Recipient Name": "CLOUDFLARE, INC.",
+   "Award Amount": 0.0,
+   "Awarding Agency": "National Aeronautics and Space Administration",
+   "Awarding Sub Agency": "National Aeronautics and Space Administration",
+   "Start Date": "2022-08-24",
+   "End Date": "2026-01-16",
+   "Description": "SOLE SOURCE  CONTINUATION OF ANYCAST DNS SERVICE FOR E-ROOT",
+   "generated_internal_id": "ASST_NON_80NSSC22M0302_080",
+   "awarding_agency_id": 862,
+   "agency_slug": "national-aeronautics-and-space-administration",
+   "query": "Cloudflare",
+   "types": "02"
+  },
+  {
+   "internal_id": 253715967,
+   "Award ID": "80NSSC17M0064",
+   "Recipient Name": "CLOUDFLARE, INC.",
+   "Award Amount": 0.0,
+   "Awarding Agency": "National Aeronautics and Space Administration",
+   "Awarding Sub Agency": "National Aeronautics and Space Administration",
+   "Start Date": "2017-08-24",
+   "End Date": "2022-08-23",
+   "Description": "CLOUDFLARE IS DEDICATED TO HELPING TO IMPROVE THE REDUNDANCY  RESPONSIVENESS  AND SECURITY OF THE BROADER DNS INFRASTRUCTURE OF THE GLOBAL INTERNET AND WOULD LIKE TO EXTEND ITS PERFORMANCE AND SECURITY OFFERINGS TO NASA S E-ROOT EXISTING OPERATIONS. CLOUDFLARE IS PROPOSING TO ADD IT S DNS INFRASTRUCTURE TO E-ROOT S FOOTPRINT AND ANYCAST DNS SERVICE. CLOUDFLARE  IN ITS DAY-TO-DAY OPERATIONS  PROVIDES AUTHORITATIVE DNS SERVICE TO MILLIONS OF DOMAINS AND ONE ROOT LETTER. BECAUSE CLOUDFLARE CARES ABOUT THE SPEED AND RESPONSIVENESS OF THE GLOBAL INTERNET  IT'S COMMITTED TO ANSWER CUSTOMER DNS QUERIES AS FAST AS POSSIBLE. WITH A ROOT DNS INFRASTRUCTURE HOSTED ON CLOUDFLARE S NETWORK  CLOUDFLARE CAN SHAVE SIGNIFICANT MILLISECONDS FOR EACH DNS QUERY IT'S ASKED  MAKING THE INTERNET FASTER FOR EVERY END-USER. AS OF MARCH 2017  CLOUDFLARE STARTED PROVIDING DNS SERVICE TO ONE OF THE THIRTEEN ROOT OPERATORS. WHEN THAT ROOT OPERATOR ENABLED THEIR LETTER VIA CLOUDFLARE SERVICE  THEIR AVERAGE RESPONSE TIME DROPPED GLOBALLY FROM 8MS ON IPV4 TO 5MS AND FROM 13MS ON IPV6 TO 7MS  MAKING THEM ONE OF THE TWO FASTEST ROOT LETTERS. CLOUDFLARE PROVIDES THIS SERVICE UNDER CONTRACT TO THE ROOT OPERATOR(S); CLOUDFLARE IS NOT A ROOT OPERATOR AND ISN T INTENDING TO BE CLASSIFIED AS ONE. THE CLOUDFLARE DNS INFRASTRUCTURE SPECIALIZES IN HANDLING LARGE-SCALE DDOS ATTACKS  SO IT CAN ENSURE THE RELIABILITY OF THE ROOT ZONE CONTENTS EVEN DURING A MASSIVE INBOUND PACKET FLOOD. THIS GLOBAL PLATFORM OPERATES USING A LONG-STANDING  TRIED-AND-TESTED  CUSTOM DNS SERVER WRITTEN IN THE GO LANGUAGE  HENCE BRINGING MORE SOFTWARE DIVERSITY TO THE DNS ROOT ZONE OPERATIONAL ARENA. NO OTHER PROVIDER HAS THE SECURITY  DEEP-DEPLOYMENT  OR BANDWIDTH OF DNS INFRASTRUCTURE DEPLOYED GLOBALLY FOR THIS PURPOSE. CLOUDFLARE BRINGS A COLLECTION OF MORE CPU CORES  MORE BANDWIDTH  MORE EXPERTISE  AND MORE LOCATIONS THAN ANY OTHER PROVIDER TO THE ROOT ZONE OPERATORS.",
+   "generated_internal_id": "ASST_NON_80NSSC17M0064_080",
+   "awarding_agency_id": 862,
+   "agency_slug": "national-aeronautics-and-space-administration",
+   "query": "Cloudflare",
+   "types": "02"
+  }
+ ]
+}

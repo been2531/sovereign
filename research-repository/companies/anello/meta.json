@@ -1,0 +1,16 @@
+{
+  "id": "anello",
+  "name": "ANELLO",
+  "ticker": "비상장",
+  "layer": "자율·센싱",
+  "listed": false,
+  "seeded_from": [
+    "src/report_rows.json",
+    "src/leap_events.json",
+    "src/milestones.json",
+    "src/lens_data.js",
+    "src/data.js",
+    "src/app.js",
+    "src/proof_manual.js"
+  ]
+}

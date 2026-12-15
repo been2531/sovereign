@@ -1,0 +1,4397 @@
+{
+ "as_of": "2026-12-12",
+ "summary": {
+  "as_of": "2026-12-12",
+  "total": 94,
+  "counts": {
+   "풀매수 가능": 29,
+   "소액 선점 30%": 20,
+   "관찰": 42,
+   "제외": 3
+  },
+  "core": [
+   "033100",
+   "042700",
+   "058470",
+   "062040",
+   "196170",
+   "267260",
+   "403870",
+   "ALSN",
+   "ANET",
+   "ASML",
+   "ATEN",
+   "CDNS",
+   "CDP",
+   "FPS",
+   "GEV",
+   "ISRG",
+   "LECO",
+   "LSCC",
+   "MPWR",
+   "MTSI",
+   "NVDA",
+   "NVT",
+   "NXPI",
+   "ONTO",
+   "PLTR",
+   "POWL",
+   "SPCX",
+   "TER",
+   "VRT"
+  ],
+  "small": [
+   "080220",
+   "AADX",
+   "BFLY",
+   "FLY",
+   "HWM",
+   "INDI",
+   "IONQ",
+   "KTOS",
+   "LUNR",
+   "MP",
+   "NVTS",
+   "ONDS",
+   "OUST",
+   "PANW",
+   "PDYN",
+   "PL",
+   "RKLB",
+   "RXRX",
+   "STDN",
+   "ZYME"
+  ],
+  "review_needed": [
+   "atm_remaining_unknown",
+   "backlog_unknown",
+   "customer_concentration_unknown",
+   "dart_corp_mapping_missing",
+   "filing_text_unread",
+   "ocf_unknown",
+   "revenue_growth_unknown",
+   "shares_unknown"
+  ]
+ },
+ "report": "[소버린 OS 자동 판정 2026-12-12] 한국 43종 · 풀매수 가능 7 · 소액 1 · 관찰 35 · 제외 0\n변동 · 신규 32 · 승급 0 · 강등 0 · 하드 컷 0 · P/S 100배↑ 극단 1종(277810)\n신규 빅웨이브로보틱스(신규→관찰) · 롯데정밀화학(신규→관찰) · 대원전선(신규→관찰) · 삼성전기(신규→관찰) · 외 28종\n판의 OS·멀티 Moat 가점 2: 062040, 267260\n검토 필요 96: 수주잔고 미확인 43 · 단일 고객 비중 미공시 41 · DART corp_code 매핑 없음(corpCode.xml에 종목코드 없음) 4",
+ "badges": [
+  "062040",
+  "267260"
+ ],
+ "verdicts": [
+  {
+   "ticker": "PLTR",
+   "name": "Palantir Technologies Inc.",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 93,
+   "moat": 82,
+   "moat_type": "platform_os",
+   "moat_label": "판의 OS·멀티 Moat (최대 고객 10% · GM 83%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 5,
+   "philosophy_score": 100.0,
+   "philosophy_interval": [
+    60.0,
+    100.0
+   ],
+   "valuation_ps": 61.7,
+   "valuation_tier": "stretched",
+   "valuation_cap": "valuation_stretched",
+   "revenue": {
+    "ttm": 7062550000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.9587051643733087,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": true,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "philosophy",
+     "margin_growth"
+    ],
+    "tags": [
+     "ai_infra",
+     "cyber"
+    ]
+   },
+   "tags": [
+    "ai_infra",
+    "cyber"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "CDNS",
+   "name": "CADENCE DESIGN SYSTEMS INC",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 89,
+   "moat": 82,
+   "moat_type": "platform_os",
+   "moat_label": "판의 OS·멀티 Moat (최대 고객 10% · GM 89%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 5,
+   "philosophy_score": 91.7,
+   "philosophy_interval": [
+    55.0,
+    95.0
+   ],
+   "valuation_ps": 13.5,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 6030820000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.21994670004884842,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": true,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "philosophy",
+     "margin_growth"
+    ],
+    "tags": [
+     "semiconductor",
+     "simulation"
+    ]
+   },
+   "tags": [
+    "simulation",
+    "semiconductor"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "ANET",
+   "name": "Arista Networks, Inc.",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 87,
+   "moat": 68,
+   "moat_type": "platform_os",
+   "moat_label": "판의 OS·멀티 Moat (최대 고객 42% · GM 64% · 표준·설치기반 확인)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 4,
+   "philosophy_score": 81.8,
+   "philosophy_interval": [
+    45.0,
+    90.0
+   ],
+   "valuation_ps": 20.3,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 11710600000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.5845427370792358,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "margin_growth"
+    ],
+    "tags": [
+     "ai_infra"
+    ]
+   },
+   "tags": [
+    "ai_infra"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "SPCX",
+   "name": "SPACE EXPLORATION TECHNOLOGIES CORP",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 85,
+   "moat": 62,
+   "moat_type": "platform_os",
+   "moat_label": "판의 OS·멀티 Moat (최대 고객 28% · GM 62%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 4,
+   "philosophy_score": 68.2,
+   "philosophy_interval": [
+    37.5,
+    82.5
+   ],
+   "valuation_ps": 59.0,
+   "valuation_tier": "stretched",
+   "valuation_cap": "valuation_stretched",
+   "revenue": {
+    "ttm": 32036000000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 1.6138809182209468,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "margin_growth"
+    ],
+    "tags": [
+     "space"
+    ]
+   },
+   "tags": [
+    "space"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "FPS",
+   "name": "Forgent Power Solutions, Inc.",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 84,
+   "moat": 61,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (최대 고객 10% · GM 33%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 4,
+   "philosophy_score": 68.2,
+   "philosophy_interval": [
+    37.5,
+    82.5
+   ],
+   "valuation_ps": 4.5,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 1436953000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.6894102529706221,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power"
+    ]
+   },
+   "tags": [
+    "grid_power"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA CORP",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 82,
+   "moat": 55,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 75%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 4,
+   "philosophy_score": 81.2,
+   "philosophy_interval": [
+    32.5,
+    92.5
+   ],
+   "valuation_ps": 8.6,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 350686000000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-10-25",
+    "quarters": 4,
+    "yoy": 1.032136968038452,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "margin_growth"
+    ],
+    "tags": [
+     "ai_infra",
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "semiconductor",
+    "ai_infra"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "VRT",
+   "name": "Vertiv Holdings Co",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 82,
+   "moat": 54,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 38%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    17.5,
+    82.5
+   ],
+   "valuation_ps": 5.1,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 12912400000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.6117796546827117,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "ai_infra",
+     "grid_power"
+    ]
+   },
+   "tags": [
+    "grid_power",
+    "ai_infra"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "196170",
+   "name": "알테오젠",
+   "market": "KR",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 82,
+   "moat": 54,
+   "moat_type": "platform_os",
+   "moat_label": "판의 OS·멀티 Moat (고객 비중 미공시 · 영업이익률 66%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 1,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    7.5,
+    92.5
+   ],
+   "valuation_ps": 36.5,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 324800000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 1.4448979591836735,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "margin_growth"
+    ],
+    "tags": [
+     "platform_bio"
+    ]
+   },
+   "tags": [
+    "platform_bio"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "403870",
+   "name": "HPSP",
+   "market": "KR",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 81,
+   "moat": 53,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 54%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 1,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    7.5,
+    92.5
+   ],
+   "valuation_ps": 18.0,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 182300000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.6125,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "margin_growth"
+    ],
+    "tags": [
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "semiconductor"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "MPWR",
+   "name": "MONOLITHIC POWER SYSTEMS, INC.",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 80,
+   "moat": 50,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 55%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 78.6,
+   "philosophy_interval": [
+    27.5,
+    92.5
+   ],
+   "valuation_ps": 16.9,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 3724412000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.6311016636461306,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "margin_growth"
+    ],
+    "tags": [
+     "grid_power",
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "grid_power",
+    "semiconductor"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "TER",
+   "name": "TERADYNE, INC",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 80,
+   "moat": 50,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 59%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 71.4,
+   "philosophy_interval": [
+    25.0,
+    90.0
+   ],
+   "valuation_ps": 7.0,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 4686644000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-27",
+    "quarters": 4,
+    "yoy": 0.6977808400826822,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "margin_growth"
+    ],
+    "tags": [
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "semiconductor"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "ATEN",
+   "name": "A10 Networks, Inc.",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 79,
+   "moat": 63,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 79%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 78.6,
+   "philosophy_interval": [
+    27.5,
+    92.5
+   ],
+   "valuation_ps": 9.2,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 321364000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.22579738089499468,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "margin_growth"
+    ],
+    "tags": [
+     "ai_infra"
+    ]
+   },
+   "tags": [
+    "ai_infra"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "MTSI",
+   "name": "MACOM Technology Solutions Holdings, Inc.",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 79,
+   "moat": 50,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 58%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 78.6,
+   "philosophy_interval": [
+    27.5,
+    92.5
+   ],
+   "valuation_ps": 14.4,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 1154883000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-07-03",
+    "quarters": 4,
+    "yoy": 0.357657718413672,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "margin_growth"
+    ],
+    "tags": [
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "semiconductor"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "ISRG",
+   "name": "INTUITIVE SURGICAL INC",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 78,
+   "moat": 55,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 68%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 71.4,
+   "philosophy_interval": [
+    25.0,
+    90.0
+   ],
+   "valuation_ps": 12.2,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 11216900000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.21699732545606953,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "margin_growth"
+    ],
+    "tags": [
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "KRMN",
+   "name": "Karman Holdings Inc.",
+   "market": "US",
+   "stage": 5,
+   "verdict": "제외",
+   "score": 78,
+   "moat": 46,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 43%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 78.6,
+   "philosophy_interval": [
+    27.5,
+    92.5
+   ],
+   "valuation_ps": 7.1,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 656683000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.6555379473999687,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "margin_growth"
+    ],
+    "tags": [
+     "defense",
+     "space"
+    ]
+   },
+   "tags": [
+    "defense",
+    "space"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "NVT",
+   "name": "nVent Electric plc",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 77,
+   "moat": 54,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 36%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 2,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    15.0,
+    85.0
+   ],
+   "valuation_ps": 3.3,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 5282200000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.43728652751423147,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power"
+    ]
+   },
+   "tags": [
+    "grid_power"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "ONTO",
+   "name": "ONTO INNOVATION INC.",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 77,
+   "moat": 43,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 55%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 1,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    7.5,
+    92.5
+   ],
+   "valuation_ps": 6.5,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 1263019000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.8779154235012123,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "margin_growth"
+    ],
+    "tags": [
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "semiconductor"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks Inc",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 76,
+   "moat": 63,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 68%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 78.6,
+   "philosophy_interval": [
+    27.5,
+    92.5
+   ],
+   "valuation_ps": 31.3,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 11515000000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-10-31",
+    "quarters": 4,
+    "yoy": 0.39248181083265976,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "margin_growth"
+    ],
+    "tags": [
+     "ai_infra"
+    ]
+   },
+   "tags": [
+    "ai_infra"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "LSCC",
+   "name": "LATTICE SEMICONDUCTOR CORP",
+   "market": "US",
+   "stage": 4,
+   "verdict": "풀매수 가능",
+   "score": 75,
+   "moat": 55,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 67%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 4,
+   "philosophy_score": 75.0,
+   "philosophy_interval": [
+    30.0,
+    90.0
+   ],
+   "valuation_ps": 24.4,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 796360000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-10-03",
+    "quarters": 4,
+    "yoy": 1.1825060555384743,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": true,
+    "routes": [
+     "sector",
+     "margin_growth"
+    ],
+    "tags": [
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "semiconductor"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "ASML",
+   "name": "ASML HOLDING NV",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 75,
+   "moat": 50,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 53%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 2,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    10.0,
+    90.0
+   ],
+   "valuation_ps": 14.7,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 32667300000.0,
+    "currency": "EUR",
+    "basis": "최근 연간",
+    "as_of": null,
+    "quarters": 4,
+    "yoy": 0.15583680372502462,
+    "yoy_basis": "연간 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "semiconductor"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "POWL",
+   "name": "POWELL INDUSTRIES INC",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 75,
+   "moat": 38,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (최대 고객 10% · GM 35%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 31.2,
+   "philosophy_interval": [
+    12.5,
+    72.5
+   ],
+   "valuation_ps": 4.3,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 1256246000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.33130749069577803,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power"
+    ]
+   },
+   "tags": [
+    "grid_power"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "058470",
+   "name": "리노공업",
+   "market": "KR",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 74,
+   "moat": 58,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 48%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 2,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    15.0,
+    85.0
+   ],
+   "valuation_ps": 9.5,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 410500000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": -0.14566115702479343,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "semiconductor"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "NXPI",
+   "name": "NXP Semiconductors N.V.",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 73,
+   "moat": 50,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 58%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 2,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    15.0,
+    85.0
+   ],
+   "valuation_ps": 4.6,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 13636000000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-27",
+    "quarters": 4,
+    "yoy": 0.19319256224393322,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "semiconductor"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "HWM",
+   "name": "Howmet Aerospace Inc.",
+   "market": "US",
+   "stage": 5,
+   "verdict": "소액 선점 30%",
+   "score": 71,
+   "moat": 46,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 37%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 2,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    15.0,
+    85.0
+   ],
+   "valuation_ps": 9.1,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 9652000000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.29392053614169455,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "space"
+    ]
+   },
+   "tags": [
+    "space"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "042700",
+   "name": "한미반도체",
+   "market": "KR",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 71,
+   "moat": 43,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 50%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 1,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    7.5,
+    92.5
+   ],
+   "valuation_ps": 27.1,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 566100000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.08904933814681115,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "robotics",
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "robotics",
+    "semiconductor"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "062040",
+   "name": "산일전기",
+   "market": "KR",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 71,
+   "moat": 49,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (최대 고객 32% · 영업이익률 30%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 30.0,
+   "philosophy_interval": [
+    15.0,
+    65.0
+   ],
+   "valuation_ps": 6.7,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 602600000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.10022607385079119,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power"
+    ]
+   },
+   "tags": [
+    "grid_power"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "267260",
+   "name": "HD현대일렉트릭",
+   "market": "KR",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 71,
+   "moat": 48,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (최대 고객 14% · 영업이익률 24%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 30.0,
+   "philosophy_interval": [
+    15.0,
+    65.0
+   ],
+   "valuation_ps": 4.2,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 4521400000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.18535262206148273,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power"
+    ]
+   },
+   "tags": [
+    "grid_power"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "033100",
+   "name": "제룡전기",
+   "market": "KR",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 70,
+   "moat": 48,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 61%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 1,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    7.5,
+    92.5
+   ],
+   "valuation_ps": 4.1,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 152000000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": -0.45558739255014324,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power"
+    ]
+   },
+   "tags": [
+    "grid_power"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "LECO",
+   "name": "LINCOLN ELECTRIC HOLDINGS INC",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 68,
+   "moat": 48,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 35%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 2,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    15.0,
+    85.0
+   ],
+   "valuation_ps": 3.0,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 4623605000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.15081975863787855,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power"
+    ]
+   },
+   "tags": [
+    "grid_power"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "CDP",
+   "name": "COPT DEFENSE PROPERTIES",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 66,
+   "moat": 40,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 82%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 57.1,
+   "philosophy_interval": [
+    20.0,
+    85.0
+   ],
+   "valuation_ps": 4.4,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 795583000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.10574432585608728,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "defense"
+    ]
+   },
+   "tags": [
+    "defense"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "OUST",
+   "name": "Ouster, Inc.",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 65,
+   "moat": 54,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 43%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 78.6,
+   "philosophy_interval": [
+    27.5,
+    92.5
+   ],
+   "valuation_ps": 10.0,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 202054000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.5009487666034156,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "ALSN",
+   "name": "Allison Transmission Holdings Inc",
+   "market": "US",
+   "stage": 4,
+   "verdict": "풀매수 가능",
+   "score": 64,
+   "moat": 35,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 33%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 2,
+   "philosophy_score": 62.5,
+   "philosophy_interval": [
+    12.5,
+    92.5
+   ],
+   "valuation_ps": 1.9,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 5199000000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 1.2135642135642137,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power"
+    ]
+   },
+   "tags": [
+    "grid_power"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "BFLY",
+   "name": "Butterfly Network, Inc.",
+   "market": "US",
+   "stage": 3,
+   "verdict": "소액 선점 30%",
+   "score": 64,
+   "moat": 53,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (최대 고객 10% · GM 73%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 25.0,
+   "philosophy_interval": [
+    10.0,
+    70.0
+   ],
+   "valuation_ps": 13.5,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 113229000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.5169621666899344,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "ai_infra"
+    ]
+   },
+   "tags": [
+    "ai_infra"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "PDYN",
+   "name": "Palladyne AI Corp.",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 62,
+   "moat": 45,
+   "moat_type": "platform_os",
+   "moat_label": "판의 OS·멀티 Moat (고객 비중 미공시 · GM 44%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 8,
+   "philosophy_score": 40.6,
+   "philosophy_interval": [
+    32.5,
+    52.5
+   ],
+   "valuation_ps": 8.7,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 18738000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 8.95,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "ai_infra"
+    ]
+   },
+   "tags": [
+    "ai_infra"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "QMCO",
+   "name": "QUANTUM CORP /DE/",
+   "market": "US",
+   "stage": 4,
+   "verdict": "제외",
+   "score": 62,
+   "moat": 49,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 41%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    17.5,
+    82.5
+   ],
+   "valuation_ps": 2.0,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 307729000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.42908395120784504,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "quantum"
+    ]
+   },
+   "tags": [
+    "quantum"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "PRCT",
+   "name": "PROCEPT BioRobotics Corp",
+   "market": "US",
+   "stage": 3,
+   "verdict": "관찰",
+   "score": 62,
+   "moat": 68,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (최대 고객 10% · GM 66%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    25.0,
+    75.0
+   ],
+   "valuation_ps": 4.1,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 359248000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.17958164820526368,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "INDI",
+   "name": "indie Semiconductor, Inc.",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 61,
+   "moat": 53,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (최대 고객 12% · GM 32%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 4,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    27.5,
+    72.5
+   ],
+   "valuation_ps": 1.7,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 243383000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.3086109248081079,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "semiconductor"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "PL",
+   "name": "Planet Labs PBC",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 61,
+   "moat": 54,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (최대 고객 33% · GM 58%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 4,
+   "philosophy_score": 36.4,
+   "philosophy_interval": [
+    20.0,
+    65.0
+   ],
+   "valuation_ps": 11.3,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 398526000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-10-31",
+    "quarters": 4,
+    "yoy": 0.31771974302803563,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "space"
+    ]
+   },
+   "tags": [
+    "space"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "ZYME",
+   "name": "Zymeworks Inc.",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 60,
+   "moat": 40,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 69%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 57.1,
+   "philosophy_interval": [
+    20.0,
+    85.0
+   ],
+   "valuation_ps": 6.1,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 291072000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 8.287318027087709,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "platform_bio"
+    ]
+   },
+   "tags": [
+    "platform_bio"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "GEV",
+   "name": "GE Vernova Inc.",
+   "market": "US",
+   "stage": 5,
+   "verdict": "풀매수 가능",
+   "score": 60,
+   "moat": 20,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 25%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 60.0,
+   "philosophy_interval": [
+    15.0,
+    90.0
+   ],
+   "valuation_ps": 4.3,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 43054000000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.26813120674089674,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power"
+    ]
+   },
+   "tags": [
+    "grid_power"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "RKLB",
+   "name": "Rocket Lab Corp",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 57,
+   "moat": 40,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 34%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 4,
+   "philosophy_score": 81.2,
+   "philosophy_interval": [
+    32.5,
+    92.5
+   ],
+   "valuation_ps": 41.7,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 857328000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.7270698994067577,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "defense",
+     "space"
+    ]
+   },
+   "tags": [
+    "space",
+    "defense"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "STDN",
+   "name": "Standard Nuclear, Inc.",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 57,
+   "moat": 39,
+   "moat_type": "platform_os",
+   "moat_label": "판의 OS·멀티 Moat (고객 비중 미공시 · GM 30%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 57.1,
+   "philosophy_interval": [
+    20.0,
+    85.0
+   ],
+   "valuation_ps": 85.5,
+   "valuation_tier": "stretched",
+   "valuation_cap": "valuation_stretched",
+   "revenue": {
+    "ttm": 12128508.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 5.814218912623001,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "next_energy"
+    ]
+   },
+   "tags": [
+    "next_energy"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "MP",
+   "name": "MP Materials Corp. / DE",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 57,
+   "moat": 26,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (최대 고객 41% · GM 42%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 31.2,
+   "philosophy_interval": [
+    12.5,
+    72.5
+   ],
+   "valuation_ps": 16.2,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 400347000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 1.7571751349130769,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "defense",
+     "grid_power",
+     "materials"
+    ]
+   },
+   "tags": [
+    "defense",
+    "grid_power",
+    "materials"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "BBAI",
+   "name": "BigBear.ai Holdings, Inc.",
+   "market": "US",
+   "stage": 4,
+   "verdict": "제외",
+   "score": 57,
+   "moat": 49,
+   "moat_type": "platform_os",
+   "moat_label": "판의 OS·멀티 Moat (고객 비중 미공시 · GM 31%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 3,
+   "philosophy_score": 57.1,
+   "philosophy_interval": [
+    20.0,
+    85.0
+   ],
+   "valuation_ps": 5.6,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 147908000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.31493829767975146,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "ai_infra"
+    ]
+   },
+   "tags": [
+    "ai_infra"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "RXRX",
+   "name": "RECURSION PHARMACEUTICALS, INC.",
+   "market": "US",
+   "stage": 3,
+   "verdict": "소액 선점 30%",
+   "score": 54,
+   "moat": 35,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 46%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 4,
+   "philosophy_score": 33.3,
+   "philosophy_interval": [
+    10.0,
+    80.0
+   ],
+   "valuation_ps": 46.5,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 37869000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 2.584927536231884,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "platform_bio"
+    ]
+   },
+   "tags": [
+    "platform_bio"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "080220",
+   "name": "제주반도체",
+   "market": "KR",
+   "stage": 3,
+   "verdict": "소액 선점 30%",
+   "score": 54,
+   "moat": 35,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 46%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 2.0,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 908300000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 2.118018018018018,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "ai_infra",
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "ai_infra",
+    "semiconductor"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "FLY",
+   "name": "Firefly Aerospace Inc.",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 52,
+   "moat": 35,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 23%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 6,
+   "philosophy_score": 58.3,
+   "philosophy_interval": [
+    35.0,
+    75.0
+   ],
+   "valuation_ps": 10.3,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 340022000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 2.5961401000714797,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "space"
+    ]
+   },
+   "tags": [
+    "space"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "ONDS",
+   "name": "Ondas Inc.",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 52,
+   "moat": 43,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 22%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 8,
+   "philosophy_score": 56.2,
+   "philosophy_interval": [
+    45.0,
+    65.0
+   ],
+   "valuation_ps": 7.8,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 311481000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 15.586353733412558,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "defense",
+     "robotics"
+    ]
+   },
+   "tags": [
+    "defense",
+    "robotics"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "IONQ",
+   "name": "IonQ, Inc.",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 49,
+   "moat": 35,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 22%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 6,
+   "philosophy_score": 55.0,
+   "philosophy_interval": [
+    27.5,
+    77.5
+   ],
+   "valuation_ps": 38.8,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 358415000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 3.3603822806401444,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "quantum"
+    ]
+   },
+   "tags": [
+    "quantum"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "QBTS",
+   "name": "D-Wave Quantum Inc.",
+   "market": "US",
+   "stage": 3,
+   "verdict": "관찰",
+   "score": 49,
+   "moat": 50,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 53%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 2,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    15.0,
+    85.0
+   ],
+   "valuation_ps": 245.2,
+   "valuation_tier": "extreme",
+   "valuation_cap": "valuation_extreme",
+   "revenue": {
+    "ttm": 14186000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.20700722118213433,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "quantum"
+    ]
+   },
+   "tags": [
+    "quantum"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "LUNR",
+   "name": "Intuitive Machines, Inc.",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 48,
+   "moat": 25,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM -37%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 2,
+   "philosophy_score": 62.5,
+   "philosophy_interval": [
+    12.5,
+    92.5
+   ],
+   "valuation_ps": 3.2,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 714683000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 4.136602017659286,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "space"
+    ]
+   },
+   "tags": [
+    "space"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "AADX",
+   "name": "Applied Aerospace & Defense, Inc.",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 48,
+   "moat": 35,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 23%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 2,
+   "philosophy_score": 100.0,
+   "philosophy_interval": [
+    20.0,
+    100.0
+   ],
+   "valuation_ps": 2.5,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 585391000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.485993666133403,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "defense",
+     "space"
+    ]
+   },
+   "tags": [
+    "space",
+    "defense"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "NVTS",
+   "name": "Navitas Semiconductor Corp",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 46,
+   "moat": 27,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 4%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 2,
+   "philosophy_score": 62.5,
+   "philosophy_interval": [
+    12.5,
+    92.5
+   ],
+   "valuation_ps": 43.0,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 43230000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.3836036392405062,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "semiconductor"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "KTOS",
+   "name": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
+   "market": "US",
+   "stage": 4,
+   "verdict": "소액 선점 30%",
+   "score": 45,
+   "moat": 35,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 22%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 2,
+   "philosophy_score": 100.0,
+   "philosophy_interval": [
+    20.0,
+    100.0
+   ],
+   "valuation_ps": 3.8,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 1649200000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-27",
+    "quarters": 4,
+    "yoy": 0.3573072497123131,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "defense",
+     "space"
+    ]
+   },
+   "tags": [
+    "defense",
+    "space"
+   ],
+   "action": "매수 계획"
+  },
+  {
+   "ticker": "IE",
+   "name": "Ivanhoe Electric Inc.",
+   "market": "US",
+   "stage": 3,
+   "verdict": "관찰",
+   "score": 44,
+   "moat": 45,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM 54%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 1,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    7.5,
+    92.5
+   ],
+   "valuation_ps": 303.3,
+   "valuation_tier": "extreme",
+   "valuation_cap": "valuation_extreme",
+   "revenue": {
+    "ttm": 2835000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.2990825688073395,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power"
+    ]
+   },
+   "tags": [
+    "grid_power"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "0035S0",
+   "name": "빅웨이브로보틱스",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 38,
+   "moat": 31,
+   "moat_type": "platform_os",
+   "moat_label": "판의 OS·멀티 Moat (고객 비중 미공시 · 영업이익률 -28%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 1,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    7.5,
+    92.5
+   ],
+   "valuation_ps": 13.0,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 22800000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.7142857142857142,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "ai_infra",
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics",
+    "ai_infra"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "053300",
+   "name": "한국정보인증",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 36,
+   "moat": 35,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 26%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 2.5,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 146800000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.07530120481927716,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "cyber"
+    ]
+   },
+   "tags": [
+    "cyber"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "009150",
+   "name": "삼성전기",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 35,
+   "moat": 28,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 18%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 5.1,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 13331700000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.30263066805122874,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "ai_infra",
+     "grid_power",
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "grid_power",
+    "ai_infra",
+    "semiconductor"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "010120",
+   "name": "LS ELECTRIC",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 35,
+   "moat": 25,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 12%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 3.4,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 6355800000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.5438625339143304,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power",
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics",
+    "grid_power"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "103590",
+   "name": "일진전기",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 33,
+   "moat": 25,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 11%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 1.2,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 2395300000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.41625944024877826,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power"
+    ]
+   },
+   "tags": [
+    "grid_power"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "065710",
+   "name": "서호전기",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 33,
+   "moat": 33,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 25%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 2.4,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 94000000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": -0.24025974025974028,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power",
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics",
+    "grid_power"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "036540",
+   "name": "SFA반도체",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 32,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 -4%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 2.8,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 501400000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.5357512953367876,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "semiconductor"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "117730",
+   "name": "티로보틱스",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 29,
+   "moat": 31,
+   "moat_type": "platform_os",
+   "moat_label": "판의 OS·멀티 Moat (고객 비중 미공시 · 영업이익률 -13%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 1,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    7.5,
+    92.5
+   ],
+   "valuation_ps": 7.6,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 46900000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.5877862595419847,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "robotics",
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "robotics",
+    "semiconductor"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "051910",
+   "name": "LG화학",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 28,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 4%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 0.3,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 51801900000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.3402873279880987,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "materials"
+    ]
+   },
+   "tags": [
+    "materials"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "079900",
+   "name": "전진건설로봇",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 27,
+   "moat": 28,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 16%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 3.3,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 174200000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": -0.20935412026726052,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "047810",
+   "name": "한국항공우주",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 26,
+   "moat": 25,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 7%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 2.1,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 4791600000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.5158809286426436,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "ai_infra",
+     "space"
+    ]
+   },
+   "tags": [
+    "space",
+    "ai_infra"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "006340",
+   "name": "대원전선",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 26,
+   "moat": 25,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 4%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 0.9,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 895100000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.684108527131783,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power",
+     "next_energy"
+    ]
+   },
+   "tags": [
+    "grid_power",
+    "next_energy"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "056080",
+   "name": "유진로봇",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 26,
+   "moat": 25,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 -26%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 8.5,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 43000000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 1.6896551724137931,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "cyber",
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics",
+    "cyber"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "452430",
+   "name": "사피엔반도체",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 26,
+   "moat": 25,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 3%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 7.6,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 30600000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.5869565217391304,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "ai_infra",
+     "grid_power",
+     "robotics",
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "robotics",
+    "grid_power",
+    "ai_infra",
+    "semiconductor"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "471800",
+   "name": "에이엘로봇",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 26,
+   "moat": 25,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 -14%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 13.1,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 17400000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.10526315789473695,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "108490",
+   "name": "로보티즈",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 25,
+   "moat": 31,
+   "moat_type": "platform_os",
+   "moat_label": "판의 OS·멀티 Moat (고객 비중 미공시 · 영업이익률 -19%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 1,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    7.5,
+    92.5
+   ],
+   "valuation_ps": 83.0,
+   "valuation_tier": "stretched",
+   "valuation_cap": "valuation_stretched",
+   "revenue": {
+    "ttm": 52300000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.46739130434782616,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "ai_infra",
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics",
+    "ai_infra"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "010170",
+   "name": "대한광통신",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 24,
+   "moat": 25,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 5%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 14.0,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 172700000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.39260969976905313,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "ai_infra"
+    ]
+   },
+   "tags": [
+    "ai_infra"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "004000",
+   "name": "롯데정밀화학",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 24,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 4%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 0.4,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 2061400000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.18470906630581863,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "046890",
+   "name": "서울반도체",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 24,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 2%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 0.4,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 1098400000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.17672246010120674,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "semiconductor"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "466100",
+   "name": "클로봇",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 23,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 -10%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 14.2,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 56600000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 1.02803738317757,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "090360",
+   "name": "로보스타",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 23,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 1%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 6.5,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 104800000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.6589595375722543,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "robotics",
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "robotics",
+    "semiconductor"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "475400",
+   "name": "씨메스로보틱스",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 23,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 -29%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 12.7,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 24600000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 1.8378378378378377,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "ai_infra",
+     "grid_power",
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics",
+    "grid_power",
+    "ai_infra"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "TEM",
+   "name": "Tempus AI, Inc.",
+   "market": "US",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 22,
+   "moat": 31,
+   "moat_type": "platform_os",
+   "moat_label": "판의 OS·멀티 Moat (고객 비중 미공시 · 영업이익률 -14%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 2,
+   "philosophy_score": 50.0,
+   "philosophy_interval": [
+    10.0,
+    90.0
+   ],
+   "valuation_ps": 7.3,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 1476345000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.23138722823647684,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "ai_infra"
+    ]
+   },
+   "tags": [
+    "ai_infra"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "010130",
+   "name": "고려아연",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 22,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 2%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 0.9,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 23300600000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.46307514784364634,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "materials"
+    ]
+   },
+   "tags": [
+    "materials"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "CRSP",
+   "name": "CRISPR Therapeutics AG",
+   "market": "US",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 20,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 -1026%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 171.6,
+   "valuation_tier": "extreme",
+   "valuation_cap": "valuation_extreme",
+   "revenue": {
+    "ttm": 25197000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 13.250843644544432,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "platform_bio"
+    ]
+   },
+   "tags": [
+    "platform_bio"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "SERV",
+   "name": "Serve Robotics Inc. /DE/",
+   "market": "US",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 20,
+   "moat": 25,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM -266%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 17.7,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 9744000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 3.1266375545851526,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "015760",
+   "name": "한국전력",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 20,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 6%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 0.2,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 96852000000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": -0.026134830482656524,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power"
+    ]
+   },
+   "tags": [
+    "grid_power"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "003670",
+   "name": "포스코퓨처엠",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 20,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 10%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 5.8,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 2829400000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": -0.04572473708276181,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "materials"
+    ]
+   },
+   "tags": [
+    "materials"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "454910",
+   "name": "두산로보틱스",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 20,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 -83%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 62.8,
+   "valuation_tier": "stretched",
+   "valuation_cap": "valuation_stretched",
+   "revenue": {
+    "ttm": 62200000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.588235294117647,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "090710",
+   "name": "휴림로봇",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 20,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 -17%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 9.0,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 102600000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": -0.4419753086419753,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "277810",
+   "name": "레인보우로보틱스",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 18,
+   "moat": 25,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 -13%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 224.9,
+   "valuation_tier": "extreme",
+   "valuation_cap": "valuation_extreme",
+   "revenue": {
+    "ttm": 48300000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.2990654205607477,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "AUR",
+   "name": "Aurora Innovation, Inc.",
+   "market": "US",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 17,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · GM -167%)",
+   "philosophy_status": "computed",
+   "philosophy_confirmed": 2,
+   "philosophy_score": 62.5,
+   "philosophy_interval": [
+    12.5,
+    92.5
+   ],
+   "valuation_ps": 965.5,
+   "valuation_tier": "extreme",
+   "valuation_cap": "valuation_extreme",
+   "revenue": {
+    "ttm": 7000000.0,
+    "currency": "USD",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 2.0,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "455900",
+   "name": "엔젤로보틱스",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 17,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 -193%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 85.2,
+   "valuation_tier": "stretched",
+   "valuation_cap": "valuation_stretched",
+   "revenue": {
+    "ttm": 4000000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.75,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "defense",
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics",
+    "defense"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "052690",
+   "name": "한전기술",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 16,
+   "moat": 17,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 7%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 5.1,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 555500000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": 0.22231614539306843,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power",
+     "next_energy"
+    ]
+   },
+   "tags": [
+    "grid_power",
+    "next_energy"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "388720",
+   "name": "유일로보틱스",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 14,
+   "moat": 25,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시 · 영업이익률 -63%)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": 23.9,
+   "valuation_tier": "normal",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": 31800000000.0,
+    "currency": "KRW",
+    "basis": "TTM(최근 4분기)",
+    "as_of": "2026-09-30",
+    "quarters": 4,
+    "yoy": -0.27956989247311825,
+    "yoy_basis": "분기 YoY"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "grid_power",
+     "robotics"
+    ]
+   },
+   "tags": [
+    "robotics",
+    "grid_power"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "456600",
+   "name": "TIME 글로벌AI인공지능액티브",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 12,
+   "moat": 30,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": null,
+   "valuation_tier": "unknown",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": null,
+    "currency": "KRW",
+    "basis": null,
+    "as_of": null,
+    "quarters": 0,
+    "yoy": null,
+    "yoy_basis": "확인 못 함"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "ai_infra"
+    ]
+   },
+   "tags": [
+    "ai_infra"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "0131V0",
+   "name": "1Q 미국우주항공테크",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 12,
+   "moat": 30,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": null,
+   "valuation_tier": "unknown",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": null,
+    "currency": "KRW",
+    "basis": null,
+    "as_of": null,
+    "quarters": 0,
+    "yoy": null,
+    "yoy_basis": "확인 못 함"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "space"
+    ]
+   },
+   "tags": [
+    "space"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "0182R0",
+   "name": "1Q K반도체TOP2+",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 12,
+   "moat": 30,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": null,
+   "valuation_tier": "unknown",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": null,
+    "currency": "KRW",
+    "basis": null,
+    "as_of": null,
+    "quarters": 0,
+    "yoy": null,
+    "yoy_basis": "확인 못 함"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "semiconductor"
+   ],
+   "action": "관찰·대기"
+  },
+  {
+   "ticker": "474590",
+   "name": "WON 반도체밸류체인액티브",
+   "market": "KR",
+   "stage": 1,
+   "verdict": "관찰",
+   "score": 12,
+   "moat": 30,
+   "moat_type": "core_tech",
+   "moat_label": "핵심 기술·부품 (고객 비중 미공시)",
+   "philosophy_status": "not_computed",
+   "philosophy_confirmed": 0,
+   "philosophy_score": null,
+   "philosophy_interval": [
+    null,
+    null
+   ],
+   "valuation_ps": null,
+   "valuation_tier": "unknown",
+   "valuation_cap": null,
+   "revenue": {
+    "ttm": null,
+    "currency": "KRW",
+    "basis": null,
+    "as_of": null,
+    "quarters": 0,
+    "yoy": null,
+    "yoy_basis": "확인 못 함"
+   },
+   "core_fit": {
+    "sector_fit": true,
+    "philosophy_fit": false,
+    "margin_growth_fit": false,
+    "routes": [
+     "sector"
+    ],
+    "tags": [
+     "semiconductor"
+    ]
+   },
+   "tags": [
+    "semiconductor"
+   ],
+   "action": "관찰·대기"
+  }
+ ]
+}

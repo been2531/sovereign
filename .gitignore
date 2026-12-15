@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*~
+*.bak
+docs/textfit-qa.json
+scripts/cache/
+artifacts/
+.cursor-artifacts/
+docs/contrast-qa.json
+.work/
+.sec_ua.local
+sec_ua.local
+automation/sovereign/.cache/
+automation/sovereign/**/__pycache__/
+.pytest_cache/
+
+# 미니앱 로컬 데이터(시세 캐시·보유 저장) — 저장소에 올리지 않는다
+sovereign-os/prices.db
+sovereign-os/*.db

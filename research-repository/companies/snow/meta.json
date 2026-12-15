@@ -1,0 +1,10 @@
+{
+  "id": "snow",
+  "name": "Snowflake",
+  "ticker": "SNOW",
+  "cat": "huang",
+  "listed": true,
+  "seeded_from": [
+    "src/data.js"
+  ]
+}

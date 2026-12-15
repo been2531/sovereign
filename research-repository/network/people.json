@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "source": "research/network_model_v2.json",
+  "generated": "2026-10-07",
+  "people": [
+    {
+      "id": "thiel",
+      "label": "Peter Thiel",
+      "kind": "person",
+      "core": true,
+      "grade": "C1",
+      "role": "계보 원점. PayPal·Palantir 공동창업, Meta 첫 외부 투자자·이사(2005–2022), Founders Fund 설립자",
+      "in_dashboard": true
+    },
+    {
+      "id": "ff",
+      "label": "Founders Fund",
+      "kind": "fund",
+      "core": true,
+      "grade": "C1",
+      "role": "틸 계보의 자본 도관",
+      "in_dashboard": true
+    },
+    {
+      "id": "karp",
+      "label": "Alex Karp",
+      "kind": "person",
+      "core": true,
+      "grade": "C1",
+      "role": "Palantir 공동창업·CEO",
+      "in_dashboard": true
+    },
+    {
+      "id": "e8vc",
+      "label": "8VC",
+      "kind": "fund",
+      "core": true,
+      "grade": "C1",
+      "role": "Palantir 공동창업자 Lonsdale의 독립 펀드(2015)=Gen2 계보 파생",
+      "in_dashboard": true
+    },
+    {
+      "id": "musk",
+      "label": "Elon Musk",
+      "kind": "person",
+      "core": true,
+      "grade": "C1",
+      "role": "PayPal 마피아(X.com)이자 SpaceX·Tesla 운영자 — 계보+동맹 혼합",
+      "in_dashboard": true
+    },
+    {
+      "id": "a16z",
+      "label": "Andreessen Horowitz",
+      "kind": "fund",
+      "core": true,
+      "grade": "C2",
+      "role": "계보 밖 자본 동맹: FF와 Anduril·Erebor·SpaceX 공동투자, Meta 이사회 중복",
+      "in_dashboard": true
+    },
+    {
+      "id": "baillie",
+      "label": "Baillie Gifford",
+      "kind": "fund",
+      "core": true,
+      "grade": "C2",
+      "role": "후기 장기 자본·검증자: SpaceX 최대 외부 보유(13F 1위), NVIDIA·Amazon 보유; Tesla는 2026 전량 매도",
+      "in_dashboard": true
+    },
+    {
+      "id": "huang",
+      "label": "Jensen Huang",
+      "kind": "person",
+      "core": true,
+      "grade": "C2",
+      "role": "컴퓨팅 인프라 허브(NVIDIA). Thiel 계보와 직접 근거 없음",
+      "in_dashboard": true
+    },
+    {
+      "id": "meta",
+      "label": "Meta(Facebook)",
+      "kind": "company",
+      "core": false,
+      "grade": null,
+      "role": "Thiel 2004 투자·이사회, Andreessen 이사회(2008~), Baillie 보유. 현재 대시보드에 노드 없음",
+      "in_dashboard": false
+    },
+    {
+      "id": "paypal",
+      "label": "PayPal",
+      "kind": "company",
+      "core": false,
+      "grade": null,
+      "role": "계보 Gen0 (Confinity+X.com 합병)",
+      "in_dashboard": true
+    },
+    {
+      "id": "palantir",
+      "label": "Palantir",
+      "kind": "company",
+      "core": false,
+      "grade": null,
+      "role": "Gen1: 2003 Thiel·Karp·Lonsdale 등 공동창업",
+      "in_dashboard": true
+    },
+    {
+      "id": "spacex",
+      "label": "SpaceX",
+      "kind": "company",
+      "core": false,
+      "grade": null,
+      "role": "Gen1: Musk 창업, FF 2008 투자. 2026 상장·xAI 합병(출처: Baillie 자료)",
+      "in_dashboard": true
+    },
+    {
+      "id": "tesla",
+      "label": "Tesla",
+      "kind": "company",
+      "core": false,
+      "grade": null,
+      "role": "Gen1(약): Musk가 초기 투자·합류. PayPal 마피아 *창업*이 아님. Thiel 투자 없음",
+      "in_dashboard": true
+    },
+    {
+      "id": "anduril",
+      "label": "Anduril",
+      "kind": "company",
+      "core": false,
+      "grade": null,
+      "role": "Gen2: Palantir 출신 3인(Schimpf·Stephens·Grimm)+Luckey 공동창업, FF 시드",
+      "in_dashboard": true
+    },
+    {
+      "id": "erebor",
+      "label": "Erebor",
+      "kind": "company",
+      "core": false,
+      "grade": null,
+      "role": "Gen2: Luckey+Lonsdale, 투자자 Thiel·FF·8VC·a16z",
+      "in_dashboard": true
+    },
+    {
+      "id": "formation8",
+      "label": "Formation 8",
+      "kind": "fund",
+      "core": false,
+      "grade": null,
+      "role": "Lonsdale 2011 공동창업 VC, 2015-11 해체 → 8VC 모체",
+      "in_dashboard": false
+    },
+    {
+      "id": "lonsdale",
+      "label": "Joe Lonsdale",
+      "kind": "person",
+      "core": false,
+      "grade": null,
+      "role": "Palantir 공동창업→Formation 8→8VC. PayPal 인턴이었으며 엄밀한 PayPal 마피아 멤버 아님",
+      "in_dashboard": true
+    },
+    {
+      "id": "stephens",
+      "label": "Trae Stephens",
+      "kind": "person",
+      "core": false,
+      "grade": null,
+      "role": "Palantir 출신, Founders Fund GP, Anduril 공동창업·회장",
+      "in_dashboard": false
+    },
+    {
+      "id": "schimpf",
+      "label": "Brian Schimpf",
+      "kind": "person",
+      "core": false,
+      "grade": null,
+      "role": "Palantir 출신, Anduril 공동창업·CEO",
+      "in_dashboard": false
+    },
+    {
+      "id": "grimm",
+      "label": "Matt Grimm",
+      "kind": "person",
+      "core": false,
+      "grade": null,
+      "role": "Palantir 출신, Anduril 공동창업·COO",
+      "in_dashboard": false
+    },
+    {
+      "id": "nosek",
+      "label": "Luke Nosek",
+      "kind": "person",
+      "core": false,
+      "grade": null,
+      "role": "PayPal 출신, FF 공동창업자, SpaceX 이사(2008~)",
+      "in_dashboard": false
+    },
+    {
+      "id": "luckey",
+      "label": "Palmer Luckey",
+      "kind": "person",
+      "core": false,
+      "grade": null,
+      "role": "Oculus→Anduril·Erebor 창업",
+      "in_dashboard": false
+    },
+    {
+      "id": "nvidia",
+      "label": "NVIDIA",
+      "kind": "company",
+      "core": false,
+      "grade": null,
+      "role": "Huang의 사업체. Baillie 보유, Palantir 제휴",
+      "in_dashboard": true
+    },
+    {
+      "id": "xai",
+      "label": "xAI",
+      "kind": "company",
+      "core": false,
+      "grade": null,
+      "role": "2026-02 SpaceX에 합병(출처: Baillie 포트폴리오 요약). 대시보드는 SpaceX 노드에 포함",
+      "in_dashboard": false
+    },
+    {
+      "id": "marc",
+      "label": "Marc Andreessen",
+      "kind": "person",
+      "core": false,
+      "grade": null,
+      "role": "a16z 공동창업, Meta 이사(2008~)",
+      "in_dashboard": true
+    },
+    {
+      "id": "grp_paypal",
+      "label": "PayPal 마피아",
+      "kind": "group",
+      "core": false,
+      "grade": null,
+      "role": null,
+      "in_dashboard": false
+    },
+    {
+      "id": "grp_palantir",
+      "label": "Palantir 마피아(알럼나이)",
+      "kind": "group",
+      "core": false,
+      "grade": null,
+      "role": null,
+      "in_dashboard": false
+    },
+    {
+      "id": "grp_tesla",
+      "label": "Tesla 마피아(알럼나이)",
+      "kind": "group",
+      "core": false,
+      "grade": null,
+      "role": null,
+      "in_dashboard": false
+    }
+  ]
+}

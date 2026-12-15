@@ -1,0 +1,10 @@
+{
+  "id": "nvmi",
+  "name": "NVMI",
+  "ticker": "NVMI",
+  "cat": "huang",
+  "listed": true,
+  "seeded_from": [
+    "research/small_ai_all_weather_2026-10-09.md"
+  ]
+}

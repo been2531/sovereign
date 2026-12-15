@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "generated": "2026-10-07",
+  "note": "Maps research-repo company ids to dashboard report_rows.slot URLs for companies touched in evidence-reliability-2/3/4.",
+  "companies": {
+    "samsung": {
+      "dashboard_id": "samsung",
+      "slot": {
+        "mono": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20250728800035&dcmNo=10737102&eleId=0&offset=0&length=0&dtd=HTML",
+        "sos": "https://news.samsungsemiconductor.com/global/samsung-electronics-announces-second-quarter-2026-results/",
+        "para": "https://news.samsung.com/global/samsung-teams-with-nvidia-to-lead-the-transformation-of-global-intelligence-infrastructure"
+      },
+      "timeline": "companies/samsung/timeline.jsonl",
+      "founder_src": null
+    },
+    "asml": {
+      "dashboard_id": "asml",
+      "slot": {
+        "mono": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+        "sos": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm",
+        "para": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm"
+      },
+      "timeline": "companies/asml/timeline.jsonl",
+      "founder_src": null
+    },
+    "voyager": {
+      "dashboard_id": "voyager",
+      "slot": {
+        "mono": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026051870/q22026-earningsreleasexex9.htm",
+        "sos": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026029850/a2026q1earningsreleaseex991.htm",
+        "para": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026025842/voyg-20260417.htm"
+      },
+      "timeline": "companies/voyager/timeline.jsonl",
+      "founder_src": null
+    },
+    "nebius": {
+      "dashboard_id": "nebius",
+      "slot": {
+        "mono": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm",
+        "sos": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812xex99d1.htm",
+        "para": "https://nebius.com/newsroom/palantir-and-nebius-partner-to-deliver-a-complete-sovereign-ai-stack-to-palantir-customers"
+      },
+      "timeline": "companies/nebius/timeline.jsonl",
+      "founder_src": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm"
+    },
+    "tesla": {
+      "dashboard_id": "tesla",
+      "slot": {
+        "mono": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+        "sos": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049270/tsla-20260630.htm",
+        "para": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049213/tsla-20260722.htm"
+      },
+      "timeline": "companies/tesla/timeline.jsonl",
+      "founder_src": null
+    },
+    "anduril": {
+      "dashboard_id": "anduril",
+      "slot": {
+        "mono": "https://www.anduril.com/news/u-s-army-selects-anduril-to-lead-common-data-baseline-to-scale-next-generation-command-and-control",
+        "sos": "https://www.army.mil/article/293409/army_and_industry_align_on_common_data_baseline_as_next_generation_command_and_control_moves_from_prototyping_to_delivery",
+        "para": "https://www.anduril.com/news/anduril-to-deliver-hardware-and-shelter-integration-for-army-s-titan-program"
+      },
+      "timeline": "companies/anduril/timeline.jsonl",
+      "founder_src": "https://www.anduril.com/anduril-leadership"
+    },
+    "hadrian": {
+      "dashboard_id": "hadrian",
+      "slot": {
+        "mono": "https://www.hadrian.co/blog/series-c",
+        "sos": "https://www.army.mil/article/291165/army_accelerates_advanced_manufacturing_with_contracting_award_at_red_river",
+        "para": "https://www.hadrian.co/blog/series-c"
+      },
+      "timeline": "companies/hadrian/timeline.jsonl",
+      "founder_src": "https://www.hadrian.co/blog/series-c"
+    },
+    "xe": {
+      "dashboard_id": "xe",
+      "slot": {
+        "mono": "https://www.sec.gov/Archives/edgar/data/2088896/000110465926049515/tm2527015-22_424b4.htm",
+        "sos": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526347752/xe-20260630.htm",
+        "para": "https://www.usaspending.gov/award/ASST_NON_DENE0009040_089"
+      },
+      "timeline": "companies/xe/timeline.jsonl",
+      "founder_src": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526352666/primary_doc.xml"
+    },
+    "gev": {
+      "dashboard_id": "gev",
+      "slot": {
+        "mono": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm",
+        "sos": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000148/gev-20260630.htm",
+        "para": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000147/gevpressrelease2q26.htm"
+      },
+      "timeline": "companies/gev/timeline.jsonl",
+      "founder_src": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000049/gev-20260402.htm"
+    },
+    "armada": {
+      "dashboard_id": "armada",
+      "slot": {
+        "mono": "https://www.armada.ai/blog/armada-230m-series-b-johnson-controls-galleon-edge-ai",
+        "sos": "https://www.armada.ai/blog/navy-armada-CRADA",
+        "para": "https://www.armada.ai/blog/palantir-armada-sovereign-ai-data-center"
+      },
+      "timeline": "companies/armada/timeline.jsonl",
+      "founder_src": "https://www.armada.ai/about"
+    },
+    "varda": {
+      "dashboard_id": "varda",
+      "slot": {
+        "mono": "https://www.varda.com/mission/w-3",
+        "sos": "https://www.usaspending.gov/award/CONT_IDV_FA945325DX001_9700",
+        "para": "https://www.prnewswire.com/news-releases/varda-announces-187-million-in-series-c-funding-to-make-medicines-in-space-302502096.html"
+      },
+      "timeline": "companies/varda/timeline.jsonl",
+      "founder_src": "https://www.varda.com/company"
+    },
+    "nominal": {
+      "dashboard_id": "nominal",
+      "slot": {
+        "mono": "https://nominal.io/blog/series-b2",
+        "sos": "https://www.usaspending.gov/award/CONT_AWD_FA864924P0556_9700_-NONE-_-NONE-",
+        "para": "https://nominal.io/about-us"
+      },
+      "timeline": "companies/nominal/timeline.jsonl",
+      "founder_src": "https://nominal.io/about-us"
+    },
+    "method": {
+      "dashboard_id": "method",
+      "slot": {
+        "mono": "https://www.prnewswire.com/news-releases/method-security-raises-26-million-to-build-autonomous-systems-for-american-cyber-resilience-302620469.html",
+        "sos": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0004_9700_-NONE-_-NONE-",
+        "para": "https://investors.palantir.com/news-details/2026/Method-Security-and-Palantir-Announce-The-Cardinal-Program-Delivering-Methods-Autonomous-Cyber-Systems-via-Palantirs-Ontology-for-Cybersecurity"
+      },
+      "timeline": "companies/method/timeline.jsonl",
+      "founder_src": "https://www.prnewswire.com/news-releases/method-security-raises-26-million-to-build-autonomous-systems-for-american-cyber-resilience-302620469.html"
+    },
+    "archer": {
+      "dashboard_id": "archer",
+      "slot": {
+        "mono": "https://investors.archer.com/news/news-details/2025/Archer-and-Palantir-to-Build-the-AI-Foundation-for-the-Future-of-Next-Gen-Aviation-Technologies/default.aspx",
+        "sos": "https://www.sec.gov/Archives/edgar/data/1824502/000182450226000035/archerlettertoshareholde.htm",
+        "para": "https://investors.archer.com/news/news-details/2026/Archer-Announces-Second-Quarter-2026-Results-Announces-Deal-with-Boeing-to-Shape-Physical-AI-Future-of-Aerospace-and-Defense/"
+      },
+      "timeline": "companies/archer/timeline.jsonl",
+      "founder_src": "https://investors.archer.com/governance/board-of-directors/default.aspx"
+    },
+    "figure": {
+      "dashboard_id": "figure",
+      "slot": {
+        "mono": "https://www.figure.ai/news/series-c",
+        "sos": "https://www.figure.ai/news/production-at-bmw",
+        "para": "https://www.sec.gov/Archives/edgar/data/2014185/000149315224009735/primary_doc.xml"
+      },
+      "timeline": "companies/figure/timeline.jsonl",
+      "founder_src": "https://www.sec.gov/Archives/edgar/data/2014185/000149315224009735/primary_doc.xml"
+    },
+    "generalmatter": {
+      "dashboard_id": "generalmatter",
+      "slot": {
+        "mono": "https://generalmatter.com/news/fueling-american-power/",
+        "sos": "https://www.energy.gov/em/articles/energy-department-turns-liabilities-assets-unleashing-new-nuclear-renaissance",
+        "para": "https://generalmatter.com/news/american-uranium-for-american-reactors/"
+      },
+      "timeline": "companies/generalmatter/timeline.jsonl",
+      "founder_src": "https://www.energy.gov/em/articles/new-mission-hanford-facility-unleash-american-nuclear-renaissance"
+    },
+    "neuralink": {
+      "dashboard_id": "neuralink",
+      "slot": {
+        "mono": "https://www.sec.gov/Archives/edgar/data/1708503/000170850325000003/primary_doc.xml",
+        "sos": "https://neuralink.com/updates/two-years-of-telepathy/",
+        "para": "https://clinicaltrials.gov/study/NCT06429735"
+      },
+      "timeline": "companies/neuralink/timeline.jsonl",
+      "founder_src": "https://www.sec.gov/Archives/edgar/data/1708503/000170850325000003/primary_doc.xml"
+    },
+    "saronic": {
+      "dashboard_id": "saronic",
+      "slot": {
+        "mono": "https://www.prnewswire.com/news-releases/saronic-closes-1-75b-series-d-at-9-25b-valuation-to-accelerate-a-new-era-of-maritime-autonomy-302729238.html",
+        "sos": "https://www.usaspending.gov/award/CONT_AWD_N0003926FB060_9700_47QTCA26D003X_4732",
+        "para": "https://www.prnewswire.com/news-releases/saronic-to-build-port-alpha-americas-next-generation-shipyard-in-brownsville-texas-302827950.html"
+      },
+      "timeline": "companies/saronic/timeline.jsonl",
+      "founder_src": "https://www.saronic.com/team"
+    },
+    "leu": {
+      "dashboard_id": "leu",
+      "slot": {
+        "mono": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm",
+        "sos": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026053863/leu-20260630.htm",
+        "para": "https://investors.centrusenergy.com/"
+      },
+      "timeline": "companies/leu/timeline.jsonl",
+      "founder_src": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm"
+    },
+    "hyundai": {
+      "dashboard_id": "hyundai",
+      "slot": {
+        "mono": "https://nvidianews.nvidia.com/news/hyundai-motor-group-ai-factory",
+        "sos": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001394",
+        "para": "https://nvidianews.nvidia.com/news/hyundai-motor-group-ai-factory"
+      },
+      "timeline": "companies/hyundai/timeline.jsonl",
+      "founder_src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001394"
+    },
+    "kt": {
+      "dashboard_id": "kt",
+      "slot": {
+        "mono": "https://www.palantir.com/partnerships/kt/",
+        "sos": "https://www.usaspending.gov/award/CONT_AWD_W91QVN23F0408_9700_W91QVN20G0001_9700",
+        "para": "https://www.palantir.com/newsroom/press-releases/kt-palantir-discuss-plans-for-training-specialists-and-joint-marketing/"
+      },
+      "timeline": "companies/kt/timeline.jsonl",
+      "founder_src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001553"
+    },
+    "veri": {
+      "dashboard_id": "veri",
+      "slot": {
+        "mono": "https://investors.veritone.com/news-events/press-releases/detail/380/veritone-provides-business-updates",
+        "sos": "https://investors.veritone.com/news-events/press-releases/detail/434/veritone-reports-second-quarter-2026-results-and-provides-update-on-cost-reductions",
+        "para": "https://investors.veritone.com/sec-filings/all-sec-filings/content/0001705446-26-000010/primary_doc.html"
+      },
+      "timeline": "companies/veri/timeline.jsonl",
+      "founder_src": "https://investors.veritone.com/sec-filings/all-sec-filings/content/0001705446-26-000010/primary_doc.html"
+    },
+    "tem": {
+      "dashboard_id": "tem",
+      "slot": {
+        "mono": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/tem-20251231.htm",
+        "sos": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526326090/tem-20260630.htm",
+        "para": "https://www.usaspending.gov/award/CONT_AWD_75N99225C00002_7529_-NONE-_-NONE-"
+      },
+      "timeline": "companies/tem/timeline.jsonl",
+      "founder_src": null
+    },
+    "nokia": {
+      "dashboard_id": "nokia",
+      "slot": {
+        "mono": "https://www.sec.gov/Archives/edgar/data/924613/000162828026015034/nok-20251231.htm",
+        "sos": "https://www.sec.gov/Archives/edgar/data/924613/000110465926086081/tm2621179d1_6k.htm",
+        "para": "https://www.nokia.com/newsroom/inside-information-nvidia-to-make-usd-1-billion-equity-investment-in-nokia-in-addition-to-new-strategic-partnership-nokias-board-resolved-on-directed-share-issuance-to-nvidia/"
+      },
+      "timeline": "companies/nokia/timeline.jsonl",
+      "founder_src": "https://www.sec.gov/Archives/edgar/data/924613/000162828026015034/nok-20251231.htm"
+    },
+    "hd": {
+      "dashboard_id": "hd",
+      "slot": {
+        "mono": "https://www.hd.com/en/newsroom/media-hub/press/view?detailsKey=3444",
+        "sos": "https://www.usaspending.gov/award/CONT_AWD_N6264926CL008_9700_-NONE-_-NONE-",
+        "para": "https://www.anduril.com/news/anduril-to-build-autonomous-warships"
+      },
+      "timeline": "companies/hd/timeline.jsonl",
+      "founder_src": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000872"
+    }
+  }
+}

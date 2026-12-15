@@ -1,0 +1,28 @@
+# 이 파일을 .github/workflows/check.yml 로 옮기면 CI가 켜진다 (workflow 권한이 있는 계정으로 push 필요).
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 한글 글꼴
+        run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
+      - name: 검사 도구 설치
+        run: |
+          pip install -r scripts/requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: npm run check
+        env:
+          PYTHON: python
+        run: npm run check

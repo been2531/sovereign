@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://thiel-network-dashboard.local/schema/manifest.schema.json",
+  "title": "ResearchRepositoryManifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "generated", "as_of", "companies", "event_count", "paths"],
+  "properties": {
+    "version": { "type": "integer", "minimum": 1 },
+    "generated": { "type": "string" },
+    "as_of": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "description": { "type": "string" },
+    "companies": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "event_count": { "type": "integer", "minimum": 0 },
+    "people_count": { "type": "integer", "minimum": 0 },
+    "edge_count": { "type": "integer", "minimum": 0 },
+    "paths": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "seed_policy": { "type": "string" }
+  }
+}

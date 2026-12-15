@@ -1,0 +1,14 @@
+{
+  "id": "saronic",
+  "name": "Saronic",
+  "ticker": null,
+  "layer": "엣지·자율",
+  "cat": "karp",
+  "listed": false,
+  "seeded_from": [
+    "src/report_rows.json",
+    "src/lens_data.js GOVD",
+    "USAspending API",
+    "PR Newswire"
+  ]
+}

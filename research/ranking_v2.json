@@ -1,0 +1,4958 @@
+{
+ "generated": "2026-10-03",
+ "scope": "76 CO (위성 제외)",
+ "parameters": {
+  "EW": {
+   "own": 1.0,
+   "inv": 0.9,
+   "sup": 0.7,
+   "tie": 0.5
+  },
+  "TW": {
+   "l": 1.0,
+   "p": 0.6,
+   "u": 0.3
+  },
+  "DECAY": 0.5,
+  "W": {
+   "mono": 25,
+   "secret": 20,
+   "sos": 15,
+   "lead": 15,
+   "para": 10,
+   "net": 10,
+   "ai": 5,
+   "gov": 0
+  },
+  "PRIOR": 42.0,
+  "LAMBDA": {
+   "1": 0.5,
+   "2": 1.0,
+   "3": 1.0
+  },
+  "VAL_ONLY_CAP": 65,
+  "GATE_PASS": 45,
+  "GATE_WEAK": 35,
+  "GATE_FACTOR": {
+   "PASS": 1.0,
+   "WEAK": 0.9,
+   "COND": 0.85,
+   "FAIL": 0.6
+  },
+  "TYPE_MARGIN": 25,
+  "PRE": {
+   "N8_MIN": 50,
+   "CONF_MIN": 2,
+   "N8_STRICT": 60,
+   "CONF_STRICT": 3,
+   "DD": [
+    -25,
+    -50
+   ],
+   "EXCL_GEM": true
+  }
+ },
+ "summary": {
+  "spearman_vs_current": 0.9232535885167464,
+  "top10_kept": 6,
+  "top20_kept": 14
+ },
+ "companies": [
+  {
+   "id": "palantir",
+   "name": "Palantir",
+   "rank_v2": 1,
+   "rank_current": 2,
+   "rank_change": 1,
+   "philosophy_v2": {
+    "point": 99.59,
+    "min": 79.67,
+    "max": 99.67,
+    "confirmed_of_8": 7,
+    "states": {
+     "mono": "확인",
+     "secret": "미확인",
+     "sos": "확인",
+     "lead": "확인",
+     "para": "확인",
+     "ai": "확인",
+     "gov": "확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 100,
+   "proof": {
+    "raw": 85,
+    "adjusted": 85.0,
+    "axes_n": 2,
+    "gate": "PASS",
+    "gate_factor": 1.0,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 96.71,
+    "n_lineage": 99.34,
+    "n_alliance": 74.34,
+    "type": "계보형",
+    "direct_core_edges": [
+     {
+      "core": "thiel",
+      "kind": "own",
+      "confidence": "l"
+     },
+     {
+      "core": "karp",
+      "kind": "own",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 99.589,
+   "steps": {
+    "proof_removed": 1,
+    "order_to_net": 0,
+    "gate": 0
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 85 → 철학 100) / N8 97·계보형(계보 99/동맹 74; thiel 창업·소유·확인, karp 창업·소유·확인) / 확인 7/8 구간 80–100 / 증명 통과(조정 85, 2축)",
+   "flags": [],
+   "listed": true,
+   "discovery": "gem",
+   "final_current": 92.5,
+   "current_leap": {
+    "score": 21.56,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA",
+   "rank_v2": 2,
+   "rank_current": 3,
+   "rank_change": 1,
+   "philosophy_v2": {
+    "point": 99.26,
+    "min": 79.41,
+    "max": 99.41,
+    "confirmed_of_8": 6,
+    "states": {
+     "mono": "확인",
+     "secret": "미확인",
+     "sos": "확인",
+     "lead": "확인",
+     "para": "확인",
+     "ai": "확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 100,
+   "proof": {
+    "raw": 60,
+    "adjusted": 60.0,
+    "axes_n": 2,
+    "gate": "PASS",
+    "gate_factor": 1.0,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 94.08,
+    "n_lineage": 76.97,
+    "n_alliance": 99.34,
+    "type": "혼합",
+    "direct_core_edges": [
+     {
+      "core": "huang",
+      "kind": "own",
+      "confidence": "l"
+     },
+     {
+      "core": "baillie",
+      "kind": "p",
+      "confidence": "p"
+     }
+    ]
+   },
+   "rank_key": 99.26,
+   "steps": {
+    "proof_removed": 1,
+    "order_to_net": 0,
+    "gate": 0
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 60 → 철학 100) / N8 94·혼합(계보 77/동맹 99; huang 창업·소유·확인, baillie 관계 미분류·부분) / 확인 6/8 구간 79–99 / 증명 통과(조정 60, 2축)",
+   "flags": [],
+   "listed": true,
+   "discovery": "gem",
+   "final_current": 80,
+   "current_leap": {
+    "score": 20,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "spacex",
+   "name": "SpaceX (xAI·X 포함)",
+   "rank_v2": 3,
+   "rank_current": 4,
+   "rank_change": 1,
+   "philosophy_v2": {
+    "point": 96.79,
+    "min": 77.43,
+    "max": 97.43,
+    "confirmed_of_8": 5,
+    "states": {
+     "mono": "확인",
+     "secret": "미확인",
+     "sos": "확인",
+     "lead": "확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 96.88,
+   "proof": {
+    "raw": 43.33333333333333,
+    "adjusted": 43.33333333333333,
+    "axes_n": 3,
+    "gate": "WEAK",
+    "gate_factor": 0.9,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 99.34,
+    "n_lineage": 95.39,
+    "n_alliance": 98.03,
+    "type": "혼합",
+    "direct_core_edges": [
+     {
+      "core": "musk",
+      "kind": "own",
+      "confidence": "l"
+     },
+     {
+      "core": "ff",
+      "kind": "inv",
+      "confidence": "l"
+     },
+     {
+      "core": "a16z",
+      "kind": "inv",
+      "confidence": "l"
+     },
+     {
+      "core": "baillie",
+      "kind": "p",
+      "confidence": "p"
+     }
+    ]
+   },
+   "rank_key": 87.113,
+   "steps": {
+    "proof_removed": 1,
+    "order_to_net": 0,
+    "gate": 0
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 43 → 철학 97) / N8 99·혼합(계보 95/동맹 98; musk 창업·소유·확인, ff 투자·확인, a16z 투자·확인, baillie 관계 미분류·부분) / 확인 5/8 구간 77–97 / 증명 미달(조정 43)",
+   "flags": [],
+   "listed": false,
+   "discovery": "rough",
+   "final_current": 70.1,
+   "current_leap": {
+    "score": 23.76,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "hii",
+   "name": "HII (Huntington Ingalls)",
+   "rank_v2": 4,
+   "rank_current": 5,
+   "rank_change": 1,
+   "philosophy_v2": {
+    "point": 79.85,
+    "min": 63.88,
+    "max": 83.88,
+    "confirmed_of_8": 4,
+    "states": {
+     "mono": "확인",
+     "secret": "미확인",
+     "sos": "확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 81.25,
+   "proof": {
+    "raw": 50,
+    "adjusted": 50.0,
+    "axes_n": 3,
+    "gate": "PASS",
+    "gate_factor": 1.0,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 38.82,
+    "n_lineage": 30.26,
+    "n_alliance": 36.18,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 79.852,
+   "steps": {
+    "proof_removed": 0,
+    "order_to_net": 0,
+    "gate": 1
+   },
+   "reason": "증명 게이트 통과(×1.00) / N8 39·동맹형(계보 30/동맹 36; 직접 없음) / 확인 4/8 구간 64–84 / 증명 통과(조정 50, 3축)",
+   "flags": [],
+   "listed": true,
+   "discovery": "gem",
+   "final_current": 65.62,
+   "current_leap": {
+    "score": 28.2,
+    "passes_current_gate": true
+   }
+  },
+  {
+   "id": "tesla",
+   "name": "Tesla",
+   "rank_v2": 5,
+   "rank_current": 10,
+   "rank_change": 5,
+   "philosophy_v2": {
+    "point": 74.59,
+    "min": 59.67,
+    "max": 79.67,
+    "confirmed_of_8": 4,
+    "states": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "확인",
+     "lead": "확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 75,
+   "proof": {
+    "raw": 45,
+    "adjusted": 45.0,
+    "axes_n": 2,
+    "gate": "PASS",
+    "gate_factor": 1.0,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 46.71,
+    "n_lineage": 83.55,
+    "n_alliance": 12.5,
+    "type": "계보형",
+    "direct_core_edges": [
+     {
+      "core": "musk",
+      "kind": "own",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 74.589,
+   "steps": {
+    "proof_removed": 3,
+    "order_to_net": 0,
+    "gate": 2
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 45 → 철학 75) / N8 47·계보형(계보 84/동맹 12; musk 창업·소유·확인) / 확인 4/8 구간 60–80 / 증명 통과(조정 45, 2축)",
+   "flags": [],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 60,
+   "current_leap": {
+    "score": 22.5,
+    "passes_current_gate": true
+   }
+  },
+  {
+   "id": "anduril",
+   "name": "Anduril",
+   "rank_v2": 6,
+   "rank_current": 1,
+   "rank_change": -5,
+   "philosophy_v2": {
+    "point": 86.92,
+    "min": 69.54,
+    "max": 89.54,
+    "confirmed_of_8": 5,
+    "states": {
+     "mono": "확인",
+     "secret": "미확인",
+     "sos": "확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 87.5,
+   "proof": {
+    "raw": 100,
+    "adjusted": 65,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 95.39,
+    "n_lineage": 86.18,
+    "n_alliance": 94.08,
+    "type": "혼합",
+    "direct_core_edges": [
+     {
+      "core": "ff",
+      "kind": "inv",
+      "confidence": "l"
+     },
+     {
+      "core": "e8vc",
+      "kind": "tie",
+      "confidence": "l"
+     },
+     {
+      "core": "a16z",
+      "kind": "inv",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 73.886,
+   "steps": {
+    "proof_removed": -3,
+    "order_to_net": 0,
+    "gate": -2
+   },
+   "reason": "현행에서 증명 100점이 끌어올렸으나 병렬 구조에서는 철학 88만 순위에 쓰임 / N8 95·혼합(계보 86/동맹 94; ff 투자·확인, e8vc 제휴·확인, a16z 투자·확인) / 확인 5/8 구간 70–90 / 증명 얇음(1축 val, 조정 65·상한)",
+   "flags": [
+    "증명 조건부(미검증)인데 10위 안"
+   ],
+   "listed": false,
+   "discovery": "rough",
+   "final_current": 93.75,
+   "current_leap": {
+    "score": 21.72,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "voyager",
+   "name": "Voyager Technologies",
+   "rank_v2": 7,
+   "rank_current": 11,
+   "rank_change": 4,
+   "philosophy_v2": {
+    "point": 68.36,
+    "min": 68.36,
+    "max": 68.36,
+    "confirmed_of_8": 3,
+    "states": {
+     "mono": "부분확인",
+     "secret": "확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 65,
+   "proof": {
+    "raw": 50,
+    "adjusted": 50.0,
+    "axes_n": 3,
+    "gate": "PASS",
+    "gate_factor": 1.0,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 83.55,
+    "n_lineage": 30.26,
+    "n_alliance": 63.82,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 68.355,
+   "steps": {
+    "proof_removed": 1,
+    "order_to_net": 1,
+    "gate": 2
+   },
+   "reason": "증명 게이트 통과(×1.00) / N8 84·동맹형(계보 30/동맹 64; 직접 없음) / 확인 3/8 구간 68–68 / 증명 통과(조정 50, 3축)",
+   "flags": [],
+   "listed": true,
+   "discovery": "gem",
+   "final_current": 57.5,
+   "current_leap": {
+    "score": 95.19,
+    "passes_current_gate": true
+   }
+  },
+  {
+   "id": "anthropic",
+   "name": "Anthropic",
+   "rank_v2": 8,
+   "rank_current": 24,
+   "rank_change": 16,
+   "philosophy_v2": {
+    "point": 77.06,
+    "min": 61.64,
+    "max": 81.64,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "불리",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 78.12,
+   "proof": {
+    "raw": 10,
+    "adjusted": 26.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 91.45,
+    "n_lineage": 68.42,
+    "n_alliance": 81.58,
+    "type": "혼합",
+    "direct_core_edges": [
+     {
+      "core": "musk",
+      "kind": "tie",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 65.498,
+   "steps": {
+    "proof_removed": 18,
+    "order_to_net": 0,
+    "gate": -2
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 10 → 철학 78) / N8 91·혼합(계보 68/동맹 82; musk 제휴·확인) / 확인 2/8 구간 62–82 / 증명 얇음(1축 val, 조정 26)",
+   "flags": [
+    "증명 조건부(미검증)인데 10위 안"
+   ],
+   "listed": false,
+   "discovery": "rough",
+   "final_current": 44.06,
+   "current_leap": {
+    "score": 5.51,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "skh",
+   "name": "SK하이닉스",
+   "rank_v2": 9,
+   "rank_current": 13,
+   "rank_change": 4,
+   "philosophy_v2": {
+    "point": 67.89,
+    "min": 67.89,
+    "max": 67.89,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "확인",
+     "secret": "부분확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 67.5,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 53.95,
+    "n_lineage": 30.26,
+    "n_alliance": 70.39,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 57.711,
+   "steps": {
+    "proof_removed": 4,
+    "order_to_net": -1,
+    "gate": 1
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 40 → 철학 68) / N8 54·동맹형(계보 30/동맹 70; 직접 없음) / 확인 2/8 구간 68–68 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [
+    "증명 조건부(미검증)인데 10위 안"
+   ],
+   "listed": true,
+   "discovery": "gem",
+   "final_current": 53.75,
+   "current_leap": {
+    "score": 58.72,
+    "passes_current_gate": true
+   }
+  },
+  {
+   "id": "xe",
+   "name": "X-Energy",
+   "rank_v2": 10,
+   "rank_current": 12,
+   "rank_change": 2,
+   "philosophy_v2": {
+    "point": 52.71,
+    "min": 42.17,
+    "max": 62.17,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 56.25,
+   "proof": {
+    "raw": 56.66666666666667,
+    "adjusted": 56.66666666666667,
+    "axes_n": 3,
+    "gate": "PASS",
+    "gate_factor": 1.0,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 21.71,
+    "n_lineage": 75.0,
+    "n_alliance": 28.29,
+    "type": "계보형",
+    "direct_core_edges": []
+   },
+   "rank_key": 52.714,
+   "steps": {
+    "proof_removed": -5,
+    "order_to_net": -2,
+    "gate": 9
+   },
+   "reason": "증명 게이트 통과(×1.00) / N8 22·계보형(계보 75/동맹 28; 직접 없음) / 확인 1/8 구간 42–62 / 증명 통과(조정 57, 3축)",
+   "flags": [
+    "상위20인데 확인 축 1개(구간 42–62) — 근거 얇음"
+   ],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 56.46,
+   "current_leap": {
+    "score": 50.06,
+    "passes_current_gate": true
+   }
+  },
+  {
+   "id": "nebius",
+   "name": "Nebius",
+   "rank_v2": 11,
+   "rank_current": 19,
+   "rank_change": 8,
+   "philosophy_v2": {
+    "point": 60.28,
+    "min": 48.22,
+    "max": 68.22,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 56.25,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 82.24,
+    "n_lineage": 68.42,
+    "n_alliance": 81.58,
+    "type": "혼합",
+    "direct_core_edges": []
+   },
+   "rank_key": 51.238,
+   "steps": {
+    "proof_removed": 6,
+    "order_to_net": 2,
+    "gate": 0
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 40 → 철학 56) / N8 82·혼합(계보 68/동맹 82; 직접 없음) / 확인 1/8 구간 48–68 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [
+    "상위20인데 확인 축 1개(구간 48–68) — 근거 얇음"
+   ],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 48.12,
+   "current_leap": {
+    "score": 16.02,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "armada",
+   "name": "Armada (Armada AI)",
+   "rank_v2": 12,
+   "rank_current": 16,
+   "rank_change": 4,
+   "philosophy_v2": {
+    "point": 60.12,
+    "min": 48.09,
+    "max": 68.09,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 62.5,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 80.92,
+    "n_lineage": 79.61,
+    "n_alliance": 36.18,
+    "type": "계보형",
+    "direct_core_edges": [
+     {
+      "core": "ff",
+      "kind": "inv",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 51.098,
+   "steps": {
+    "proof_removed": 5,
+    "order_to_net": -1,
+    "gate": 0
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 40 → 철학 62) / N8 81·계보형(계보 80/동맹 36; ff 투자·확인) / 확인 2/8 구간 48–68 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [
+    "리포트 점수 미산정인데 30위 안"
+   ],
+   "listed": false,
+   "discovery": "rough",
+   "final_current": 51.25,
+   "current_leap": {
+    "score": 34.41,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "method",
+   "name": "Method Security",
+   "rank_v2": 13,
+   "rank_current": 20,
+   "rank_change": 7,
+   "philosophy_v2": {
+    "point": 59.79,
+    "min": 47.83,
+    "max": 67.83,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 56.25,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 78.29,
+    "n_lineage": 30.26,
+    "n_alliance": 92.76,
+    "type": "동맹형",
+    "direct_core_edges": [
+     {
+      "core": "a16z",
+      "kind": "inv",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 50.818,
+   "steps": {
+    "proof_removed": 6,
+    "order_to_net": 1,
+    "gate": 0
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 40 → 철학 56) / N8 78·동맹형(계보 30/동맹 93; a16z 투자·확인) / 확인 2/8 구간 48–68 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [
+    "리포트 점수 미산정인데 30위 안"
+   ],
+   "listed": false,
+   "discovery": "rough",
+   "final_current": 48.12,
+   "current_leap": {
+    "score": 34.02,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "nominal",
+   "name": "Nominal",
+   "rank_v2": 14,
+   "rank_current": 21,
+   "rank_change": 7,
+   "philosophy_v2": {
+    "point": 59.13,
+    "min": 47.3,
+    "max": 67.3,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 56.25,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 73.03,
+    "n_lineage": 79.61,
+    "n_alliance": 45.39,
+    "type": "계보형",
+    "direct_core_edges": [
+     {
+      "core": "ff",
+      "kind": "inv",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 50.259,
+   "steps": {
+    "proof_removed": 6,
+    "order_to_net": 1,
+    "gate": 0
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 40 → 철학 56) / N8 73·계보형(계보 80/동맹 45; ff 투자·확인) / 확인 2/8 구간 47–67 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [
+    "리포트 점수 미산정인데 30위 안"
+   ],
+   "listed": false,
+   "discovery": "rough",
+   "final_current": 48.12,
+   "current_leap": {
+    "score": 34.02,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "samsung",
+   "name": "삼성전자",
+   "rank_v2": 15,
+   "rank_current": 17,
+   "rank_change": 2,
+   "philosophy_v2": {
+    "point": 57.7,
+    "min": 57.7,
+    "max": 57.7,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "부분확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 60,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 76.97,
+    "n_lineage": 30.26,
+    "n_alliance": 70.39,
+    "type": "동맹형",
+    "direct_core_edges": [
+     {
+      "core": "musk",
+      "kind": "sup",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 49.043,
+   "steps": {
+    "proof_removed": 5,
+    "order_to_net": -4,
+    "gate": 1
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 40 → 철학 60) / N8 77·동맹형(계보 30/동맹 70; musk 공급·확인) / 확인 1/8 구간 58–58 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [
+    "상위20인데 확인 축 1개(구간 58–58) — 근거 얇음"
+   ],
+   "listed": true,
+   "discovery": "gem",
+   "final_current": 50,
+   "current_leap": {
+    "score": 48.25,
+    "passes_current_gate": true
+   }
+  },
+  {
+   "id": "nokia",
+   "name": "Nokia",
+   "rank_v2": 16,
+   "rank_current": 40,
+   "rank_change": 24,
+   "philosophy_v2": {
+    "point": 56.84,
+    "min": 56.84,
+    "max": 56.84,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "부분확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 55.0,
+   "proof": {
+    "raw": 20,
+    "adjusted": 31.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 68.42,
+    "n_lineage": 68.42,
+    "n_alliance": 81.58,
+    "type": "혼합",
+    "direct_core_edges": []
+   },
+   "rank_key": 48.316,
+   "steps": {
+    "proof_removed": 21,
+    "order_to_net": 2,
+    "gate": 1
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 20 → 철학 55) / N8 68·혼합(계보 68/동맹 82; 직접 없음) / 확인 1/8 구간 57–57 / 증명 얇음(1축 val, 조정 31)",
+   "flags": [
+    "상위20인데 확인 축 1개(구간 57–57) — 근거 얇음"
+   ],
+   "listed": true,
+   "discovery": "gem",
+   "final_current": 37.5,
+   "current_leap": {
+    "score": 56.69,
+    "passes_current_gate": true
+   }
+  },
+  {
+   "id": "hd",
+   "name": "HD현대중공업 / HD현대",
+   "rank_v2": 17,
+   "rank_current": 23,
+   "rank_change": 6,
+   "philosophy_v2": {
+    "point": 55.86,
+    "min": 55.86,
+    "max": 55.86,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "부분확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 55.0,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 58.55,
+    "n_lineage": 30.26,
+    "n_alliance": 51.97,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 47.477,
+   "steps": {
+    "proof_removed": 3,
+    "order_to_net": 2,
+    "gate": 1
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 40 → 철학 55) / N8 59·동맹형(계보 30/동맹 52; 직접 없음) / 확인 1/8 구간 56–56 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [
+    "상위20인데 확인 축 1개(구간 56–56) — 근거 얇음"
+   ],
+   "listed": true,
+   "discovery": "gem",
+   "final_current": 47.5,
+   "current_leap": {
+    "score": 75.94,
+    "passes_current_gate": true
+   }
+  },
+  {
+   "id": "lges",
+   "name": "LG에너지솔루션",
+   "rank_v2": 18,
+   "rank_current": 22,
+   "rank_change": 4,
+   "philosophy_v2": {
+    "point": 52.47,
+    "min": 41.97,
+    "max": 61.97,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 56.25,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 19.74,
+    "n_lineage": 30.26,
+    "n_alliance": 12.5,
+    "type": "공급·제휴형",
+    "direct_core_edges": [
+     {
+      "core": "musk",
+      "kind": "sup",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 44.597,
+   "steps": {
+    "proof_removed": 4,
+    "order_to_net": -2,
+    "gate": 2
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 40 → 철학 56) / N8 20·공급·제휴형(계보 30/동맹 12; musk 공급·확인) / 확인 1/8 구간 42–62 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [
+    "상위20인데 확인 축 1개(구간 42–62) — 근거 얇음"
+   ],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 48.12,
+   "current_leap": {
+    "score": 21.02,
+    "passes_current_gate": true
+   }
+  },
+  {
+   "id": "leu",
+   "name": "Centrus Energy",
+   "rank_v2": 19,
+   "rank_current": 14,
+   "rank_change": -5,
+   "philosophy_v2": {
+    "point": 71.79,
+    "min": 57.43,
+    "max": 77.43,
+    "confirmed_of_8": 4,
+    "states": {
+     "mono": "확인",
+     "secret": "미확인",
+     "sos": "확인",
+     "lead": "불리",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 71.88,
+   "proof": {
+    "raw": 35,
+    "adjusted": 35.0,
+    "axes_n": 2,
+    "gate": "FAIL",
+    "gate_factor": 0.6,
+    "bad_fin": true
+   },
+   "network": {
+    "n8": 49.34,
+    "n_lineage": 30.26,
+    "n_alliance": 42.76,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 43.076,
+   "steps": {
+    "proof_removed": 6,
+    "order_to_net": 0,
+    "gate": -11
+   },
+   "reason": "증명 게이트 미달(×0.60) / N8 49·동맹형(계보 30/동맹 43; 직접 없음) / 확인 4/8 구간 57–77 / 증명 미달(조정 35·재무 재앙)",
+   "flags": [
+    "증명 미달인데 30위 안"
+   ],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 53.44,
+   "current_leap": {
+    "score": 39.68,
+    "passes_current_gate": true
+   }
+  },
+  {
+   "id": "oracle",
+   "name": "Oracle",
+   "rank_v2": 20,
+   "rank_current": 32,
+   "rank_change": 12,
+   "philosophy_v2": {
+    "point": 45.72,
+    "min": 45.72,
+    "max": 45.72,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "부분확인",
+     "secret": "불리",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 45,
+   "proof": {
+    "raw": 35,
+    "adjusted": 35.0,
+    "axes_n": 2,
+    "gate": "WEAK",
+    "gate_factor": 0.9,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 57.24,
+    "n_lineage": 30.26,
+    "n_alliance": 58.55,
+    "type": "동맹형",
+    "direct_core_edges": [
+     {
+      "core": "musk",
+      "kind": "tie",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 41.151,
+   "steps": {
+    "proof_removed": 7,
+    "order_to_net": 2,
+    "gate": 3
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 35 → 철학 45) / N8 57·동맹형(계보 30/동맹 59; musk 제휴·확인) / 확인 2/8 구간 46–46 / 증명 미달(조정 35)",
+   "flags": [],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 40,
+   "current_leap": {
+    "score": 0,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "coreweave",
+   "name": "CoreWeave",
+   "rank_v2": 21,
+   "rank_current": 29,
+   "rank_change": 8,
+   "philosophy_v2": {
+    "point": 39.34,
+    "min": 39.34,
+    "max": 39.34,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "불리",
+     "sos": "부분확인",
+     "lead": "불리",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 37.5,
+   "proof": {
+    "raw": 46.66666666666667,
+    "adjusted": 46.66666666666667,
+    "axes_n": 3,
+    "gate": "PASS",
+    "gate_factor": 1.0,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 68.42,
+    "n_lineage": 68.42,
+    "n_alliance": 81.58,
+    "type": "혼합",
+    "direct_core_edges": []
+   },
+   "rank_key": 39.342,
+   "steps": {
+    "proof_removed": -5,
+    "order_to_net": 0,
+    "gate": 13
+   },
+   "reason": "증명 게이트 통과(×1.00) / N8 68·혼합(계보 68/동맹 82; 직접 없음) / 확인 1/8 구간 39–39 / 증명 통과(조정 47, 3축)",
+   "flags": [],
+   "listed": true,
+   "discovery": null,
+   "final_current": 42.08,
+   "current_leap": {
+    "score": -14.74,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "rank_v2": 22,
+   "rank_current": 18,
+   "rank_change": -4,
+   "philosophy_v2": {
+    "point": 45.97,
+    "min": 36.78,
+    "max": 81.78,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 46.88,
+   "proof": {
+    "raw": 50,
+    "adjusted": 46.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 92.76,
+    "n_lineage": 90.13,
+    "n_alliance": 96.71,
+    "type": "혼합",
+    "direct_core_edges": [
+     {
+      "core": "musk",
+      "kind": "own",
+      "confidence": "l"
+     },
+     {
+      "core": "a16z",
+      "kind": "p",
+      "confidence": "p"
+     }
+    ]
+   },
+   "rank_key": 39.075,
+   "steps": {
+    "proof_removed": -4,
+    "order_to_net": 0,
+    "gate": 0
+   },
+   "reason": "현행에서 증명 50점이 끌어올렸으나 병렬 구조에서는 철학 47만 순위에 쓰임 / N8 93·혼합(계보 90/동맹 97; musk 창업·소유·확인, a16z 관계 미분류·부분) / 확인 2/8 구간 37–82 / 증명 얇음(1축 val, 조정 46)",
+   "flags": [],
+   "listed": false,
+   "discovery": "rough",
+   "final_current": 48.44,
+   "current_leap": {
+    "score": 6.05,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "crusoe",
+   "name": "Crusoe",
+   "rank_v2": 23,
+   "rank_current": 25,
+   "rank_change": 2,
+   "philosophy_v2": {
+    "point": 45.56,
+    "min": 36.45,
+    "max": 81.45,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 46.88,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 89.47,
+    "n_lineage": 88.16,
+    "n_alliance": 81.58,
+    "type": "혼합",
+    "direct_core_edges": [
+     {
+      "core": "ff",
+      "kind": "inv",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 38.725,
+   "steps": {
+    "proof_removed": 2,
+    "order_to_net": -1,
+    "gate": 1
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 40 → 철학 47) / N8 89·혼합(계보 88/동맹 82; ff 투자·확인) / 확인 2/8 구간 36–81 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [],
+   "listed": false,
+   "discovery": "rough",
+   "final_current": 43.44,
+   "current_leap": {
+    "score": 5.43,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "saronic",
+   "name": "Saronic",
+   "rank_v2": 24,
+   "rank_current": 6,
+   "rank_change": -18,
+   "philosophy_v2": {
+    "point": 44.33,
+    "min": 35.46,
+    "max": 80.46,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 40.62,
+   "proof": {
+    "raw": 90,
+    "adjusted": 65,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 79.61,
+    "n_lineage": 61.84,
+    "n_alliance": 62.5,
+    "type": "혼합",
+    "direct_core_edges": [
+     {
+      "core": "e8vc",
+      "kind": "tie",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 37.677,
+   "steps": {
+    "proof_removed": -21,
+    "order_to_net": 2,
+    "gate": 1
+   },
+   "reason": "현행에서 증명 90점이 끌어올렸으나 병렬 구조에서는 철학 41만 순위에 쓰임 / N8 80·혼합(계보 62/동맹 62; e8vc 제휴·확인) / 확인 2/8 구간 35–80 / 증명 얇음(1축 val, 조정 65·상한)",
+   "flags": [],
+   "listed": false,
+   "discovery": "rough",
+   "final_current": 65.31,
+   "current_leap": {
+    "score": 8.16,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "hyundai",
+   "name": "현대자동차그룹",
+   "rank_v2": 25,
+   "rank_current": 26,
+   "rank_change": 1,
+   "philosophy_v2": {
+    "point": 43.75,
+    "min": 35.0,
+    "max": 55.0,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "불리",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 46.88,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 25.0,
+    "n_lineage": 30.26,
+    "n_alliance": 58.55,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 37.188,
+   "steps": {
+    "proof_removed": 2,
+    "order_to_net": -2,
+    "gate": 1
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 40 → 철학 47) / N8 25·동맹형(계보 30/동맹 59; 직접 없음) / 확인 1/8 구간 35–55 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 43.44,
+   "current_leap": {
+    "score": 30.43,
+    "passes_current_gate": true
+   }
+  },
+  {
+   "id": "hadrian",
+   "name": "Hadrian",
+   "rank_v2": 26,
+   "rank_current": 7,
+   "rank_change": -19,
+   "philosophy_v2": {
+    "point": 42.02,
+    "min": 33.62,
+    "max": 78.62,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 40.62,
+   "proof": {
+    "raw": 90,
+    "adjusted": 65,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 61.18,
+    "n_lineage": 61.84,
+    "n_alliance": 54.61,
+    "type": "혼합",
+    "direct_core_edges": [
+     {
+      "core": "ff",
+      "kind": "u",
+      "confidence": "u"
+     }
+    ]
+   },
+   "rank_key": 35.72,
+   "steps": {
+    "proof_removed": -21,
+    "order_to_net": 1,
+    "gate": 1
+   },
+   "reason": "현행에서 증명 90점이 끌어올렸으나 병렬 구조에서는 철학 41만 순위에 쓰임 / N8 61·혼합(계보 62/동맹 55; ff 관계 미분류·미확인) / 확인 2/8 구간 34–79 / 증명 얇음(1축 val, 조정 65·상한)",
+   "flags": [],
+   "listed": false,
+   "discovery": "rough",
+   "final_current": 65.31,
+   "current_leap": {
+    "score": 26.16,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "lgcns",
+   "name": "LG CNS",
+   "rank_v2": 27,
+   "rank_current": 28,
+   "rank_change": 1,
+   "philosophy_v2": {
+    "point": 41.38,
+    "min": 41.38,
+    "max": 66.38,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "부분확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 42.5,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 38.82,
+    "n_lineage": 30.26,
+    "n_alliance": 36.18,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 35.174,
+   "steps": {
+    "proof_removed": 2,
+    "order_to_net": -2,
+    "gate": 1
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 없음 → 철학 42) / N8 39·동맹형(계보 30/동맹 36; 직접 없음) / 확인 1/8 구간 41–66 / 증명 없음",
+   "flags": [],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 42.5,
+   "current_leap": {
+    "score": 42.31,
+    "passes_current_gate": true
+   }
+  },
+  {
+   "id": "intel",
+   "name": "Intel",
+   "rank_v2": 28,
+   "rank_current": 27,
+   "rank_change": -1,
+   "philosophy_v2": {
+    "point": 58.55,
+    "min": 46.84,
+    "max": 66.84,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 56.25,
+   "proof": {
+    "raw": 30,
+    "adjusted": 30.0,
+    "axes_n": 3,
+    "gate": "FAIL",
+    "gate_factor": 0.6,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 68.42,
+    "n_lineage": 68.42,
+    "n_alliance": 81.58,
+    "type": "혼합",
+    "direct_core_edges": []
+   },
+   "rank_key": 35.132,
+   "steps": {
+    "proof_removed": 11,
+    "order_to_net": 1,
+    "gate": -13
+   },
+   "reason": "증명 게이트 미달(×0.60) / N8 68·혼합(계보 68/동맹 82; 직접 없음) / 확인 1/8 구간 47–67 / 증명 미달(조정 30)",
+   "flags": [
+    "증명 미달인데 30위 안"
+   ],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 43.12,
+   "current_leap": {
+    "score": 15.39,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "varda",
+   "name": "Varda Space",
+   "rank_v2": 29,
+   "rank_current": 8,
+   "rank_change": -21,
+   "philosophy_v2": {
+    "point": 40.21,
+    "min": 32.17,
+    "max": 77.17,
+    "confirmed_of_8": 3,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 40.62,
+   "proof": {
+    "raw": 90,
+    "adjusted": 65,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 46.71,
+    "n_lineage": 83.55,
+    "n_alliance": 12.5,
+    "type": "계보형",
+    "direct_core_edges": [
+     {
+      "core": "ff",
+      "kind": "own",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 34.182,
+   "steps": {
+    "proof_removed": -21,
+    "order_to_net": -1,
+    "gate": 1
+   },
+   "reason": "현행에서 증명 90점이 끌어올렸으나 병렬 구조에서는 철학 41만 순위에 쓰임 / N8 47·계보형(계보 84/동맹 12; ff 창업·소유·확인) / 확인 3/8 구간 32–77 / 증명 얇음(1축 val, 조정 65·상한)",
+   "flags": [],
+   "listed": false,
+   "discovery": "rough",
+   "final_current": 65.31,
+   "current_leap": {
+    "score": 26.16,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "archer",
+   "name": "Archer Aviation",
+   "rank_v2": 30,
+   "rank_current": 50,
+   "rank_change": 20,
+   "philosophy_v2": {
+    "point": 39.93,
+    "min": 39.93,
+    "max": 39.93,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "불리",
+     "sos": "부분확인",
+     "lead": "불리",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 37.5,
+   "proof": {
+    "raw": 20,
+    "adjusted": 31.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 74.34,
+    "n_lineage": 30.26,
+    "n_alliance": 66.45,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 33.944,
+   "steps": {
+    "proof_removed": 18,
+    "order_to_net": 1,
+    "gate": 1
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 20 → 철학 38) / N8 74·동맹형(계보 30/동맹 66; 직접 없음) / 확인 1/8 구간 40–40 / 증명 얇음(1축 fin, 조정 31)",
+   "flags": [],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 28.75,
+   "current_leap": {
+    "score": 6.59,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "cohr",
+   "name": "Coherent",
+   "rank_v2": 31,
+   "rank_current": 33,
+   "rank_change": 2,
+   "philosophy_v2": {
+    "point": 39.8,
+    "min": 31.84,
+    "max": 81.84,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 37.5,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 68.42,
+    "n_lineage": 68.42,
+    "n_alliance": 81.58,
+    "type": "혼합",
+    "direct_core_edges": []
+   },
+   "rank_key": 33.832,
+   "steps": {
+    "proof_removed": 0,
+    "order_to_net": 1,
+    "gate": 1
+   },
+   "reason": "order(부분확인)→네트워크 N8 68로 교체되어 철학 37.5→39.8 / N8 68·혼합(계보 68/동맹 82; 직접 없음) / 확인 1/8 구간 32–82 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 38.75,
+   "current_leap": {
+    "score": 4.84,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "lite",
+   "name": "Lumentum",
+   "rank_v2": 32,
+   "rank_current": 34,
+   "rank_change": 2,
+   "philosophy_v2": {
+    "point": 39.8,
+    "min": 31.84,
+    "max": 81.84,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 37.5,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 68.42,
+    "n_lineage": 68.42,
+    "n_alliance": 81.58,
+    "type": "혼합",
+    "direct_core_edges": []
+   },
+   "rank_key": 33.832,
+   "steps": {
+    "proof_removed": -1,
+    "order_to_net": 2,
+    "gate": 1
+   },
+   "reason": "order(부분확인)→네트워크 N8 68로 교체되어 철학 37.5→39.8 / N8 68·혼합(계보 68/동맹 82; 직접 없음) / 확인 1/8 구간 32–82 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 38.75,
+   "current_leap": {
+    "score": 4.84,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "scale",
+   "name": "Scale AI",
+   "rank_v2": 33,
+   "rank_current": 9,
+   "rank_change": -24,
+   "philosophy_v2": {
+    "point": 39.31,
+    "min": 31.45,
+    "max": 76.45,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 34.38,
+   "proof": {
+    "raw": 90,
+    "adjusted": 65,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 89.47,
+    "n_lineage": 88.16,
+    "n_alliance": 81.58,
+    "type": "혼합",
+    "direct_core_edges": [
+     {
+      "core": "ff",
+      "kind": "inv",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 33.413,
+   "steps": {
+    "proof_removed": -31,
+    "order_to_net": 5,
+    "gate": 2
+   },
+   "reason": "현행에서 증명 90점이 끌어올렸으나 병렬 구조에서는 철학 34만 순위에 쓰임 / N8 89·혼합(계보 88/동맹 82; ff 투자·확인) / 확인 2/8 구간 31–76 / 증명 얇음(1축 val, 조정 65·상한)",
+   "flags": [
+    "N8 89(상위)인데 v2 33위"
+   ],
+   "listed": false,
+   "discovery": "fog",
+   "final_current": 62.19,
+   "current_leap": {
+    "score": 7.77,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "foxconn",
+   "name": "Foxconn",
+   "rank_v2": 34,
+   "rank_current": 35,
+   "rank_change": 1,
+   "philosophy_v2": {
+    "point": 37.99,
+    "min": 30.39,
+    "max": 80.39,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 37.5,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 53.95,
+    "n_lineage": 30.26,
+    "n_alliance": 70.39,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 32.294,
+   "steps": {
+    "proof_removed": -1,
+    "order_to_net": 0,
+    "gate": 2
+   },
+   "reason": "증명 게이트 조건부(×0.85) / N8 54·동맹형(계보 30/동맹 70; 직접 없음) / 확인 1/8 구간 30–80 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 38.75,
+   "current_leap": {
+    "score": 4.84,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "snps",
+   "name": "Synopsys",
+   "rank_v2": 35,
+   "rank_current": 36,
+   "rank_change": 1,
+   "philosophy_v2": {
+    "point": 37.58,
+    "min": 30.07,
+    "max": 80.07,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 37.5,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 50.66,
+    "n_lineage": 30.26,
+    "n_alliance": 65.13,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 31.945,
+   "steps": {
+    "proof_removed": -1,
+    "order_to_net": 0,
+    "gate": 2
+   },
+   "reason": "증명 게이트 조건부(×0.85) / N8 51·동맹형(계보 30/동맹 65; 직접 없음) / 확인 1/8 구간 30–80 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 38.75,
+   "current_leap": {
+    "score": 4.84,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "naver",
+   "name": "NAVER",
+   "rank_v2": 36,
+   "rank_current": 31,
+   "rank_change": -5,
+   "philosophy_v2": {
+    "point": 37.5,
+    "min": 30.0,
+    "max": 75.0,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 40.62,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 25.0,
+    "n_lineage": 30.26,
+    "n_alliance": 58.55,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 31.875,
+   "steps": {
+    "proof_removed": 1,
+    "order_to_net": -8,
+    "gate": 2
+   },
+   "reason": "order(부분확인)→네트워크 N8 25로 교체되어 철학 40.6→37.5 / N8 25·동맹형(계보 30/동맹 59; 직접 없음) / 확인 1/8 구간 30–75 / 증명 없음",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 40.62,
+   "current_leap": {
+    "score": 10.08,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "figure",
+   "name": "Figure AI",
+   "rank_v2": 37,
+   "rank_current": 44,
+   "rank_change": 7,
+   "philosophy_v2": {
+    "point": 36.68,
+    "min": 29.34,
+    "max": 74.34,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "부분확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 34.38,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 68.42,
+    "n_lineage": 68.42,
+    "n_alliance": 81.58,
+    "type": "혼합",
+    "direct_core_edges": []
+   },
+   "rank_key": 31.176,
+   "steps": {
+    "proof_removed": 3,
+    "order_to_net": 2,
+    "gate": 2
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 없음 → 철학 34) / N8 68·혼합(계보 68/동맹 82; 직접 없음) / 확인 0/8 구간 29–74 / 증명 없음",
+   "flags": [],
+   "listed": false,
+   "discovery": "fog",
+   "final_current": 34.38,
+   "current_leap": {
+    "score": 4.3,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "rxt",
+   "name": "Rackspace Technology",
+   "rank_v2": 38,
+   "rank_current": 37,
+   "rank_change": -1,
+   "philosophy_v2": {
+    "point": 36.1,
+    "min": 28.88,
+    "max": 78.88,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 37.5,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 38.82,
+    "n_lineage": 30.26,
+    "n_alliance": 36.18,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 30.687,
+   "steps": {
+    "proof_removed": -1,
+    "order_to_net": -2,
+    "gate": 2
+   },
+   "reason": "order(부분확인)→네트워크 N8 39로 교체되어 철학 37.5→36.1 / N8 39·동맹형(계보 30/동맹 36; 직접 없음) / 확인 1/8 구간 29–79 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 38.75,
+   "current_leap": {
+    "score": 4.84,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "generalmatter",
+   "name": "General Matter",
+   "rank_v2": 39,
+   "rank_current": 15,
+   "rank_change": -24,
+   "philosophy_v2": {
+    "point": 33.96,
+    "min": 27.17,
+    "max": 72.17,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 34.38,
+   "proof": {
+    "raw": 70,
+    "adjusted": 56.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 46.71,
+    "n_lineage": 83.55,
+    "n_alliance": 12.5,
+    "type": "계보형",
+    "direct_core_edges": [
+     {
+      "core": "ff",
+      "kind": "own",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 28.869,
+   "steps": {
+    "proof_removed": -27,
+    "order_to_net": 1,
+    "gate": 2
+   },
+   "reason": "현행에서 증명 70점이 끌어올렸으나 병렬 구조에서는 철학 34만 순위에 쓰임 / N8 47·계보형(계보 84/동맹 12; ff 창업·소유·확인) / 확인 1/8 구간 27–72 / 증명 얇음(1축 val, 조정 56)",
+   "flags": [],
+   "listed": false,
+   "discovery": "fog",
+   "final_current": 52.19,
+   "current_leap": {
+    "score": 24.52,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "panasonic",
+   "name": "Panasonic",
+   "rank_v2": 40,
+   "rank_current": 38,
+   "rank_change": -2,
+   "philosophy_v2": {
+    "point": 33.72,
+    "min": 26.97,
+    "max": 76.97,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 37.5,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 19.74,
+    "n_lineage": 30.26,
+    "n_alliance": 12.5,
+    "type": "공급·제휴형",
+    "direct_core_edges": [
+     {
+      "core": "musk",
+      "kind": "sup",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 28.66,
+   "steps": {
+    "proof_removed": -1,
+    "order_to_net": -3,
+    "gate": 2
+   },
+   "reason": "order(부분확인)→네트워크 N8 20로 교체되어 철학 37.5→33.7 / N8 20·공급·제휴형(계보 30/동맹 12; musk 공급·확인) / 확인 1/8 구간 27–77 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 38.75,
+   "current_leap": {
+    "score": 4.84,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "amazon",
+   "name": "Amazon",
+   "rank_v2": 41,
+   "rank_current": 39,
+   "rank_change": -2,
+   "philosophy_v2": {
+    "point": 28.54,
+    "min": 22.83,
+    "max": 82.83,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 31.25,
+   "proof": {
+    "raw": 45,
+    "adjusted": 45.0,
+    "axes_n": 2,
+    "gate": "PASS",
+    "gate_factor": 1.0,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 28.29,
+    "n_lineage": 75.0,
+    "n_alliance": 53.29,
+    "type": "혼합",
+    "direct_core_edges": [
+     {
+      "core": "baillie",
+      "kind": "p",
+      "confidence": "p"
+     }
+    ]
+   },
+   "rank_key": 28.536,
+   "steps": {
+    "proof_removed": -6,
+    "order_to_net": -1,
+    "gate": 5
+   },
+   "reason": "현행에서 증명 45점이 끌어올렸으나 병렬 구조에서는 철학 31만 순위에 쓰임 / N8 28·혼합(계보 75/동맹 53; baillie 관계 미분류·부분) / 확인 2/8 구간 23–83 / 증명 통과(조정 45, 2축)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 38.12,
+   "current_leap": {
+    "score": 4.77,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "ondas",
+   "name": "Ondas",
+   "rank_v2": 42,
+   "rank_current": 30,
+   "rank_change": -12,
+   "philosophy_v2": {
+    "point": 46.38,
+    "min": 46.38,
+    "max": 46.38,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "부분확인",
+     "secret": "부분확인",
+     "sos": "부분확인",
+     "lead": "불리",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 47.5,
+   "proof": {
+    "raw": 35,
+    "adjusted": 35.0,
+    "axes_n": 3,
+    "gate": "FAIL",
+    "gate_factor": 0.6,
+    "bad_fin": true
+   },
+   "network": {
+    "n8": 38.82,
+    "n_lineage": 30.26,
+    "n_alliance": 36.18,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 27.829,
+   "steps": {
+    "proof_removed": 9,
+    "order_to_net": 0,
+    "gate": -21
+   },
+   "reason": "증명 게이트 미달(×0.60) / N8 39·동맹형(계보 30/동맹 36; 직접 없음) / 확인 2/8 구간 46–46 / 증명 미달(조정 35·재무 재앙)",
+   "flags": [],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 41.25,
+   "current_leap": {
+    "score": 47.16,
+    "passes_current_gate": true
+   }
+  },
+  {
+   "id": "twg",
+   "name": "TWG Global",
+   "rank_v2": 43,
+   "rank_current": 42,
+   "rank_change": -1,
+   "philosophy_v2": {
+    "point": 32.48,
+    "min": 25.99,
+    "max": 70.99,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "불리",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 31.25,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 59.87,
+    "n_lineage": 30.26,
+    "n_alliance": 36.18,
+    "type": "동맹형",
+    "direct_core_edges": [
+     {
+      "core": "musk",
+      "kind": "tie",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 27.611,
+   "steps": {
+    "proof_removed": -1,
+    "order_to_net": 0,
+    "gate": 0
+   },
+   "reason": "현행에서 증명 40점이 끌어올렸으나 병렬 구조에서는 철학 31만 순위에 쓰임 / N8 60·동맹형(계보 30/동맹 36; musk 제휴·확인) / 확인 1/8 구간 26–71 / 증명 얇음(1축 val, 조정 41)",
+   "flags": [],
+   "listed": false,
+   "discovery": "rough",
+   "final_current": 35.62,
+   "current_leap": {
+    "score": 4.45,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "kt",
+   "name": "KT",
+   "rank_v2": 44,
+   "rank_current": 46,
+   "rank_change": 2,
+   "philosophy_v2": {
+    "point": 29.85,
+    "min": 23.88,
+    "max": 83.88,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 31.25,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 38.82,
+    "n_lineage": 30.26,
+    "n_alliance": 36.18,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 25.374,
+   "steps": {
+    "proof_removed": 2,
+    "order_to_net": -1,
+    "gate": 1
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 없음 → 철학 31) / N8 39·동맹형(계보 30/동맹 36; 직접 없음) / 확인 1/8 구간 24–84 / 증명 없음",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 31.25,
+   "current_leap": {
+    "score": 3.91,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "veri",
+   "name": "Veritone",
+   "rank_v2": 45,
+   "rank_current": 43,
+   "rank_change": -2,
+   "philosophy_v2": {
+    "point": 41.25,
+    "min": 41.25,
+    "max": 41.25,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "부분확인",
+     "secret": "불리",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 40,
+   "proof": {
+    "raw": 30,
+    "adjusted": 30.0,
+    "axes_n": 3,
+    "gate": "FAIL",
+    "gate_factor": 0.6,
+    "bad_fin": true
+   },
+   "network": {
+    "n8": 12.5,
+    "n_lineage": 30.26,
+    "n_alliance": 25.66,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 24.75,
+   "steps": {
+    "proof_removed": 12,
+    "order_to_net": 2,
+    "gate": -16
+   },
+   "reason": "증명 게이트 미달(×0.60) / N8 12·동맹형(계보 30/동맹 26; 직접 없음) / 확인 2/8 구간 41–41 / 증명 미달(조정 30·재무 재앙)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 35,
+   "current_leap": {
+    "score": 7.38,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "hims",
+   "name": "Hims & Hers Health",
+   "rank_v2": 46,
+   "rank_current": 51,
+   "rank_change": 5,
+   "philosophy_v2": {
+    "point": 25.08,
+    "min": 20.07,
+    "max": 85.07,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 21.88,
+   "proof": {
+    "raw": 35,
+    "adjusted": 35.0,
+    "axes_n": 2,
+    "gate": "WEAK",
+    "gate_factor": 0.9,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 75.66,
+    "n_lineage": 91.45,
+    "n_alliance": 48.03,
+    "type": "계보형",
+    "direct_core_edges": [
+     {
+      "core": "ff",
+      "kind": "inv",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 22.574,
+   "steps": {
+    "proof_removed": -1,
+    "order_to_net": 3,
+    "gate": 3
+   },
+   "reason": "order(부분확인)→네트워크 N8 76로 교체되어 철학 21.9→25.1 / N8 76·계보형(계보 91/동맹 48; ff 투자·확인) / 확인 1/8 구간 20–85 / 증명 미달(조정 35)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 28.44,
+   "current_leap": {
+    "score": 18.55,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "tem",
+   "name": "Tempus AI",
+   "rank_v2": 47,
+   "rank_current": 41,
+   "rank_change": -6,
+   "philosophy_v2": {
+    "point": 23.11,
+    "min": 18.49,
+    "max": 83.49,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 21.88,
+   "proof": {
+    "raw": 50,
+    "adjusted": 46.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 9.87,
+    "n_lineage": 30.26,
+    "n_alliance": 26.97,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 19.642,
+   "steps": {
+    "proof_removed": -13,
+    "order_to_net": 3,
+    "gate": 4
+   },
+   "reason": "현행에서 증명 50점이 끌어올렸으나 병렬 구조에서는 철학 22만 순위에 쓰임 / N8 10·동맹형(계보 30/동맹 27; 직접 없음) / 확인 1/8 구간 18–83 / 증명 얇음(1축 growth, 조정 46)",
+   "flags": [],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 35.94,
+   "current_leap": {
+    "score": 27.49,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "naut",
+   "name": "Nautilus Biotechnology",
+   "rank_v2": 48,
+   "rank_current": 60,
+   "rank_change": 12,
+   "philosophy_v2": {
+    "point": 30.79,
+    "min": 30.79,
+    "max": 75.79,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "미확인",
+     "secret": "부분확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 27.5,
+   "proof": {
+    "raw": 10,
+    "adjusted": 10.0,
+    "axes_n": 2,
+    "gate": "FAIL",
+    "gate_factor": 0.6,
+    "bad_fin": true
+   },
+   "network": {
+    "n8": 32.89,
+    "n_lineage": 30.26,
+    "n_alliance": 89.47,
+    "type": "동맹형",
+    "direct_core_edges": [
+     {
+      "core": "a16z",
+      "kind": "inv",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 18.474,
+   "steps": {
+    "proof_removed": 12,
+    "order_to_net": 4,
+    "gate": -4
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 10 → 철학 28) / N8 33·동맹형(계보 30/동맹 89; a16z 투자·확인) / 확인 2/8 구간 31–76 / 증명 미달(조정 10·재무 재앙)",
+   "flags": [],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 18.75,
+   "current_leap": {
+    "score": 57.34,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "erebor",
+   "name": "Erebor Bank",
+   "rank_v2": 49,
+   "rank_current": 64,
+   "rank_change": 15,
+   "philosophy_v2": {
+    "point": 21.63,
+    "min": 17.3,
+    "max": 77.3,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "불리",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 15.62,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 98.03,
+    "n_lineage": 92.76,
+    "n_alliance": 91.45,
+    "type": "혼합",
+    "direct_core_edges": [
+     {
+      "core": "thiel",
+      "kind": "inv",
+      "confidence": "l"
+     },
+     {
+      "core": "ff",
+      "kind": "tie",
+      "confidence": "l"
+     },
+     {
+      "core": "e8vc",
+      "kind": "tie",
+      "confidence": "l"
+     },
+     {
+      "core": "a16z",
+      "kind": "inv",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 18.384,
+   "steps": {
+    "proof_removed": 7,
+    "order_to_net": 5,
+    "gate": 3
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 없음 → 철학 16) / N8 98·혼합(계보 93/동맹 91; thiel 투자·확인, ff 제휴·확인, e8vc 제휴·확인, a16z 투자·확인) / 확인 1/8 구간 17–77 / 증명 없음",
+   "flags": [
+    "N8 98(상위)인데 v2 49위"
+   ],
+   "listed": false,
+   "discovery": "fog",
+   "final_current": 15.62,
+   "current_leap": {
+    "score": 1.95,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "paypal",
+   "name": "PayPal",
+   "rank_v2": 50,
+   "rank_current": 48,
+   "rank_change": -2,
+   "philosophy_v2": {
+    "point": 20.31,
+    "min": 16.25,
+    "max": 76.25,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "불리",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 21.88,
+   "proof": {
+    "raw": 40,
+    "adjusted": 41.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 87.5,
+    "n_lineage": 98.03,
+    "n_alliance": 12.5,
+    "type": "계보형",
+    "direct_core_edges": [
+     {
+      "core": "thiel",
+      "kind": "own",
+      "confidence": "l"
+     },
+     {
+      "core": "musk",
+      "kind": "own",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 17.266,
+   "steps": {
+    "proof_removed": -1,
+    "order_to_net": -4,
+    "gate": 3
+   },
+   "reason": "order(확인)→네트워크 N8 88로 교체되어 철학 21.9→20.3 / N8 88·계보형(계보 98/동맹 12; thiel 창업·소유·확인, musk 창업·소유·확인) / 확인 1/8 구간 16–76 / 증명 얇음(1축 growth, 조정 41)",
+   "flags": [
+    "N8 88(상위)인데 v2 50위"
+   ],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 30.94,
+   "current_leap": {
+    "score": 8.87,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "boring",
+   "name": "The Boring Company",
+   "rank_v2": 51,
+   "rank_current": 56,
+   "rank_change": 5,
+   "philosophy_v2": {
+    "point": 20.07,
+    "min": 16.05,
+    "max": 76.05,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "불리",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 21.88,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 85.53,
+    "n_lineage": 95.39,
+    "n_alliance": 12.5,
+    "type": "계보형",
+    "direct_core_edges": [
+     {
+      "core": "musk",
+      "kind": "own",
+      "confidence": "l"
+     },
+     {
+      "core": "ff",
+      "kind": "inv",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 17.056,
+   "steps": {
+    "proof_removed": 6,
+    "order_to_net": -4,
+    "gate": 3
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 없음 → 철학 22) / N8 86·계보형(계보 95/동맹 12; musk 창업·소유·확인, ff 투자·확인) / 확인 1/8 구간 16–76 / 증명 없음",
+   "flags": [
+    "N8 86(상위)인데 v2 51위"
+   ],
+   "listed": false,
+   "discovery": "fog",
+   "final_current": 21.88,
+   "current_leap": {
+    "score": 2.73,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "neuralink",
+   "name": "Neuralink",
+   "rank_v2": 52,
+   "rank_current": 57,
+   "rank_change": 5,
+   "philosophy_v2": {
+    "point": 20.07,
+    "min": 16.05,
+    "max": 76.05,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "불리",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 21.88,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 85.53,
+    "n_lineage": 95.39,
+    "n_alliance": 12.5,
+    "type": "계보형",
+    "direct_core_edges": [
+     {
+      "core": "musk",
+      "kind": "own",
+      "confidence": "l"
+     },
+     {
+      "core": "ff",
+      "kind": "inv",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 17.056,
+   "steps": {
+    "proof_removed": 6,
+    "order_to_net": -4,
+    "gate": 3
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 없음 → 철학 22) / N8 86·계보형(계보 95/동맹 12; musk 창업·소유·확인, ff 투자·확인) / 확인 1/8 구간 16–76 / 증명 없음",
+   "flags": [
+    "N8 86(상위)인데 v2 52위"
+   ],
+   "listed": false,
+   "discovery": "fog",
+   "final_current": 21.88,
+   "current_leap": {
+    "score": 2.73,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "rxrx",
+   "name": "Recursion Pharmaceuticals",
+   "rank_v2": 53,
+   "rank_current": 53,
+   "rank_change": 0,
+   "philosophy_v2": {
+    "point": 28.12,
+    "min": 22.5,
+    "max": 82.5,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 31.25,
+   "proof": {
+    "raw": 23.333333333333336,
+    "adjusted": 23.333333333333336,
+    "axes_n": 3,
+    "gate": "FAIL",
+    "gate_factor": 0.6,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 25.0,
+    "n_lineage": 30.26,
+    "n_alliance": 58.55,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 16.875,
+   "steps": {
+    "proof_removed": 7,
+    "order_to_net": -1,
+    "gate": -6
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 23 → 철학 31) / N8 25·동맹형(계보 30/동맹 59; 직접 없음) / 확인 1/8 구간 22–82 / 증명 미달(조정 23)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 27.29,
+   "current_leap": {
+    "score": 31.41,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "ibrx",
+   "name": "ImmunityBio",
+   "rank_v2": 54,
+   "rank_current": 49,
+   "rank_change": -5,
+   "philosophy_v2": {
+    "point": 16.2,
+    "min": 12.96,
+    "max": 77.96,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 15.62,
+   "proof": {
+    "raw": 45,
+    "adjusted": 45.0,
+    "axes_n": 2,
+    "gate": "PASS",
+    "gate_factor": 1.0,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 4.61,
+    "n_lineage": 30.26,
+    "n_alliance": 12.5,
+    "type": "공급·제휴형",
+    "direct_core_edges": []
+   },
+   "rank_key": 16.201,
+   "steps": {
+    "proof_removed": -13,
+    "order_to_net": 3,
+    "gate": 5
+   },
+   "reason": "현행에서 증명 45점이 끌어올렸으나 병렬 구조에서는 철학 16만 순위에 쓰임 / N8 5·공급·제휴형(계보 30/동맹 12; 직접 없음) / 확인 0/8 구간 13–78 / 증명 통과(조정 45, 2축)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 30.31,
+   "current_leap": {
+    "score": 26.79,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "rcat",
+   "name": "Red Cat",
+   "rank_v2": 55,
+   "rank_current": 47,
+   "rank_change": -8,
+   "philosophy_v2": {
+    "point": 26.38,
+    "min": 26.38,
+    "max": 66.38,
+    "confirmed_of_8": 2,
+    "states": {
+     "mono": "미확인",
+     "secret": "부분확인",
+     "sos": "미확인",
+     "lead": "불리",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 27.5,
+   "proof": {
+    "raw": 35,
+    "adjusted": 35.0,
+    "axes_n": 3,
+    "gate": "FAIL",
+    "gate_factor": 0.6,
+    "bad_fin": true
+   },
+   "network": {
+    "n8": 38.82,
+    "n_lineage": 30.26,
+    "n_alliance": 36.18,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 15.829,
+   "steps": {
+    "proof_removed": 0,
+    "order_to_net": -1,
+    "gate": -7
+   },
+   "reason": "증명 게이트 미달(×0.60) / N8 39·동맹형(계보 30/동맹 36; 직접 없음) / 확인 2/8 구간 26–66 / 증명 미달(조정 35·재무 재앙)",
+   "flags": [],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 31.25,
+   "current_leap": {
+    "score": 40.91,
+    "passes_current_gate": true
+   }
+  },
+  {
+   "id": "polymarket",
+   "name": "Polymarket",
+   "rank_v2": 56,
+   "rank_current": 58,
+   "rank_change": 2,
+   "philosophy_v2": {
+    "point": 17.35,
+    "min": 13.88,
+    "max": 73.88,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "불리",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 21.88,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 63.82,
+    "n_lineage": 79.61,
+    "n_alliance": 12.5,
+    "type": "계보형",
+    "direct_core_edges": [
+     {
+      "core": "musk",
+      "kind": "tie",
+      "confidence": "l"
+     },
+     {
+      "core": "ff",
+      "kind": "inv",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 14.749,
+   "steps": {
+    "proof_removed": 5,
+    "order_to_net": -3,
+    "gate": 0
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 없음 → 철학 22) / N8 64·계보형(계보 80/동맹 12; musk 제휴·확인, ff 투자·확인) / 확인 1/8 구간 14–74 / 증명 없음",
+   "flags": [],
+   "listed": false,
+   "discovery": "fog",
+   "final_current": 21.88,
+   "current_leap": {
+    "score": 2.73,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "pdyn",
+   "name": "Palladyne AI",
+   "rank_v2": 57,
+   "rank_current": 52,
+   "rank_change": -5,
+   "philosophy_v2": {
+    "point": 24.41,
+    "min": 24.41,
+    "max": 24.41,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "불리",
+     "secret": "불리",
+     "sos": "부분확인",
+     "lead": "불리",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 20,
+   "proof": {
+    "raw": 35,
+    "adjusted": 35.0,
+    "axes_n": 3,
+    "gate": "FAIL",
+    "gate_factor": 0.6,
+    "bad_fin": true
+   },
+   "network": {
+    "n8": 44.08,
+    "n_lineage": 30.26,
+    "n_alliance": 50.66,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 14.645,
+   "steps": {
+    "proof_removed": -3,
+    "order_to_net": 5,
+    "gate": -7
+   },
+   "reason": "증명 게이트 미달(×0.60) / N8 44·동맹형(계보 30/동맹 51; 직접 없음) / 확인 1/8 구간 24–24 / 증명 미달(조정 35·재무 재앙)",
+   "flags": [],
+   "listed": true,
+   "discovery": null,
+   "final_current": 27.5,
+   "current_leap": {
+    "score": -8.56,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "bfly",
+   "name": "Butterfly Network",
+   "rank_v2": 58,
+   "rank_current": 54,
+   "rank_change": -4,
+   "philosophy_v2": {
+    "point": 16.2,
+    "min": 12.96,
+    "max": 77.96,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 15.62,
+   "proof": {
+    "raw": 35,
+    "adjusted": 35.0,
+    "axes_n": 2,
+    "gate": "WEAK",
+    "gate_factor": 0.9,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 4.61,
+    "n_lineage": 30.26,
+    "n_alliance": 12.5,
+    "type": "공급·제휴형",
+    "direct_core_edges": []
+   },
+   "rank_key": 14.581,
+   "steps": {
+    "proof_removed": -7,
+    "order_to_net": 3,
+    "gate": 0
+   },
+   "reason": "현행에서 증명 35점이 끌어올렸으나 병렬 구조에서는 철학 16만 순위에 쓰임 / N8 5·공급·제휴형(계보 30/동맹 12; 직접 없음) / 확인 0/8 구간 13–78 / 증명 미달(조정 35)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 25.31,
+   "current_leap": {
+    "score": 21.16,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "inkt",
+   "name": "MiNK Therapeutics",
+   "rank_v2": 59,
+   "rank_current": 63,
+   "rank_change": 4,
+   "philosophy_v2": {
+    "point": 16.2,
+    "min": 12.96,
+    "max": 77.96,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 15.62,
+   "proof": {
+    "raw": 20,
+    "adjusted": 31.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 4.61,
+    "n_lineage": 30.26,
+    "n_alliance": 12.5,
+    "type": "공급·제휴형",
+    "direct_core_edges": []
+   },
+   "rank_key": 13.771,
+   "steps": {
+    "proof_removed": 0,
+    "order_to_net": 3,
+    "gate": 1
+   },
+   "reason": "order(미확인)→네트워크 N8 5로 교체되어 철학 15.6→16.2 / N8 5·공급·제휴형(계보 30/동맹 12; 직접 없음) / 확인 0/8 구간 13–78 / 증명 얇음(1축 fin, 조정 31)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 17.81,
+   "current_leap": {
+    "score": 20.23,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "micron",
+   "name": "Micron",
+   "rank_v2": 60,
+   "rank_current": 61,
+   "rank_change": 1,
+   "philosophy_v2": {
+    "point": 16.12,
+    "min": 12.89,
+    "max": 87.89,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "부분확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 15.62,
+   "proof": {
+    "raw": 20,
+    "adjusted": 31.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 53.95,
+    "n_lineage": 30.26,
+    "n_alliance": 70.39,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 13.701,
+   "steps": {
+    "proof_removed": 3,
+    "order_to_net": -3,
+    "gate": 1
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 20 → 철학 16) / N8 54·동맹형(계보 30/동맹 70; 직접 없음) / 확인 0/8 구간 13–88 / 증명 얇음(1축 val, 조정 31)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 17.81,
+   "current_leap": {
+    "score": 2.23,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "tsmc",
+   "name": "TSMC",
+   "rank_v2": 61,
+   "rank_current": 62,
+   "rank_change": 1,
+   "philosophy_v2": {
+    "point": 16.12,
+    "min": 12.89,
+    "max": 87.89,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "부분확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 15.62,
+   "proof": {
+    "raw": 20,
+    "adjusted": 31.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 53.95,
+    "n_lineage": 30.26,
+    "n_alliance": 70.39,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 13.701,
+   "steps": {
+    "proof_removed": 3,
+    "order_to_net": -3,
+    "gate": 1
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 20 → 철학 16) / N8 54·동맹형(계보 30/동맹 70; 직접 없음) / 확인 0/8 구간 13–88 / 증명 얇음(1축 val, 조정 31)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 17.81,
+   "current_leap": {
+    "score": 2.23,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "joby",
+   "name": "Joby Aviation",
+   "rank_v2": 62,
+   "rank_current": 45,
+   "rank_change": -17,
+   "philosophy_v2": {
+    "point": 15.0,
+    "min": 15.0,
+    "max": 70.0,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "불리",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 17.5,
+   "proof": {
+    "raw": 50,
+    "adjusted": 46.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 25.0,
+    "n_lineage": 30.26,
+    "n_alliance": 58.55,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 12.75,
+   "steps": {
+    "proof_removed": -11,
+    "order_to_net": -7,
+    "gate": 1
+   },
+   "reason": "현행에서 증명 50점이 끌어올렸으나 병렬 구조에서는 철학 18만 순위에 쓰임 / N8 25·동맹형(계보 30/동맹 59; 직접 없음) / 확인 1/8 구간 15–70 / 증명 얇음(1축 val, 조정 46)",
+   "flags": [],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 33.75,
+   "current_leap": {
+    "score": -7.78,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "rotem",
+   "name": "현대로템",
+   "rank_v2": 63,
+   "rank_current": 68,
+   "rank_change": 5,
+   "philosophy_v2": {
+    "point": 13.03,
+    "min": 13.03,
+    "max": 83.03,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "부분확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": false
+   },
+   "philosophy_current": 10,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 30.26,
+    "n_lineage": 30.26,
+    "n_alliance": 45.39,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 11.072,
+   "steps": {
+    "proof_removed": 4,
+    "order_to_net": 0,
+    "gate": 1
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 없음 → 철학 10) / N8 30·동맹형(계보 30/동맹 45; 직접 없음) / 확인 0/8 구간 13–83 / 증명 없음",
+   "flags": [],
+   "listed": true,
+   "discovery": "rough",
+   "final_current": 10,
+   "current_leap": {
+    "score": 23.25,
+    "passes_current_gate": true
+   }
+  },
+  {
+   "id": "abcl",
+   "name": "AbCellera Biologics",
+   "rank_v2": 64,
+   "rank_current": 65,
+   "rank_change": 1,
+   "philosophy_v2": {
+    "point": 16.2,
+    "min": 12.96,
+    "max": 77.96,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 15.62,
+   "proof": {
+    "raw": 15,
+    "adjusted": 15.0,
+    "axes_n": 2,
+    "gate": "FAIL",
+    "gate_factor": 0.6,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 4.61,
+    "n_lineage": 30.26,
+    "n_alliance": 12.5,
+    "type": "공급·제휴형",
+    "direct_core_edges": []
+   },
+   "rank_key": 9.72,
+   "steps": {
+    "proof_removed": 5,
+    "order_to_net": 3,
+    "gate": -7
+   },
+   "reason": "증명 게이트 미달(×0.60) / N8 5·공급·제휴형(계보 30/동맹 12; 직접 없음) / 확인 0/8 구간 13–78 / 증명 미달(조정 15)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 15.31,
+   "current_leap": {
+    "score": 19.91,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "apld",
+   "name": "Applied Digital",
+   "rank_v2": 65,
+   "rank_current": 66,
+   "rank_change": 1,
+   "philosophy_v2": {
+    "point": 10.77,
+    "min": 8.62,
+    "max": 83.62,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 9.38,
+   "proof": {
+    "raw": 20,
+    "adjusted": 31.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 11.18,
+    "n_lineage": 30.26,
+    "n_alliance": 29.61,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 9.157,
+   "steps": {
+    "proof_removed": 1,
+    "order_to_net": 0,
+    "gate": 0
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 20 → 철학 9) / N8 11·동맹형(계보 30/동맹 30; 직접 없음) / 확인 0/8 구간 9–84 / 증명 얇음(1축 fin, 조정 31)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 14.69,
+   "current_leap": {
+    "score": 16.84,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "rklb",
+   "name": "Rocket Lab",
+   "rank_v2": 66,
+   "rank_current": 55,
+   "rank_change": -11,
+   "philosophy_v2": {
+    "point": 9.95,
+    "min": 7.96,
+    "max": 82.96,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 9.38,
+   "proof": {
+    "raw": 36.666666666666664,
+    "adjusted": 36.666666666666664,
+    "axes_n": 3,
+    "gate": "WEAK",
+    "gate_factor": 0.9,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 4.61,
+    "n_lineage": 30.26,
+    "n_alliance": 12.5,
+    "type": "공급·제휴형",
+    "direct_core_edges": []
+   },
+   "rank_key": 8.956,
+   "steps": {
+    "proof_removed": -13,
+    "order_to_net": 0,
+    "gate": 2
+   },
+   "reason": "현행에서 증명 37점이 끌어올렸으나 병렬 구조에서는 철학 9만 순위에 쓰임 / N8 5·공급·제휴형(계보 30/동맹 12; 직접 없음) / 확인 0/8 구간 8–83 / 증명 미달(조정 37)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 23.02,
+   "current_leap": {
+    "score": 17.88,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "asts",
+   "name": "AST SpaceMobile",
+   "rank_v2": 67,
+   "rank_current": 67,
+   "rank_change": 0,
+   "philosophy_v2": {
+    "point": 9.95,
+    "min": 7.96,
+    "max": 82.96,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 9.38,
+   "proof": {
+    "raw": 20,
+    "adjusted": 31.0,
+    "axes_n": 1,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 4.61,
+    "n_lineage": 30.26,
+    "n_alliance": 12.5,
+    "type": "공급·제휴형",
+    "direct_core_edges": []
+   },
+   "rank_key": 8.458,
+   "steps": {
+    "proof_removed": 1,
+    "order_to_net": 0,
+    "gate": -1
+   },
+   "reason": "증명 합산이 빠지며 철학 서열로 환원(현행 증명 20 → 철학 9) / N8 5·공급·제휴형(계보 30/동맹 12; 직접 없음) / 확인 0/8 구간 8–83 / 증명 얇음(1축 fin, 조정 31)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 14.69,
+   "current_leap": {
+    "score": 16.84,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "coinbase",
+   "name": "Coinbase",
+   "rank_v2": 68,
+   "rank_current": 74,
+   "rank_change": 6,
+   "philosophy_v2": {
+    "point": 7.81,
+    "min": 6.25,
+    "max": 96.25,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 0,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 62.5,
+    "n_lineage": 30.26,
+    "n_alliance": 95.39,
+    "type": "동맹형",
+    "direct_core_edges": [
+     {
+      "core": "a16z",
+      "kind": "inv",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 6.641,
+   "steps": {
+    "proof_removed": 0,
+    "order_to_net": 5,
+    "gate": 1
+   },
+   "reason": "order(미확인)→네트워크 N8 62로 교체되어 철학 0.0→7.8 / N8 62·동맹형(계보 30/동맹 95; a16z 투자·확인) / 확인 1/8 구간 6–96 / 증명 없음",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 0,
+   "current_leap": {
+    "score": 0,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "bbai",
+   "name": "BigBear.ai",
+   "rank_v2": 69,
+   "rank_current": 59,
+   "rank_change": -10,
+   "philosophy_v2": {
+    "point": 9.95,
+    "min": 7.96,
+    "max": 82.96,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 9.38,
+   "proof": {
+    "raw": 30,
+    "adjusted": 30.0,
+    "axes_n": 2,
+    "gate": "FAIL",
+    "gate_factor": 0.6,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 4.61,
+    "n_lineage": 30.26,
+    "n_alliance": 12.5,
+    "type": "공급·제휴형",
+    "direct_core_edges": []
+   },
+   "rank_key": 5.97,
+   "steps": {
+    "proof_removed": -8,
+    "order_to_net": 0,
+    "gate": -2
+   },
+   "reason": "현행에서 증명 30점이 끌어올렸으나 병렬 구조에서는 철학 9만 순위에 쓰임 / N8 5·공급·제휴형(계보 30/동맹 12; 직접 없음) / 확인 0/8 구간 8–83 / 증명 미달(조정 30)",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 19.69,
+   "current_leap": {
+    "score": 17.46,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "satl",
+   "name": "Satellogic",
+   "rank_v2": 70,
+   "rank_current": 69,
+   "rank_change": -1,
+   "philosophy_v2": {
+    "point": 4.85,
+    "min": 3.88,
+    "max": 93.88,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 6.25,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 38.82,
+    "n_lineage": 30.26,
+    "n_alliance": 36.18,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 4.124,
+   "steps": {
+    "proof_removed": 0,
+    "order_to_net": -1,
+    "gate": 0
+   },
+   "reason": "order(부분확인)→네트워크 N8 39로 교체되어 철학 6.2→4.9 / N8 39·동맹형(계보 30/동맹 36; 직접 없음) / 확인 0/8 구간 4–94 / 증명 없음",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 6.25,
+   "current_leap": {
+    "score": 0.78,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "net",
+   "name": "Cloudflare",
+   "rank_v2": 71,
+   "rank_current": 75,
+   "rank_change": 4,
+   "philosophy_v2": {
+    "point": 4.11,
+    "min": 3.29,
+    "max": 93.29,
+    "confirmed_of_8": 1,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 0,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 32.89,
+    "n_lineage": 30.26,
+    "n_alliance": 89.47,
+    "type": "동맹형",
+    "direct_core_edges": [
+     {
+      "core": "baillie",
+      "kind": "inv",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 3.495,
+   "steps": {
+    "proof_removed": 0,
+    "order_to_net": 4,
+    "gate": 0
+   },
+   "reason": "order(미확인)→네트워크 N8 33로 교체되어 철학 0.0→4.1 / N8 33·동맹형(계보 30/동맹 89; baillie 투자·확인) / 확인 1/8 구간 3–93 / 증명 없음",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 0,
+   "current_leap": {
+    "score": 0,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "kal",
+   "name": "대한항공",
+   "rank_v2": 72,
+   "rank_current": 76,
+   "rank_change": 4,
+   "philosophy_v2": {
+    "point": 3.78,
+    "min": 3.03,
+    "max": 93.03,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 0,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 30.26,
+    "n_lineage": 30.26,
+    "n_alliance": 45.39,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 3.215,
+   "steps": {
+    "proof_removed": 0,
+    "order_to_net": 4,
+    "gate": 0
+   },
+   "reason": "order(미확인)→네트워크 N8 30로 교체되어 철학 0.0→3.8 / N8 30·동맹형(계보 30/동맹 45; 직접 없음) / 확인 0/8 구간 3–93 / 증명 없음",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 0,
+   "current_leap": {
+    "score": 0,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "nasa",
+   "name": "NASA",
+   "rank_v2": 73,
+   "rank_current": 70,
+   "rank_change": -3,
+   "philosophy_v2": {
+    "point": 2.06,
+    "min": 1.64,
+    "max": 91.64,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 6.25,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 16.45,
+    "n_lineage": 30.26,
+    "n_alliance": 12.5,
+    "type": "공급·제휴형",
+    "direct_core_edges": [
+     {
+      "core": "musk",
+      "kind": "tie",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 1.748,
+   "steps": {
+    "proof_removed": 0,
+    "order_to_net": -3,
+    "gate": 0
+   },
+   "reason": "order(부분확인)→네트워크 N8 16로 교체되어 철학 6.2→2.1 / N8 16·공급·제휴형(계보 30/동맹 12; musk 제휴·확인) / 확인 0/8 구간 2–92 / 증명 없음",
+   "flags": [],
+   "listed": false,
+   "discovery": "fog",
+   "final_current": 6.25,
+   "current_leap": {
+    "score": 0.78,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "tmobile",
+   "name": "T-Mobile",
+   "rank_v2": 74,
+   "rank_current": 71,
+   "rank_change": -3,
+   "philosophy_v2": {
+    "point": 2.06,
+    "min": 1.64,
+    "max": 91.64,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 6.25,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 16.45,
+    "n_lineage": 30.26,
+    "n_alliance": 12.5,
+    "type": "공급·제휴형",
+    "direct_core_edges": [
+     {
+      "core": "musk",
+      "kind": "tie",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 1.748,
+   "steps": {
+    "proof_removed": 0,
+    "order_to_net": -3,
+    "gate": 0
+   },
+   "reason": "order(부분확인)→네트워크 N8 16로 교체되어 철학 6.2→2.1 / N8 16·공급·제휴형(계보 30/동맹 12; musk 제휴·확인) / 확인 0/8 구간 2–92 / 증명 없음",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 6.25,
+   "current_leap": {
+    "score": 0.78,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "united",
+   "name": "United Airlines",
+   "rank_v2": 75,
+   "rank_current": 72,
+   "rank_change": -3,
+   "philosophy_v2": {
+    "point": 2.06,
+    "min": 1.64,
+    "max": 91.64,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 6.25,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 16.45,
+    "n_lineage": 30.26,
+    "n_alliance": 12.5,
+    "type": "공급·제휴형",
+    "direct_core_edges": [
+     {
+      "core": "musk",
+      "kind": "tie",
+      "confidence": "l"
+     }
+    ]
+   },
+   "rank_key": 1.748,
+   "steps": {
+    "proof_removed": 0,
+    "order_to_net": -3,
+    "gate": 0
+   },
+   "reason": "order(부분확인)→네트워크 N8 16로 교체되어 철학 6.2→2.1 / N8 16·공급·제휴형(계보 30/동맹 12; musk 제휴·확인) / 확인 0/8 구간 2–92 / 증명 없음",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 6.25,
+   "current_leap": {
+    "score": 0.78,
+    "passes_current_gate": false
+   }
+  },
+  {
+   "id": "genb",
+   "name": "Generate Biomedicines",
+   "rank_v2": 76,
+   "rank_current": 73,
+   "rank_change": -3,
+   "philosophy_v2": {
+    "point": 1.73,
+    "min": 1.38,
+    "max": 91.38,
+    "confirmed_of_8": 0,
+    "states": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "secret_excluded": true
+   },
+   "philosophy_current": 6.25,
+   "proof": {
+    "raw": null,
+    "adjusted": null,
+    "axes_n": 0,
+    "gate": "COND",
+    "gate_factor": 0.85,
+    "bad_fin": false
+   },
+   "network": {
+    "n8": 13.82,
+    "n_lineage": 30.26,
+    "n_alliance": 49.34,
+    "type": "동맹형",
+    "direct_core_edges": []
+   },
+   "rank_key": 1.468,
+   "steps": {
+    "proof_removed": 0,
+    "order_to_net": -3,
+    "gate": 0
+   },
+   "reason": "order(부분확인)→네트워크 N8 14로 교체되어 철학 6.2→1.7 / N8 14·동맹형(계보 30/동맹 49; 직접 없음) / 확인 0/8 구간 1–91 / 증명 없음",
+   "flags": [],
+   "listed": true,
+   "discovery": "fog",
+   "final_current": 6.25,
+   "current_leap": {
+    "score": 0.78,
+    "passes_current_gate": false
+   }
+  }
+ ],
+ "preemption": {
+  "listed": [
+   {
+    "id": "tesla",
+    "signals": [
+     "낙폭 -27%"
+    ],
+    "U": 1,
+    "strict": false
+   }
+  ],
+  "private": [
+   {
+    "id": "armada",
+    "signals": [
+     "early"
+    ],
+    "U": 1,
+    "strict": false
+   },
+   {
+    "id": "method",
+    "signals": [
+     "early"
+    ],
+    "U": 1,
+    "strict": false
+   },
+   {
+    "id": "nominal",
+    "signals": [
+     "early"
+    ],
+    "U": 1,
+    "strict": false
+   }
+  ],
+  "excluded": {
+   "spacex": "미반영 신호 없음(claim·early·낙폭 모두 해당 없음)",
+   "palantir": "앵커/보석(가격 반영된 핵심, 선점 제외)",
+   "nvidia": "앵커/보석(가격 반영된 핵심, 선점 제외)",
+   "anduril": "미반영 신호 없음(claim·early·낙폭 모두 해당 없음)",
+   "samsung": "앵커/보석(가격 반영된 핵심, 선점 제외)",
+   "oracle": "비밀 critique(비판이 맞음)",
+   "archer": "비밀 critique(비판이 맞음)",
+   "skh": "앵커/보석(가격 반영된 핵심, 선점 제외)",
+   "anthropic": "미반영 신호 없음(claim·early·낙폭 모두 해당 없음)",
+   "hd": "앵커/보석(가격 반영된 핵심, 선점 제외)",
+   "openai": "철학 근거 부족(확인 2/8)",
+   "ondas": "증명 게이트 미달",
+   "pdyn": "증명 게이트 미달",
+   "coreweave": "비밀 critique(비판이 맞음)",
+   "nebius": "철학 근거 부족(확인 1/8)",
+   "intel": "증명 게이트 미달",
+   "nokia": "앵커/보석(가격 반영된 핵심, 선점 제외)",
+   "naver": "자격: 네트워크 근접 부족(N8 25)",
+   "lges": "자격: 네트워크 근접 부족(N8 20)",
+   "generalmatter": "철학 근거 부족(확인 1/8)",
+   "crusoe": "철학 근거 부족(확인 2/8)",
+   "scale": "철학 근거 부족(확인 2/8)",
+   "neuralink": "철학 근거 부족(확인 1/8)",
+   "boring": "철학 근거 부족(확인 1/8)",
+   "polymarket": "철학 근거 부족(확인 1/8)",
+   "paypal": "철학 근거 부족(확인 1/8)",
+   "figure": "철학 근거 부족(확인 0/8)",
+   "saronic": "철학 근거 부족(확인 2/8)",
+   "varda": "철학 근거 부족(확인 3/8)",
+   "hadrian": "철학 근거 부족(확인 2/8)",
+   "erebor": "철학 근거 부족(확인 1/8)",
+   "hyundai": "자격: 네트워크 근접 부족(N8 25)",
+   "lgcns": "자격: 네트워크 근접 부족(N8 39)",
+   "kt": "자격: 네트워크 근접 부족(N8 39)",
+   "twg": "철학 근거 부족(확인 1/8)",
+   "hims": "철학 근거 부족(확인 1/8)",
+   "leu": "증명 게이트 미달",
+   "hii": "앵커/보석(가격 반영된 핵심, 선점 제외)",
+   "voyager": "앵커/보석(가격 반영된 핵심, 선점 제외)",
+   "rcat": "증명 게이트 미달",
+   "xe": "자격: 네트워크 근접 부족(N8 22)",
+   "bbai": "증명 게이트 미달",
+   "veri": "증명 게이트 미달",
+   "asts": "자격: 네트워크 근접 부족(N8 5)",
+   "rklb": "자격: 네트워크 근접 부족(N8 5)",
+   "apld": "자격: 네트워크 근접 부족(N8 11)",
+   "amazon": "자격: 네트워크 근접 부족(N8 28)",
+   "naut": "증명 게이트 미달",
+   "rxrx": "증명 게이트 미달",
+   "tem": "자격: 네트워크 근접 부족(N8 10)",
+   "ibrx": "자격: 네트워크 근접 부족(N8 5)",
+   "abcl": "증명 게이트 미달",
+   "inkt": "자격: 네트워크 근접 부족(N8 5)",
+   "bfly": "자격: 네트워크 근접 부족(N8 5)",
+   "coinbase": "철학 근거 부족(확인 1/8)",
+   "rxt": "자격: 네트워크 근접 부족(N8 39)",
+   "satl": "자격: 네트워크 근접 부족(N8 39)",
+   "net": "철학 근거 부족(확인 1/8)",
+   "tsmc": "철학 근거 부족(확인 0/8)",
+   "micron": "철학 근거 부족(확인 0/8)",
+   "foxconn": "철학 근거 부족(확인 1/8)",
+   "nasa": "자격: 네트워크 근접 부족(N8 16)",
+   "tmobile": "자격: 네트워크 근접 부족(N8 16)",
+   "united": "자격: 네트워크 근접 부족(N8 16)",
+   "panasonic": "자격: 네트워크 근접 부족(N8 20)",
+   "rotem": "자격: 네트워크 근접 부족(N8 30)",
+   "kal": "자격: 네트워크 근접 부족(N8 30)",
+   "joby": "비밀 critique(비판이 맞음)",
+   "cohr": "철학 근거 부족(확인 1/8)",
+   "snps": "철학 근거 부족(확인 1/8)",
+   "lite": "철학 근거 부족(확인 1/8)",
+   "genb": "자격: 네트워크 근접 부족(N8 14)"
+  }
+ },
+ "patch_sensitivity": [
+  {
+   "id": "amazon",
+   "n8_current": 28.289473684210527,
+   "n8_patched": 62.5
+  },
+  {
+   "id": "generalmatter",
+   "n8_current": 46.71052631578947,
+   "n8_patched": 34.21052631578947
+  },
+  {
+   "id": "varda",
+   "n8_current": 46.71052631578947,
+   "n8_patched": 34.21052631578947
+  },
+  {
+   "id": "hims",
+   "n8_current": 75.65789473684211,
+   "n8_patched": 66.44736842105263
+  },
+  {
+   "id": "pdyn",
+   "n8_current": 44.078947368421055,
+   "n8_patched": 36.18421052631579
+  },
+  {
+   "id": "rotem",
+   "n8_current": 30.263157894736842,
+   "n8_patched": 22.36842105263158
+  },
+  {
+   "id": "kal",
+   "n8_current": 30.263157894736842,
+   "n8_patched": 22.36842105263158
+  },
+  {
+   "id": "nominal",
+   "n8_current": 73.02631578947368,
+   "n8_patched": 65.13157894736842
+  },
+  {
+   "id": "naut",
+   "n8_current": 32.89473684210526,
+   "n8_patched": 26.31578947368421
+  },
+  {
+   "id": "net",
+   "n8_current": 32.89473684210526,
+   "n8_patched": 26.31578947368421
+  },
+  {
+   "id": "naver",
+   "n8_current": 25.0,
+   "n8_patched": 30.263157894736842
+  },
+  {
+   "id": "hyundai",
+   "n8_current": 25.0,
+   "n8_patched": 30.263157894736842
+  },
+  {
+   "id": "rxrx",
+   "n8_current": 25.0,
+   "n8_patched": 30.263157894736842
+  },
+  {
+   "id": "joby",
+   "n8_current": 25.0,
+   "n8_patched": 30.263157894736842
+  },
+  {
+   "id": "nebius",
+   "n8_current": 82.23684210526316,
+   "n8_patched": 87.5
+  },
+  {
+   "id": "saronic",
+   "n8_current": 79.60526315789474,
+   "n8_patched": 84.86842105263158
+  },
+  {
+   "id": "genb",
+   "n8_current": 13.81578947368421,
+   "n8_patched": 17.763157894736842
+  },
+  {
+   "id": "neuralink",
+   "n8_current": 85.52631578947368,
+   "n8_patched": 81.57894736842105
+  },
+  {
+   "id": "boring",
+   "n8_current": 85.52631578947368,
+   "n8_patched": 81.57894736842105
+  },
+  {
+   "id": "armada",
+   "n8_current": 80.92105263157895,
+   "n8_patched": 76.97368421052632
+  },
+  {
+   "id": "twg",
+   "n8_current": 59.86842105263158,
+   "n8_patched": 63.81578947368421
+  },
+  {
+   "id": "samsung",
+   "n8_current": 76.97368421052632,
+   "n8_patched": 79.60526315789474
+  },
+  {
+   "id": "tesla",
+   "n8_current": 46.71052631578947,
+   "n8_patched": 49.3421052631579
+  },
+  {
+   "id": "coreweave",
+   "n8_current": 68.42105263157895,
+   "n8_patched": 71.05263157894737
+  },
+  {
+   "id": "intel",
+   "n8_current": 68.42105263157895,
+   "n8_patched": 71.05263157894737
+  },
+  {
+   "id": "nokia",
+   "n8_current": 68.42105263157895,
+   "n8_patched": 71.05263157894737
+  },
+  {
+   "id": "polymarket",
+   "n8_current": 63.81578947368421,
+   "n8_patched": 61.18421052631579
+  },
+  {
+   "id": "figure",
+   "n8_current": 68.42105263157895,
+   "n8_patched": 71.05263157894737
+  },
+  {
+   "id": "leu",
+   "n8_current": 49.3421052631579,
+   "n8_patched": 46.71052631578947
+  },
+  {
+   "id": "cohr",
+   "n8_current": 68.42105263157895,
+   "n8_patched": 71.05263157894737
+  },
+  {
+   "id": "lite",
+   "n8_current": 68.42105263157895,
+   "n8_patched": 71.05263157894737
+  },
+  {
+   "id": "xe",
+   "n8_current": 21.710526315789473,
+   "n8_patched": 24.342105263157894
+  },
+  {
+   "id": "ondas",
+   "n8_current": 38.81578947368421,
+   "n8_patched": 41.44736842105263
+  },
+  {
+   "id": "hadrian",
+   "n8_current": 61.18421052631579,
+   "n8_patched": 58.55263157894737
+  },
+  {
+   "id": "lgcns",
+   "n8_current": 38.81578947368421,
+   "n8_patched": 41.44736842105263
+  },
+  {
+   "id": "kt",
+   "n8_current": 38.81578947368421,
+   "n8_patched": 41.44736842105263
+  },
+  {
+   "id": "hii",
+   "n8_current": 38.81578947368421,
+   "n8_patched": 41.44736842105263
+  },
+  {
+   "id": "rcat",
+   "n8_current": 38.81578947368421,
+   "n8_patched": 41.44736842105263
+  },
+  {
+   "id": "coinbase",
+   "n8_current": 62.5,
+   "n8_patched": 59.86842105263158
+  },
+  {
+   "id": "rxt",
+   "n8_current": 38.81578947368421,
+   "n8_patched": 41.44736842105263
+  },
+  {
+   "id": "satl",
+   "n8_current": 38.81578947368421,
+   "n8_patched": 41.44736842105263
+  },
+  {
+   "id": "snps",
+   "n8_current": 50.6578947368421,
+   "n8_patched": 48.026315789473685
+  },
+  {
+   "id": "archer",
+   "n8_current": 74.34210526315789,
+   "n8_patched": 75.65789473684211
+  },
+  {
+   "id": "oracle",
+   "n8_current": 57.23684210526316,
+   "n8_patched": 55.921052631578945
+  },
+  {
+   "id": "skh",
+   "n8_current": 53.94736842105263,
+   "n8_patched": 52.63157894736842
+  },
+  {
+   "id": "hd",
+   "n8_current": 58.55263157894737,
+   "n8_patched": 57.23684210526316
+  },
+  {
+   "id": "tsmc",
+   "n8_current": 53.94736842105263,
+   "n8_patched": 52.63157894736842
+  },
+  {
+   "id": "micron",
+   "n8_current": 53.94736842105263,
+   "n8_patched": 52.63157894736842
+  },
+  {
+   "id": "foxconn",
+   "n8_current": 53.94736842105263,
+   "n8_patched": 52.63157894736842
+  },
+  {
+   "id": "nasa",
+   "n8_current": 16.44736842105263,
+   "n8_patched": 15.131578947368421
+  },
+  {
+   "id": "tmobile",
+   "n8_current": 16.44736842105263,
+   "n8_patched": 15.131578947368421
+  },
+  {
+   "id": "united",
+   "n8_current": 16.44736842105263,
+   "n8_patched": 15.131578947368421
+  },
+  {
+   "id": "palantir",
+   "n8_current": 96.71052631578948,
+   "n8_patched": 98.02631578947368
+  },
+  {
+   "id": "nvidia",
+   "n8_current": 94.07894736842105,
+   "n8_patched": 95.39473684210526
+  },
+  {
+   "id": "anduril",
+   "n8_current": 95.39473684210526,
+   "n8_patched": 94.07894736842105
+  },
+  {
+   "id": "paypal",
+   "n8_current": 87.5,
+   "n8_patched": 86.1842105263158
+  },
+  {
+   "id": "erebor",
+   "n8_current": 98.02631578947368,
+   "n8_patched": 96.71052631578948
+  }
+ ]
+}

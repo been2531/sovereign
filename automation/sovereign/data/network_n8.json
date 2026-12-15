@@ -1,0 +1,912 @@
+{
+ "as_of": "2026-12-10",
+ "generated_by": "scripts/dump_network_n8.js (src/app.js netAccessAll, alias on) — 이번 파일은 같은 계산의 교차검증 파이썬 재구현으로 생성하고 src/scores_snapshot.json n8과 대조함(129/132종 반올림 후 일치, 3종 0.5pt 차이: pdyn·coinbase·united). 정본 재생성기는 scripts/dump_network_n8.js.",
+ "source": "대시보드 네트워크 그래프(src/data.js CO/HUBS/EDGES + src/hub_links.json). N8>=75 확인, 그 미만 부분확인, outside면 not_computed(docs/philosophy.md §2).",
+ "note": "SPCX는 SpaceX placeholder 티커라 제외(비상장). HD현대중공업/HD현대(329180·267250)는 대시보드 노드 hd 하나로 묶여 같은 N8을 공유한다.",
+ "skipped": [
+  "spacex:SPCX",
+  "anduril:비상장",
+  "anthropic:비상장",
+  "openai:비상장",
+  "generalmatter:비상장",
+  "crusoe:비상장",
+  "scale:비상장",
+  "neuralink:비상장",
+  "boring:비상장",
+  "polymarket:비상장",
+  "figure:비상장",
+  "saronic:비상장",
+  "armada:비상장",
+  "method:비상장",
+  "nominal:비상장",
+  "varda:비상장",
+  "hadrian:비상장",
+  "substrate:비상장",
+  "anello:비상장",
+  "openlight:비상장",
+  "erebor:비상장",
+  "twg:비상장"
+ ],
+ "tickers": {
+  "PLTR": {
+   "graph_id": "palantir",
+   "n8": 98.8,
+   "lineage": 98.8,
+   "coalition": 92.1,
+   "outside": false,
+   "raw": 0.5131
+  },
+  "NVDA": {
+   "graph_id": "nvidia",
+   "n8": 97.9,
+   "lineage": 88.8,
+   "coalition": 98.8,
+   "outside": false,
+   "raw": 0.4642
+  },
+  "005930": {
+   "graph_id": "samsung",
+   "n8": 78.1,
+   "lineage": 0.0,
+   "coalition": 71.1,
+   "outside": false,
+   "raw": 0.175
+  },
+  "ORCL": {
+   "graph_id": "oracle",
+   "n8": 69.0,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.125
+  },
+  "TSLA": {
+   "graph_id": "tesla",
+   "n8": 90.9,
+   "lineage": 0.0,
+   "coalition": 82.6,
+   "outside": false,
+   "raw": 0.2375
+  },
+  "ACHR": {
+   "graph_id": "archer",
+   "n8": 88.0,
+   "lineage": 81.4,
+   "coalition": 75.6,
+   "outside": false,
+   "raw": 0.2252
+  },
+  "000660": {
+   "graph_id": "skh",
+   "n8": 49.2,
+   "lineage": 0.0,
+   "coalition": 71.1,
+   "outside": false,
+   "raw": 0.0875
+  },
+  "329180": {
+   "graph_id": "hd",
+   "n8": 74.0,
+   "lineage": 81.4,
+   "coalition": 46.3,
+   "outside": false,
+   "raw": 0.1575
+  },
+  "267250": {
+   "graph_id": "hd",
+   "n8": 74.0,
+   "lineage": 81.4,
+   "coalition": 46.3,
+   "outside": false,
+   "raw": 0.1575
+  },
+  "ONDS": {
+   "graph_id": "ondas",
+   "n8": 34.3,
+   "lineage": 68.2,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "PDYN": {
+   "graph_id": "pdyn",
+   "n8": 71.5,
+   "lineage": 78.1,
+   "coalition": 46.3,
+   "outside": false,
+   "raw": 0.1262
+  },
+  "CRWV": {
+   "graph_id": "coreweave",
+   "n8": 62.0,
+   "lineage": 0.0,
+   "coalition": 82.6,
+   "outside": false,
+   "raw": 0.1125
+  },
+  "NBIS": {
+   "graph_id": "nebius",
+   "n8": 78.1,
+   "lineage": 68.2,
+   "coalition": 82.6,
+   "outside": false,
+   "raw": 0.175
+  },
+  "IONQ": {
+   "graph_id": "ionq",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "INTC": {
+   "graph_id": "intel",
+   "n8": 62.0,
+   "lineage": 0.0,
+   "coalition": 82.6,
+   "outside": false,
+   "raw": 0.1125
+  },
+  "NOK": {
+   "graph_id": "nokia",
+   "n8": 62.0,
+   "lineage": 0.0,
+   "coalition": 82.6,
+   "outside": false,
+   "raw": 0.1125
+  },
+  "035420": {
+   "graph_id": "naver",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "373220": {
+   "graph_id": "lges",
+   "n8": 49.2,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0875
+  },
+  "PYPL": {
+   "graph_id": "paypal",
+   "n8": 93.0,
+   "lineage": 90.5,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.25
+  },
+  "005380": {
+   "graph_id": "hyundai",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "064400": {
+   "graph_id": "lgcns",
+   "n8": 34.3,
+   "lineage": 68.2,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "030200": {
+   "graph_id": "kt",
+   "n8": 34.3,
+   "lineage": 68.2,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "HIMS": {
+   "graph_id": "hims",
+   "n8": 83.9,
+   "lineage": 95.5,
+   "coalition": 43.4,
+   "outside": false,
+   "raw": 0.2113
+  },
+  "LEU": {
+   "graph_id": "leu",
+   "n8": 52.5,
+   "lineage": 79.8,
+   "coalition": 37.6,
+   "outside": false,
+   "raw": 0.0902
+  },
+  "HII": {
+   "graph_id": "hii",
+   "n8": 34.3,
+   "lineage": 68.2,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "VOYG": {
+   "graph_id": "voyager",
+   "n8": 93.8,
+   "lineage": 92.1,
+   "coalition": 74.8,
+   "outside": false,
+   "raw": 0.2586
+  },
+  "RCAT": {
+   "graph_id": "rcat",
+   "n8": 34.3,
+   "lineage": 68.2,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "XE": {
+   "graph_id": "xe",
+   "n8": 55.0,
+   "lineage": 78.9,
+   "coalition": 39.3,
+   "outside": false,
+   "raw": 0.1043
+  },
+  "BBAI": {
+   "graph_id": "bbai",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "VERI": {
+   "graph_id": "veri",
+   "n8": 20.2,
+   "lineage": 61.6,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0438
+  },
+  "ASTS": {
+   "graph_id": "asts",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "RKLB": {
+   "graph_id": "rklb",
+   "n8": 85.5,
+   "lineage": 76.0,
+   "coalition": 93.0,
+   "outside": false,
+   "raw": 0.2161
+  },
+  "APLD": {
+   "graph_id": "apld",
+   "n8": 18.2,
+   "lineage": 0.0,
+   "coalition": 38.4,
+   "outside": false,
+   "raw": 0.0187
+  },
+  "AMZN": {
+   "graph_id": "amazon",
+   "n8": 88.8,
+   "lineage": 88.0,
+   "coalition": 82.6,
+   "outside": false,
+   "raw": 0.2313
+  },
+  "NAUT": {
+   "graph_id": "naut",
+   "n8": 62.0,
+   "lineage": 0.0,
+   "coalition": 82.6,
+   "outside": false,
+   "raw": 0.1125
+  },
+  "RXRX": {
+   "graph_id": "rxrx",
+   "n8": 53.3,
+   "lineage": 0.0,
+   "coalition": 74.0,
+   "outside": false,
+   "raw": 0.0906
+  },
+  "TEM": {
+   "graph_id": "tem",
+   "n8": 72.3,
+   "lineage": 0.0,
+   "coalition": 91.3,
+   "outside": false,
+   "raw": 0.1281
+  },
+  "IBRX": {
+   "graph_id": "ibrx",
+   "n8": 16.9,
+   "lineage": 55.8,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0047
+  },
+  "ABCL": {
+   "graph_id": "abcl",
+   "n8": 18.2,
+   "lineage": 57.4,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0187
+  },
+  "INKT": {
+   "graph_id": "inkt",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "BFLY": {
+   "graph_id": "bfly",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "CAI": {
+   "graph_id": "caris",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "U": {
+   "graph_id": "unity",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "AMBQ": {
+   "graph_id": "ambiq",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "HAWK": {
+   "graph_id": "hawkeye360",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "HTFL": {
+   "graph_id": "heartflow",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "ALMR": {
+   "graph_id": "alamar",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "KTOS": {
+   "graph_id": "kratos",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "PONY": {
+   "graph_id": "pony",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "TWST": {
+   "graph_id": "twst",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "UMAC": {
+   "graph_id": "umac",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "BE": {
+   "graph_id": "bloom",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "SDGR": {
+   "graph_id": "sdgr",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "AEHR": {
+   "graph_id": "aehr",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "NVTS": {
+   "graph_id": "nvts",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "SYM": {
+   "graph_id": "sym",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "AUR": {
+   "graph_id": "aur",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "CRCL": {
+   "graph_id": "crcl",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "QNT": {
+   "graph_id": "qnt",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "FLY": {
+   "graph_id": "fly",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "COIN": {
+   "graph_id": "coinbase",
+   "n8": 95.5,
+   "lineage": 58.3,
+   "coalition": 97.9,
+   "outside": false,
+   "raw": 0.2876
+  },
+  "RXT": {
+   "graph_id": "rxt",
+   "n8": 34.3,
+   "lineage": 68.2,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "SATL": {
+   "graph_id": "satl",
+   "n8": 34.3,
+   "lineage": 68.2,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "NET": {
+   "graph_id": "net",
+   "n8": 78.1,
+   "lineage": 0.0,
+   "coalition": 95.9,
+   "outside": false,
+   "raw": 0.175
+  },
+  "TSM": {
+   "graph_id": "tsmc",
+   "n8": 82.2,
+   "lineage": 0.0,
+   "coalition": 97.1,
+   "outside": false,
+   "raw": 0.2
+  },
+  "MU": {
+   "graph_id": "micron",
+   "n8": 49.2,
+   "lineage": 0.0,
+   "coalition": 71.1,
+   "outside": false,
+   "raw": 0.0875
+  },
+  "2317": {
+   "graph_id": "foxconn",
+   "n8": 49.2,
+   "lineage": 0.0,
+   "coalition": 71.1,
+   "outside": false,
+   "raw": 0.0875
+  },
+  "TMUS": {
+   "graph_id": "tmobile",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "UAL": {
+   "graph_id": "united",
+   "n8": 66.5,
+   "lineage": 59.5,
+   "coalition": 40.1,
+   "outside": false,
+   "raw": 0.1149
+  },
+  "6752": {
+   "graph_id": "panasonic",
+   "n8": 49.2,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0875
+  },
+  "064350": {
+   "graph_id": "rotem",
+   "n8": 56.6,
+   "lineage": 76.0,
+   "coalition": 46.3,
+   "outside": false,
+   "raw": 0.1106
+  },
+  "003490": {
+   "graph_id": "kal",
+   "n8": 56.6,
+   "lineage": 76.0,
+   "coalition": 46.3,
+   "outside": false,
+   "raw": 0.1106
+  },
+  "JOBY": {
+   "graph_id": "joby",
+   "n8": 78.1,
+   "lineage": 0.0,
+   "coalition": 95.9,
+   "outside": false,
+   "raw": 0.175
+  },
+  "COHR": {
+   "graph_id": "cohr",
+   "n8": 62.0,
+   "lineage": 0.0,
+   "coalition": 82.6,
+   "outside": false,
+   "raw": 0.1125
+  },
+  "FROG": {
+   "graph_id": "frog",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "CAMT": {
+   "graph_id": "camt",
+   "n8": 49.2,
+   "lineage": 0.0,
+   "coalition": 71.1,
+   "outside": false,
+   "raw": 0.0875
+  },
+  "NVMI": {
+   "graph_id": "nvmi",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "PDFS": {
+   "graph_id": "pdfs",
+   "n8": 69.0,
+   "lineage": 68.2,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.125
+  },
+  "RMBS": {
+   "graph_id": "rmbs",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "FORM": {
+   "graph_id": "form",
+   "n8": 49.2,
+   "lineage": 0.0,
+   "coalition": 71.1,
+   "outside": false,
+   "raw": 0.0875
+  },
+  "6920": {
+   "graph_id": "lasertec",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "4186": {
+   "graph_id": "tokohka",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "SITM": {
+   "graph_id": "sitm",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "TSEM": {
+   "graph_id": "tsem",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "LSCC": {
+   "graph_id": "lscc",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "GOOGL": {
+   "graph_id": "googl",
+   "n8": 34.3,
+   "lineage": 68.2,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "MSFT": {
+   "graph_id": "msft",
+   "n8": 34.3,
+   "lineage": 68.2,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "CDNS": {
+   "graph_id": "cdns",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "CRWD": {
+   "graph_id": "crwd",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "KLAC": {
+   "graph_id": "klac",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "PANW": {
+   "graph_id": "panw",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "DDOG": {
+   "graph_id": "ddog",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "SNOW": {
+   "graph_id": "snow",
+   "n8": 34.3,
+   "lineage": 68.2,
+   "coalition": 0.0,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "TEAM": {
+   "graph_id": "team",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "ARM": {
+   "graph_id": "arm",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "SNPS": {
+   "graph_id": "snps",
+   "n8": 73.1,
+   "lineage": 0.0,
+   "coalition": 90.5,
+   "outside": false,
+   "raw": 0.1531
+  },
+  "LITE": {
+   "graph_id": "lite",
+   "n8": 62.0,
+   "lineage": 0.0,
+   "coalition": 82.6,
+   "outside": false,
+   "raw": 0.1125
+  },
+  "GENB": {
+   "graph_id": "genb",
+   "n8": 62.0,
+   "lineage": 0.0,
+   "coalition": 82.6,
+   "outside": false,
+   "raw": 0.1125
+  },
+  "SNDK": {
+   "graph_id": "sndk",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "WDC": {
+   "graph_id": "wdc",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "STX": {
+   "graph_id": "stx",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "ASML": {
+   "graph_id": "asml",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "AMAT": {
+   "graph_id": "amat",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "LRCX": {
+   "graph_id": "lrcx",
+   "n8": 0.0,
+   "lineage": 0.0,
+   "coalition": 0.0,
+   "outside": true,
+   "raw": 0.0
+  },
+  "VRT": {
+   "graph_id": "vrt",
+   "n8": 34.3,
+   "lineage": 0.0,
+   "coalition": 59.5,
+   "outside": false,
+   "raw": 0.0625
+  },
+  "GEV": {
+   "graph_id": "gev",
+   "n8": 21.9,
+   "lineage": 60.7,
+   "coalition": 40.9,
+   "outside": false,
+   "raw": 0.0563
+  },
+  "AVGO": {
+   "graph_id": "avgo",
+   "n8": 62.0,
+   "lineage": 0.0,
+   "coalition": 82.6,
+   "outside": false,
+   "raw": 0.1125
+  },
+  "LMT": {
+   "graph_id": "lmt",
+   "n8": 54.1,
+   "lineage": 59.5,
+   "coalition": 68.2,
+   "outside": false,
+   "raw": 0.1006
+  },
+  "RTX": {
+   "graph_id": "rtx",
+   "n8": 56.6,
+   "lineage": 76.0,
+   "coalition": 46.3,
+   "outside": false,
+   "raw": 0.1106
+  },
+  "GD": {
+   "graph_id": "gd",
+   "n8": 74.8,
+   "lineage": 81.4,
+   "coalition": 49.2,
+   "outside": false,
+   "raw": 0.1682
+  }
+ }
+}

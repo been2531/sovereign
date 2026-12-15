@@ -1,0 +1,651 @@
+{
+ "meta": {
+  "generated_from": "Sovereign_Philosophy_Full_Audit_20261210.md 부록 (80종 전수 프록시 표)",
+  "method": "verdicts.json에 이미 있는 필드(해자 점수·확인 범위·해자 컴포넌트·stage/stage_why·caps·needs_review)에 공개된 philosophy_of 규칙을 적용한 프록시 재현. 파이프라인이 출력한 philosophy 필드가 아니다.",
+  "as_of": "2026-12-10",
+  "note": "verdicts.json에 philosophy 필드가 생기면 이 파일은 쓰지 않는다. recheck_list.py가 philosophy를 먼저 본다.",
+  "disclaimer": "리서치 기록이며 투자 권유가 아니다."
+ },
+ "tickers": {
+  "267260": {
+   "confirmed": 4,
+   "score": 31.8,
+   "interval": [
+    17.5,
+    62.5
+   ]
+  },
+  "196170": {
+   "confirmed": 2,
+   "score": 50.0,
+   "interval": [
+    10.0,
+    90.0
+   ]
+  },
+  "377190": {
+   "confirmed": 2,
+   "score": 50.0,
+   "interval": [
+    10.0,
+    90.0
+   ]
+  },
+  "EROC": {
+   "confirmed": 2,
+   "score": 10.0,
+   "interval": [
+    2.5,
+    77.5
+   ]
+  },
+  "011200": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    2.5,
+    97.5
+   ]
+  },
+  "042700": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    2.5,
+    97.5
+   ]
+  },
+  "CRCL": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    2.5,
+    97.5
+   ]
+  },
+  "WS": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    2.5,
+    97.5
+   ]
+  },
+  "RHLD": {
+   "confirmed": 3,
+   "score": 25.0,
+   "interval": [
+    10.0,
+    70.0
+   ]
+  },
+  "ALEC": {
+   "confirmed": 2,
+   "score": 50.0,
+   "interval": [
+    10.0,
+    90.0
+   ]
+  },
+  "NRIX": {
+   "confirmed": 2,
+   "score": 50.0,
+   "interval": [
+    10.0,
+    90.0
+   ]
+  },
+  "URGN": {
+   "confirmed": 2,
+   "score": 21.4,
+   "interval": [
+    7.5,
+    72.5
+   ]
+  },
+  "DJTWW": {
+   "confirmed": 1,
+   "score": 100.0,
+   "interval": [
+    15.0,
+    100.0
+   ]
+  },
+  "IONQ": {
+   "confirmed": 1,
+   "score": 0.0,
+   "interval": [
+    0.0,
+    80.0
+   ]
+  },
+  "PGEN": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "PRME": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "SITM": {
+   "confirmed": 3,
+   "score": 50.0,
+   "interval": [
+    17.5,
+    82.5
+   ]
+  },
+  "FLY": {
+   "confirmed": 2,
+   "score": 50.0,
+   "interval": [
+    10.0,
+    90.0
+   ]
+  },
+  "IREN": {
+   "confirmed": 2,
+   "score": 10.0,
+   "interval": [
+    2.5,
+    77.5
+   ]
+  },
+  "LQDA": {
+   "confirmed": 2,
+   "score": 10.0,
+   "interval": [
+    2.5,
+    77.5
+   ]
+  },
+  "NUVB": {
+   "confirmed": 2,
+   "score": 50.0,
+   "interval": [
+    10.0,
+    90.0
+   ]
+  },
+  "PDYN": {
+   "confirmed": 2,
+   "score": 50.0,
+   "interval": [
+    10.0,
+    90.0
+   ]
+  },
+  "ZYME": {
+   "confirmed": 2,
+   "score": 50.0,
+   "interval": [
+    10.0,
+    90.0
+   ]
+  },
+  "AGIO": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    2.5,
+    97.5
+   ]
+  },
+  "APLD": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    2.5,
+    97.5
+   ]
+  },
+  "BBIO": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    2.5,
+    97.5
+   ]
+  },
+  "FRNM": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    2.5,
+    97.5
+   ]
+  },
+  "HYLN": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    2.5,
+    97.5
+   ]
+  },
+  "KROS": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    2.5,
+    97.5
+   ]
+  },
+  "LUNR": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    2.5,
+    97.5
+   ]
+  },
+  "PTGX": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    7.5,
+    92.5
+   ]
+  },
+  "AEHR": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "STDN": {
+   "confirmed": 2,
+   "score": 50.0,
+   "interval": [
+    10.0,
+    90.0
+   ]
+  },
+  "381970": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    7.5,
+    92.5
+   ]
+  },
+  "FDMT": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    2.5,
+    97.5
+   ]
+  },
+  "NAMSW": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    2.5,
+    97.5
+   ]
+  },
+  "PLSE": {
+   "confirmed": 1,
+   "score": 50.0,
+   "interval": [
+    2.5,
+    97.5
+   ]
+  },
+  "SERV": {
+   "confirmed": 1,
+   "score": 0.0,
+   "interval": [
+    0.0,
+    80.0
+   ]
+  },
+  "000810": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "003550": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "003670": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "005490": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "006800": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "009540": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "010120": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "010130": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "010140": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "010950": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "015760": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "017670": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "018260": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "024110": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "028050": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "033780": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "035420": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "035720": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "042660": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "051910": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "066570": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "086280": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "096770": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "137310": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "138040": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "180640": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "267250": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "272210": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "297090": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "298040": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "307950": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "316140": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "321370": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "329180": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "AUR": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "BCYC": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "CRSP": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "CYTK": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "PRG": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "RXRX": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "WHLRL": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  },
+  "XNCR": {
+   "confirmed": 0,
+   "score": null,
+   "interval": [
+    null,
+    null
+   ]
+  }
+ }
+}

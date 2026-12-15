@@ -1,0 +1,4443 @@
+{
+ "version": "v3",
+ "params": {
+  "CLASS_W": {
+   "own": 1.0,
+   "inv": 0.9,
+   "hold": 0.6,
+   "sup": 0.4,
+   "tie": 0.25,
+   "rel": 0.25
+  },
+  "TW": {
+   "l": 1.0,
+   "p": 0.6,
+   "u": 0.3
+  },
+  "DECAY": 0.5,
+  "ALIAS_FACTOR": 0.8,
+  "W": {
+   "mono": 25,
+   "secret": 20,
+   "sos": 15,
+   "lead": 15,
+   "para": 10,
+   "net": 10,
+   "ai": 5,
+   "gov": 0
+  },
+  "PRIOR": 42.0,
+  "LAMBDA": {
+   "1": 0.5,
+   "2": 1.0,
+   "3": 1.0
+  },
+  "VAL_ONLY_CAP": 65,
+  "GATE_PASS": 45,
+  "GATE_WEAK": 35,
+  "GATE_FACTOR": {
+   "PASS": 1.0,
+   "WEAK": 0.9,
+   "COND": 0.85,
+   "FAIL": 0.6
+  },
+  "PRIVATE_ALT_VAL_MIN": 6,
+  "RISK_FACTOR": 0.85,
+  "TIER_A_MIN_CONF": 3,
+  "CONF_FACTOR": {
+   "A": 1.0,
+   "B": 0.9,
+   "C": 0.8
+  },
+  "KEY_MIX": 0.5,
+  "TYPE_MARGIN": 25,
+  "PRE": {
+   "N8_MIN": 50,
+   "CONF_MIN": 2,
+   "N8_STRICT": 60,
+   "CONF_STRICT": 3,
+   "DD": [
+    -25,
+    -50
+   ],
+   "MCAP_ANCHOR_USD": 100000000000.0
+  }
+ },
+ "overrides": [
+  {
+   "a": "baillie",
+   "b": "spacex",
+   "cls": "hold",
+   "conf": "l",
+   "why": "13F 2026Q2 1위 $7.9B(7.2%) the13f.com ●●○"
+  },
+  {
+   "a": "baillie",
+   "b": "nvidia",
+   "cls": "hold",
+   "conf": "l",
+   "why": "13F 2차 집계(philosophy_review §7) ●○○"
+  },
+  {
+   "a": "baillie",
+   "b": "amazon",
+   "cls": "hold",
+   "conf": "l",
+   "why": "13F 2차 집계(philosophy_review §7) ●○○"
+  },
+  {
+   "a": "baillie",
+   "b": "tesla",
+   "cls": "rel",
+   "conf": "p",
+   "why": "Tesla 전량 매도(Scottish Mortgage 데이터팩) — 이력 엣지 ●●○"
+  },
+  {
+   "a": "ff",
+   "b": "palantir",
+   "cls": "inv",
+   "conf": "p",
+   "why": "Founders Fund의 Palantir 초기 투자 — 2차 서술 ●○○"
+  },
+  {
+   "a": "palantir",
+   "b": "voyager",
+   "cls": "inv",
+   "conf": "p",
+   "why": "Voyager CEO: Palantir는 초기 주주·Starlab 주주(2026Q2 콜)"
+  },
+  {
+   "a": "e8vc",
+   "b": "anduril",
+   "cls": "inv",
+   "conf": "l",
+   "why": "8VC 2019 Series B 합류~Series E 참여 https://www.anduril.com/news/anduril-raises-usd1-48-billion-in-series-e-funding ●●○"
+  },
+  {
+   "a": "e8vc",
+   "b": "erebor",
+   "cls": "inv",
+   "conf": "l",
+   "why": "Erebor $350M(2025-12, Lux 리드) 참여: 8VC https://traded.co/vc/deal/deal-333968/ ●○○ https://www.fintech.am/en/erebor/ ●○○"
+  },
+  {
+   "a": "e8vc",
+   "b": "saronic",
+   "cls": "inv",
+   "conf": "p",
+   "why": "8VC 포트폴리오 목록(집계 사이트)"
+  },
+  {
+   "a": "ff",
+   "b": "erebor",
+   "cls": "inv",
+   "conf": "l",
+   "why": "동일 라운드에 Founders Fund 참여 ●○○"
+  },
+  {
+   "a": "thiel",
+   "b": "erebor",
+   "cls": "inv",
+   "conf": "p",
+   "why": "FF(Thiel) 표기뿐. 개인 직접 투자 근거 없음"
+  }
+ ],
+ "spearman_v2_v3": 0.985645933014354,
+ "ranking": [
+  {
+   "rank": 1,
+   "rank_v2": 1,
+   "rank_cur": 2,
+   "id": "palantir",
+   "name": "Palantir",
+   "tier": "A",
+   "ph": {
+    "pt": 99.58881578947367,
+    "mn": 79.67105263157895,
+    "mx": 99.67105263157895,
+    "conf8": 7,
+    "conf7": 6,
+    "st": {
+     "mono": "확인",
+     "secret": "미확인",
+     "sos": "확인",
+     "lead": "확인",
+     "para": "확인",
+     "ai": "확인",
+     "gov": "확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 2,
+    "raw": 85,
+    "adj": 85.0,
+    "cls": "PASS",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 1.0,
+   "risk": 1.0,
+   "conf_factor": 1.0,
+   "key": 89.6299342105263,
+   "n8": 96.71052631578948,
+   "n_lineage": 99.34210526315789,
+   "n_alliance": 66.44736842105263,
+   "type": "계보형",
+   "listed": true,
+   "direct": [
+    [
+     "thiel",
+     "own",
+     "l"
+    ],
+    [
+     "karp",
+     "own",
+     "l"
+    ],
+    [
+     "ff",
+     "inv",
+     "p"
+    ]
+   ],
+   "reason_vs_v2": "타 기업 변동에 따른 상대 이동"
+  },
+  {
+   "rank": 2,
+   "rank_v2": 2,
+   "rank_cur": 3,
+   "id": "nvidia",
+   "name": "NVIDIA",
+   "tier": "A",
+   "ph": {
+    "pt": 96.29934210526315,
+    "mn": 77.03947368421052,
+    "mx": 97.03947368421052,
+    "conf8": 5,
+    "conf7": 4,
+    "st": {
+     "mono": "확인",
+     "secret": "미확인",
+     "sos": "확인",
+     "lead": "확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": [
+     "ai"
+    ]
+   },
+   "gate": {
+    "n": 2,
+    "raw": 60,
+    "adj": 60.0,
+    "cls": "PASS",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 1.0,
+   "risk": 1.0,
+   "conf_factor": 1.0,
+   "key": 86.66940789473684,
+   "n8": 95.39473684210526,
+   "n_lineage": 74.34210526315789,
+   "n_alliance": 98.02631578947368,
+   "type": "혼합",
+   "listed": true,
+   "direct": [
+    [
+     "huang",
+     "own",
+     "l"
+    ],
+    [
+     "baillie",
+     "hold",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "출처 없는 확인 강등(ai)"
+  },
+  {
+   "rank": 3,
+   "rank_v2": 3,
+   "rank_cur": 4,
+   "id": "spacex",
+   "name": "SpaceX (xAI·X 포함)",
+   "tier": "A",
+   "ph": {
+    "pt": 96.79276315789474,
+    "mn": 77.4342105263158,
+    "mx": 97.4342105263158,
+    "conf8": 5,
+    "conf7": 4,
+    "st": {
+     "mono": "확인",
+     "secret": "미확인",
+     "sos": "확인",
+     "lead": "확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 3,
+    "raw": 43.33333333333333,
+    "adj": 43.33333333333333,
+    "cls": "WEAK",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "fin",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.9,
+   "risk": 1.0,
+   "conf_factor": 1.0,
+   "key": 78.40213815789474,
+   "n8": 99.34210526315789,
+   "n_lineage": 89.47368421052632,
+   "n_alliance": 99.34210526315789,
+   "type": "혼합",
+   "listed": true,
+   "direct": [
+    [
+     "musk",
+     "own",
+     "l"
+    ],
+    [
+     "huang≡nvidia",
+     "inv",
+     "l"
+    ],
+    [
+     "ff",
+     "hold",
+     "l"
+    ],
+    [
+     "a16z",
+     "inv",
+     "l"
+    ],
+    [
+     "baillie",
+     "hold",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "타 기업 변동에 따른 상대 이동"
+  },
+  {
+   "rank": 4,
+   "rank_v2": 6,
+   "rank_cur": 1,
+   "id": "anduril",
+   "name": "Anduril",
+   "tier": "A",
+   "ph": {
+    "pt": 86.75986842105263,
+    "mn": 69.40789473684211,
+    "mx": 89.40789473684212,
+    "conf8": 5,
+    "conf7": 4,
+    "st": {
+     "mono": "확인",
+     "secret": "미확인",
+     "sos": "확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 100,
+    "adj": 65,
+    "cls": "COND",
+    "cap": true,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": false,
+    "alt": true
+   },
+   "gate_factor": 1.0,
+   "risk": 1.0,
+   "conf_factor": 1.0,
+   "key": 78.08388157894737,
+   "n8": 94.07894736842105,
+   "n_lineage": 95.39473684210526,
+   "n_alliance": 79.60526315789474,
+   "type": "혼합",
+   "listed": false,
+   "direct": [
+    [
+     "ff",
+     "inv",
+     "l"
+    ],
+    [
+     "e8vc",
+     "inv",
+     "l"
+    ],
+    [
+     "a16z",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "게이트 ×0.85→×1.00(비상장 대체 증명)"
+  },
+  {
+   "rank": 5,
+   "rank_v2": 4,
+   "rank_cur": 5,
+   "id": "hii",
+   "name": "HII (Huntington Ingalls)",
+   "tier": "A",
+   "ph": {
+    "pt": 79.76973684210526,
+    "mn": 63.815789473684205,
+    "mx": 83.8157894736842,
+    "conf8": 4,
+    "conf7": 4,
+    "st": {
+     "mono": "확인",
+     "secret": "미확인",
+     "sos": "확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 3,
+    "raw": 50,
+    "adj": 50.0,
+    "cls": "PASS",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "fin",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 1.0,
+   "risk": 1.0,
+   "conf_factor": 1.0,
+   "key": 71.79276315789474,
+   "n8": 38.1578947368421,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 34.21052631578947,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "타 기업 변동에 따른 상대 이동"
+  },
+  {
+   "rank": 6,
+   "rank_v2": 5,
+   "rank_cur": 10,
+   "id": "tesla",
+   "name": "Tesla",
+   "tier": "A",
+   "ph": {
+    "pt": 77.13815789473685,
+    "mn": 61.71052631578947,
+    "mx": 81.71052631578948,
+    "conf8": 4,
+    "conf7": 3,
+    "st": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "확인",
+     "lead": "확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 2,
+    "raw": 45,
+    "adj": 45.0,
+    "cls": "PASS",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 1.0,
+   "risk": 1.0,
+   "conf_factor": 1.0,
+   "key": 69.42434210526316,
+   "n8": 67.10526315789474,
+   "n_lineage": 83.55263157894737,
+   "n_alliance": 49.3421052631579,
+   "type": "계보형",
+   "listed": true,
+   "direct": [
+    [
+     "musk",
+     "own",
+     "l"
+    ],
+    [
+     "baillie",
+     "rel",
+     "p"
+    ]
+   ],
+   "reason_vs_v2": "N8 47→67(엣지 규칙·보강)"
+  },
+  {
+   "rank": 7,
+   "rank_v2": 8,
+   "rank_cur": 24,
+   "id": "anthropic",
+   "name": "Anthropic",
+   "tier": "B",
+   "ph": {
+    "pt": 76.5625,
+    "mn": 61.25,
+    "mx": 81.25,
+    "conf8": 3,
+    "conf7": 2,
+    "st": {
+     "mono": "확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "불리",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 10,
+    "adj": 26.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": false,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.9,
+   "key": 52.71328125,
+   "n8": 87.5,
+   "n_lineage": 67.10526315789474,
+   "n_alliance": 90.13157894736842,
+   "type": "혼합",
+   "listed": false,
+   "direct": [
+    [
+     "musk",
+     "tie",
+     "l"
+    ],
+    [
+     "huang≡nvidia",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 2/7 → 신뢰 ×0.9"
+  },
+  {
+   "rank": 8,
+   "rank_v2": 7,
+   "rank_cur": 11,
+   "id": "voyager",
+   "name": "Voyager Technologies",
+   "tier": "B",
+   "ph": {
+    "pt": 58.223684210526315,
+    "mn": 58.223684210526315,
+    "mx": 58.223684210526315,
+    "conf8": 2,
+    "conf7": 2,
+    "st": {
+     "mono": "부분확인",
+     "secret": "부분확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "excl_secret": false,
+    "downgraded": [
+     "secret"
+    ]
+   },
+   "gate": {
+    "n": 3,
+    "raw": 50,
+    "adj": 50.0,
+    "cls": "PASS",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "fin",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 1.0,
+   "risk": 1.0,
+   "conf_factor": 0.9,
+   "key": 52.401315789473685,
+   "n8": 82.23684210526316,
+   "n_lineage": 75.65789473684211,
+   "n_alliance": 55.921052631578945,
+   "type": "혼합",
+   "listed": true,
+   "direct": [
+    [
+     "karp≡palantir",
+     "inv",
+     "p"
+    ]
+   ],
+   "reason_vs_v2": "철학 68→58 / 출처 없는 확인 강등(secret) / 확인 2/7 → 신뢰 ×0.9"
+  },
+  {
+   "rank": 9,
+   "rank_v2": 9,
+   "rank_cur": 13,
+   "id": "skh",
+   "name": "SK하이닉스",
+   "tier": "B",
+   "ph": {
+    "pt": 67.5,
+    "mn": 67.5,
+    "mx": 67.5,
+    "conf8": 2,
+    "conf7": 2,
+    "st": {
+     "mono": "확인",
+     "secret": "부분확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": false,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.9,
+   "key": 51.6375,
+   "n8": 50.0,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 70.39473684210526,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 2/7 → 신뢰 ×0.9"
+  },
+  {
+   "rank": 10,
+   "rank_v2": 16,
+   "rank_cur": 40,
+   "id": "nokia",
+   "name": "Nokia",
+   "tier": "C",
+   "ph": {
+    "pt": 57.5,
+    "mn": 57.5,
+    "mx": 57.5,
+    "conf8": 2,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "부분확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "excl_secret": false,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 20,
+    "adj": 31.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 39.1,
+   "n8": 75.0,
+   "n_lineage": 67.10526315789474,
+   "n_alliance": 90.13157894736842,
+   "type": "혼합",
+   "listed": true,
+   "direct": [
+    [
+     "huang≡nvidia",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 11,
+   "rank_v2": 15,
+   "rank_cur": 17,
+   "id": "samsung",
+   "name": "삼성전자",
+   "tier": "C",
+   "ph": {
+    "pt": 55.98684210526316,
+    "mn": 55.98684210526316,
+    "mx": 55.98684210526316,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "부분확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": false,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 38.07105263157895,
+   "n8": 59.86842105263158,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 70.39473684210526,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [
+    [
+     "musk",
+     "sup",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "N8 77→60(엣지 규칙·보강) / 확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 12,
+   "rank_v2": 10,
+   "rank_cur": 12,
+   "id": "xe",
+   "name": "X-Energy",
+   "tier": "C",
+   "ph": {
+    "pt": 52.38486842105262,
+    "mn": 41.9078947368421,
+    "mx": 61.9078947368421,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 3,
+    "raw": 56.66666666666667,
+    "adj": 56.66666666666667,
+    "cls": "PASS",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "fin",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 1.0,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 37.71710526315789,
+   "n8": 19.07894736842105,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "공급·제휴형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 13,
+   "rank_v2": 17,
+   "rank_cur": 23,
+   "id": "hd",
+   "name": "HD현대중공업 / HD현대",
+   "tier": "C",
+   "ph": {
+    "pt": 55.32894736842106,
+    "mn": 55.32894736842106,
+    "mx": 55.32894736842106,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "부분확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": false,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 37.62368421052633,
+   "n8": 53.28947368421053,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 45.39473684210526,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 14,
+   "rank_v2": 11,
+   "rank_cur": 19,
+   "id": "nebius",
+   "name": "Nebius",
+   "tier": "C",
+   "ph": {
+    "pt": 60.773026315789465,
+    "mn": 48.618421052631575,
+    "mx": 68.61842105263158,
+    "conf8": 2,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 37.193092105263155,
+   "n8": 86.1842105263158,
+   "n_lineage": 67.10526315789474,
+   "n_alliance": 90.13157894736842,
+   "type": "혼합",
+   "listed": true,
+   "direct": [
+    [
+     "huang≡nvidia",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 15,
+   "rank_v2": 13,
+   "rank_cur": 20,
+   "id": "method",
+   "name": "Method Security",
+   "tier": "C",
+   "ph": {
+    "pt": 58.79934210526316,
+    "mn": 47.03947368421053,
+    "mx": 67.03947368421052,
+    "conf8": 2,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": false,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 35.985197368421055,
+   "n8": 70.39473684210526,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 79.60526315789474,
+   "type": "동맹형",
+   "listed": false,
+   "direct": [
+    [
+     "a16z",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 16,
+   "rank_v2": 24,
+   "rank_cur": 6,
+   "id": "saronic",
+   "name": "Saronic",
+   "tier": "B",
+   "ph": {
+    "pt": 44.325657894736835,
+    "mn": 35.46052631578947,
+    "mx": 80.46052631578948,
+    "conf8": 2,
+    "conf7": 2,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 90,
+    "adj": 65,
+    "cls": "COND",
+    "cap": true,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": false,
+    "alt": true
+   },
+   "gate_factor": 1.0,
+   "risk": 1.0,
+   "conf_factor": 0.9,
+   "key": 35.903782894736835,
+   "n8": 79.60526315789474,
+   "n_lineage": 80.92105263157895,
+   "n_alliance": 52.63157894736842,
+   "type": "계보형",
+   "listed": false,
+   "direct": [
+    [
+     "e8vc",
+     "inv",
+     "p"
+    ]
+   ],
+   "reason_vs_v2": "게이트 ×0.85→×1.00(비상장 대체 증명) / 확인 2/7 → 신뢰 ×0.9"
+  },
+  {
+   "rank": 17,
+   "rank_v2": 12,
+   "rank_cur": 16,
+   "id": "armada",
+   "name": "Armada (Armada AI)",
+   "tier": "C",
+   "ph": {
+    "pt": 58.63486842105262,
+    "mn": 46.9078947368421,
+    "mx": 66.90789473684211,
+    "conf8": 2,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": false,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 35.88453947368421,
+   "n8": 69.07894736842105,
+   "n_lineage": 78.28947368421052,
+   "n_alliance": 34.21052631578947,
+   "type": "계보형",
+   "listed": false,
+   "direct": [
+    [
+     "ff",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "N8 81→69(엣지 규칙·보강) / 확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 18,
+   "rank_v2": 14,
+   "rank_cur": 21,
+   "id": "nominal",
+   "name": "Nominal",
+   "tier": "C",
+   "ph": {
+    "pt": 58.141447368421055,
+    "mn": 46.51315789473684,
+    "mx": 66.51315789473685,
+    "conf8": 2,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": false,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 35.58256578947368,
+   "n8": 65.13157894736842,
+   "n_lineage": 78.28947368421052,
+   "n_alliance": 45.39473684210526,
+   "type": "계보형",
+   "listed": false,
+   "direct": [
+    [
+     "ff",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 19,
+   "rank_v2": 29,
+   "rank_cur": 8,
+   "id": "varda",
+   "name": "Varda Space",
+   "tier": "B",
+   "ph": {
+    "pt": 42.10526315789473,
+    "mn": 33.68421052631579,
+    "mx": 78.6842105263158,
+    "conf8": 3,
+    "conf7": 2,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 90,
+    "adj": 65,
+    "cls": "COND",
+    "cap": true,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": false,
+    "alt": true
+   },
+   "gate_factor": 1.0,
+   "risk": 1.0,
+   "conf_factor": 0.9,
+   "key": 34.10526315789473,
+   "n8": 61.8421052631579,
+   "n_lineage": 83.55263157894737,
+   "n_alliance": 13.81578947368421,
+   "type": "계보형",
+   "listed": false,
+   "direct": [
+    [
+     "ff",
+     "own",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "N8 47→62(엣지 규칙·보강) / 게이트 ×0.85→×1.00(비상장 대체 증명) / 확인 2/7 → 신뢰 ×0.9"
+  },
+  {
+   "rank": 20,
+   "rank_v2": 18,
+   "rank_cur": 22,
+   "id": "lges",
+   "name": "LG에너지솔루션",
+   "tier": "C",
+   "ph": {
+    "pt": 52.96052631578948,
+    "mn": 42.36842105263158,
+    "mx": 62.36842105263158,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 32.41184210526316,
+   "n8": 23.68421052631579,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "공급·제휴형",
+   "listed": true,
+   "direct": [
+    [
+     "musk",
+     "sup",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 21,
+   "rank_v2": 26,
+   "rank_cur": 7,
+   "id": "hadrian",
+   "name": "Hadrian",
+   "tier": "B",
+   "ph": {
+    "pt": 39.88486842105263,
+    "mn": 31.907894736842103,
+    "mx": 76.90789473684211,
+    "conf8": 2,
+    "conf7": 2,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 90,
+    "adj": 65,
+    "cls": "COND",
+    "cap": true,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": false,
+    "alt": true
+   },
+   "gate_factor": 1.0,
+   "risk": 1.0,
+   "conf_factor": 0.9,
+   "key": 32.30674342105264,
+   "n8": 44.078947368421055,
+   "n_lineage": 73.02631578947368,
+   "n_alliance": 52.63157894736842,
+   "type": "혼합",
+   "listed": false,
+   "direct": [
+    [
+     "ff",
+     "rel",
+     "u"
+    ]
+   ],
+   "reason_vs_v2": "N8 61→44(엣지 규칙·보강) / 게이트 ×0.85→×1.00(비상장 대체 증명) / 확인 2/7 → 신뢰 ×0.9"
+  },
+  {
+   "rank": 22,
+   "rank_v2": 20,
+   "rank_cur": 32,
+   "id": "oracle",
+   "name": "Oracle",
+   "tier": "B",
+   "ph": {
+    "pt": 44.67105263157894,
+    "mn": 44.67105263157894,
+    "mx": 44.67105263157894,
+    "conf8": 2,
+    "conf7": 2,
+    "st": {
+     "mono": "부분확인",
+     "secret": "불리",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "excl_secret": false,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 2,
+    "raw": 35,
+    "adj": 35.0,
+    "cls": "WEAK",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "fin",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.9,
+   "risk": 0.85,
+   "conf_factor": 0.9,
+   "key": 30.7560197368421,
+   "n8": 46.71052631578947,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 60.526315789473685,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [
+    [
+     "musk",
+     "tie",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "N8 57→47(엣지 규칙·보강) / critique ×0.85 / 확인 2/7 → 신뢰 ×0.9"
+  },
+  {
+   "rank": 23,
+   "rank_v2": 19,
+   "rank_cur": 14,
+   "id": "leu",
+   "name": "Centrus Energy",
+   "tier": "C",
+   "ph": {
+    "pt": 70.39473684210526,
+    "mn": 56.315789473684205,
+    "mx": 76.3157894736842,
+    "conf8": 4,
+    "conf7": 4,
+    "st": {
+     "mono": "확인",
+     "secret": "미확인",
+     "sos": "확인",
+     "lead": "불리",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 2,
+    "raw": 35,
+    "adj": 35.0,
+    "cls": "FAIL",
+    "cap": false,
+    "badfin": true,
+    "axes": [
+     "fin",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.6,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 30.41052631578947,
+   "n8": 38.1578947368421,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 34.21052631578947,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "N8 49→38(엣지 규칙·보강) / 확인 4/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 24,
+   "rank_v2": 33,
+   "rank_cur": 9,
+   "id": "scale",
+   "name": "Scale AI",
+   "tier": "C",
+   "ph": {
+    "pt": 39.473684210526315,
+    "mn": 31.57894736842105,
+    "mx": 76.57894736842105,
+    "conf8": 2,
+    "conf7": 1,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 90,
+    "adj": 65,
+    "cls": "COND",
+    "cap": true,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": false,
+    "alt": true
+   },
+   "gate_factor": 1.0,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 28.42105263157895,
+   "n8": 90.78947368421052,
+   "n_lineage": 86.84210526315789,
+   "n_alliance": 90.13157894736842,
+   "type": "혼합",
+   "listed": false,
+   "direct": [
+    [
+     "huang≡nvidia",
+     "inv",
+     "l"
+    ],
+    [
+     "ff",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "게이트 ×0.85→×1.00(비상장 대체 증명) / 확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 25,
+   "rank_v2": 22,
+   "rank_cur": 18,
+   "id": "openai",
+   "name": "OpenAI",
+   "tier": "C",
+   "ph": {
+    "pt": 45.9703947368421,
+    "mn": 36.776315789473685,
+    "mx": 81.77631578947368,
+    "conf8": 2,
+    "conf7": 1,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 50,
+    "adj": 46.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": false,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 28.133881578947367,
+   "n8": 92.76315789473684,
+   "n_lineage": 89.47368421052632,
+   "n_alliance": 90.13157894736842,
+   "type": "혼합",
+   "listed": false,
+   "direct": [
+    [
+     "musk",
+     "own",
+     "l"
+    ],
+    [
+     "huang≡nvidia",
+     "inv",
+     "l"
+    ],
+    [
+     "a16z",
+     "rel",
+     "p"
+    ]
+   ],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 26,
+   "rank_v2": 27,
+   "rank_cur": 28,
+   "id": "lgcns",
+   "name": "LG CNS",
+   "tier": "C",
+   "ph": {
+    "pt": 41.315789473684205,
+    "mn": 41.315789473684205,
+    "mx": 66.31578947368422,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "미확인",
+     "secret": "부분확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": false,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": true
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 28.094736842105263,
+   "n8": 38.1578947368421,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 34.21052631578947,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 27,
+   "rank_v2": 23,
+   "rank_cur": 25,
+   "id": "crusoe",
+   "name": "Crusoe",
+   "tier": "C",
+   "ph": {
+    "pt": 45.723684210526315,
+    "mn": 36.578947368421055,
+    "mx": 81.57894736842105,
+    "conf8": 2,
+    "conf7": 1,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": false,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 27.982894736842105,
+   "n8": 90.78947368421052,
+   "n_lineage": 86.84210526315789,
+   "n_alliance": 90.13157894736842,
+   "type": "혼합",
+   "listed": false,
+   "direct": [
+    [
+     "huang≡nvidia",
+     "inv",
+     "l"
+    ],
+    [
+     "ff",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 28,
+   "rank_v2": 21,
+   "rank_cur": 29,
+   "id": "coreweave",
+   "name": "CoreWeave",
+   "tier": "C",
+   "ph": {
+    "pt": 40.0,
+    "mn": 40.0,
+    "mx": 40.0,
+    "conf8": 2,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "불리",
+     "sos": "부분확인",
+     "lead": "불리",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "excl_secret": false,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 3,
+    "raw": 46.66666666666667,
+    "adj": 46.66666666666667,
+    "cls": "PASS",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "fin",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 1.0,
+   "risk": 0.85,
+   "conf_factor": 0.8,
+   "key": 27.200000000000003,
+   "n8": 75.0,
+   "n_lineage": 67.10526315789474,
+   "n_alliance": 90.13157894736842,
+   "type": "혼합",
+   "listed": true,
+   "direct": [
+    [
+     "huang≡nvidia",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "critique ×0.85 / 확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 29,
+   "rank_v2": 25,
+   "rank_cur": 26,
+   "id": "hyundai",
+   "name": "현대자동차그룹",
+   "tier": "C",
+   "ph": {
+    "pt": 44.078947368421055,
+    "mn": 35.26315789473684,
+    "mx": 55.26315789473684,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "불리",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 26.976315789473684,
+   "n8": 27.63157894736842,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 60.526315789473685,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 30,
+   "rank_v2": 41,
+   "rank_cur": 39,
+   "id": "amazon",
+   "name": "Amazon",
+   "tier": "B",
+   "ph": {
+    "pt": 31.99013157894737,
+    "mn": 25.592105263157897,
+    "mx": 85.59210526315788,
+    "conf8": 2,
+    "conf7": 2,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 2,
+    "raw": 45,
+    "adj": 45.0,
+    "cls": "PASS",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 1.0,
+   "risk": 1.0,
+   "conf_factor": 0.9,
+   "key": 25.91200657894737,
+   "n8": 55.921052631578945,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 75.0,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [
+    [
+     "baillie",
+     "hold",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "철학 29→32 / N8 28→56(엣지 규칙·보강) / 확인 2/7 → 신뢰 ×0.9"
+  },
+  {
+   "rank": 31,
+   "rank_v2": 39,
+   "rank_cur": 15,
+   "id": "generalmatter",
+   "name": "General Matter",
+   "tier": "C",
+   "ph": {
+    "pt": 35.85526315789473,
+    "mn": 28.684210526315788,
+    "mx": 73.6842105263158,
+    "conf8": 1,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 70,
+    "adj": 56.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": false,
+    "alt": true
+   },
+   "gate_factor": 1.0,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 25.81578947368421,
+   "n8": 61.8421052631579,
+   "n_lineage": 83.55263157894737,
+   "n_alliance": 13.81578947368421,
+   "type": "계보형",
+   "listed": false,
+   "direct": [
+    [
+     "ff",
+     "own",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "N8 47→62(엣지 규칙·보강) / 게이트 ×0.85→×1.00(비상장 대체 증명) / 확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 32,
+   "rank_v2": 28,
+   "rank_cur": 27,
+   "id": "intel",
+   "name": "Intel",
+   "tier": "C",
+   "ph": {
+    "pt": 59.375,
+    "mn": 47.5,
+    "mx": 67.5,
+    "conf8": 2,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 3,
+    "raw": 30,
+    "adj": 30.0,
+    "cls": "FAIL",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "fin",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.6,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 25.650000000000002,
+   "n8": 75.0,
+   "n_lineage": 67.10526315789474,
+   "n_alliance": 90.13157894736842,
+   "type": "혼합",
+   "listed": true,
+   "direct": [
+    [
+     "huang≡nvidia",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 33,
+   "rank_v2": 42,
+   "rank_cur": 30,
+   "id": "ondas",
+   "name": "Ondas",
+   "tier": "B",
+   "ph": {
+    "pt": 46.315789473684205,
+    "mn": 46.315789473684205,
+    "mx": 46.315789473684205,
+    "conf8": 2,
+    "conf7": 2,
+    "st": {
+     "mono": "부분확인",
+     "secret": "부분확인",
+     "sos": "부분확인",
+     "lead": "불리",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "excl_secret": false,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 3,
+    "raw": 35,
+    "adj": 35.0,
+    "cls": "FAIL",
+    "cap": false,
+    "badfin": true,
+    "axes": [
+     "growth",
+     "fin",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.6,
+   "risk": 1.0,
+   "conf_factor": 0.9,
+   "key": 25.010526315789473,
+   "n8": 38.1578947368421,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 34.21052631578947,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 2/7 → 신뢰 ×0.9"
+  },
+  {
+   "rank": 34,
+   "rank_v2": 31,
+   "rank_cur": 33,
+   "id": "cohr",
+   "name": "Coherent",
+   "tier": "C",
+   "ph": {
+    "pt": 40.625,
+    "mn": 32.5,
+    "mx": 82.5,
+    "conf8": 2,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 24.8625,
+   "n8": 75.0,
+   "n_lineage": 67.10526315789474,
+   "n_alliance": 90.13157894736842,
+   "type": "혼합",
+   "listed": true,
+   "direct": [
+    [
+     "huang≡nvidia",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 35,
+   "rank_v2": 32,
+   "rank_cur": 34,
+   "id": "lite",
+   "name": "Lumentum",
+   "tier": "C",
+   "ph": {
+    "pt": 40.625,
+    "mn": 32.5,
+    "mx": 82.5,
+    "conf8": 2,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 24.8625,
+   "n8": 75.0,
+   "n_lineage": 67.10526315789474,
+   "n_alliance": 90.13157894736842,
+   "type": "혼합",
+   "listed": true,
+   "direct": [
+    [
+     "huang≡nvidia",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 36,
+   "rank_v2": 36,
+   "rank_cur": 31,
+   "id": "naver",
+   "name": "NAVER",
+   "tier": "C",
+   "ph": {
+    "pt": 37.828947368421055,
+    "mn": 30.263157894736842,
+    "mx": 75.26315789473685,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": true
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 23.151315789473685,
+   "n8": 27.63157894736842,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 60.526315789473685,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 37,
+   "rank_v2": 37,
+   "rank_cur": 44,
+   "id": "figure",
+   "name": "Figure AI",
+   "tier": "C",
+   "ph": {
+    "pt": 37.5,
+    "mn": 30.0,
+    "mx": 75.0,
+    "conf8": 1,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "부분확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 22.950000000000003,
+   "n8": 75.0,
+   "n_lineage": 67.10526315789474,
+   "n_alliance": 90.13157894736842,
+   "type": "혼합",
+   "listed": false,
+   "direct": [
+    [
+     "huang≡nvidia",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 38,
+   "rank_v2": 34,
+   "rank_cur": 35,
+   "id": "foxconn",
+   "name": "Foxconn",
+   "tier": "C",
+   "ph": {
+    "pt": 37.5,
+    "mn": 30.0,
+    "mx": 80.0,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 22.950000000000003,
+   "n8": 50.0,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 70.39473684210526,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 39,
+   "rank_v2": 30,
+   "rank_cur": 50,
+   "id": "archer",
+   "name": "Archer Aviation",
+   "tier": "C",
+   "ph": {
+    "pt": 38.881578947368425,
+    "mn": 38.881578947368425,
+    "mx": 38.881578947368425,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "불리",
+     "sos": "부분확인",
+     "lead": "불리",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": false,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 20,
+    "adj": 31.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "fin"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 0.85,
+   "conf_factor": 0.8,
+   "key": 22.473552631578947,
+   "n8": 63.81578947368421,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 65.13157894736842,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "N8 74→64(엣지 규칙·보강) / critique ×0.85 / 확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 40,
+   "rank_v2": 38,
+   "rank_cur": 37,
+   "id": "rxt",
+   "name": "Rackspace Technology",
+   "tier": "C",
+   "ph": {
+    "pt": 36.01973684210526,
+    "mn": 28.81578947368421,
+    "mx": 78.8157894736842,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 22.04407894736842,
+   "n8": 38.1578947368421,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 34.21052631578947,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 41,
+   "rank_v2": 35,
+   "rank_cur": 36,
+   "id": "snps",
+   "name": "Synopsys",
+   "tier": "C",
+   "ph": {
+    "pt": 35.2796052631579,
+    "mn": 28.223684210526315,
+    "mx": 78.22368421052632,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 21.591118421052634,
+   "n8": 32.23684210526316,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 60.526315789473685,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "N8 51→32(엣지 규칙·보강) / 확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 42,
+   "rank_v2": 40,
+   "rank_cur": 38,
+   "id": "panasonic",
+   "name": "Panasonic",
+   "tier": "C",
+   "ph": {
+    "pt": 34.21052631578947,
+    "mn": 27.36842105263158,
+    "mx": 77.36842105263158,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "부분확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 20.93684210526316,
+   "n8": 23.68421052631579,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "공급·제휴형",
+   "listed": true,
+   "direct": [
+    [
+     "musk",
+     "sup",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 43,
+   "rank_v2": 43,
+   "rank_cur": 42,
+   "id": "twg",
+   "name": "TWG Global",
+   "tier": "C",
+   "ph": {
+    "pt": 31.82565789473684,
+    "mn": 25.46052631578947,
+    "mx": 70.46052631578948,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "불리",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": false,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 19.477302631578947,
+   "n8": 54.60526315789474,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 34.21052631578947,
+   "type": "동맹형",
+   "listed": false,
+   "direct": [
+    [
+     "musk",
+     "tie",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 44,
+   "rank_v2": 45,
+   "rank_cur": 43,
+   "id": "veri",
+   "name": "Veritone",
+   "tier": "B",
+   "ph": {
+    "pt": 41.11842105263158,
+    "mn": 41.11842105263158,
+    "mx": 41.11842105263158,
+    "conf8": 2,
+    "conf7": 2,
+    "st": {
+     "mono": "부분확인",
+     "secret": "불리",
+     "sos": "부분확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "excl_secret": false,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 3,
+    "raw": 30,
+    "adj": 30.0,
+    "cls": "FAIL",
+    "cap": false,
+    "badfin": true,
+    "axes": [
+     "growth",
+     "fin",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.6,
+   "risk": 0.85,
+   "conf_factor": 0.9,
+   "key": 18.873355263157897,
+   "n8": 11.18421052631579,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "공급·제휴형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "critique ×0.85 / 확인 2/7 → 신뢰 ×0.9"
+  },
+  {
+   "rank": 45,
+   "rank_v2": 44,
+   "rank_cur": 46,
+   "id": "kt",
+   "name": "KT",
+   "tier": "C",
+   "ph": {
+    "pt": 29.76973684210526,
+    "mn": 23.81578947368421,
+    "mx": 83.8157894736842,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": true
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 18.21907894736842,
+   "n8": 38.1578947368421,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 34.21052631578947,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 46,
+   "rank_v2": 46,
+   "rank_cur": 51,
+   "id": "hims",
+   "name": "Hims & Hers Health",
+   "tier": "C",
+   "ph": {
+    "pt": 25.74013157894737,
+    "mn": 20.592105263157897,
+    "mx": 85.59210526315788,
+    "conf8": 1,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 2,
+    "raw": 35,
+    "adj": 35.0,
+    "cls": "WEAK",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "fin"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.9,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 16.679605263157896,
+   "n8": 80.92105263157895,
+   "n_lineage": 91.44736842105263,
+   "n_alliance": 54.60526315789474,
+   "type": "계보형",
+   "listed": true,
+   "direct": [
+    [
+     "ff",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 47,
+   "rank_v2": 48,
+   "rank_cur": 60,
+   "id": "naut",
+   "name": "Nautilus Biotechnology",
+   "tier": "C",
+   "ph": {
+    "pt": 33.28947368421053,
+    "mn": 33.28947368421053,
+    "mx": 78.28947368421052,
+    "conf8": 2,
+    "conf7": 1,
+    "st": {
+     "mono": "미확인",
+     "secret": "부분확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "excl_secret": false,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 2,
+    "raw": 10,
+    "adj": 10.0,
+    "cls": "FAIL",
+    "cap": false,
+    "badfin": true,
+    "axes": [
+     "growth",
+     "fin"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.6,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 15.978947368421053,
+   "n8": 57.89473684210526,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 79.60526315789474,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [
+    [
+     "a16z",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "N8 33→58(엣지 규칙·보강) / 확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 48,
+   "rank_v2": 55,
+   "rank_cur": 47,
+   "id": "rcat",
+   "name": "Red Cat",
+   "tier": "B",
+   "ph": {
+    "pt": 26.31578947368421,
+    "mn": 26.31578947368421,
+    "mx": 66.31578947368422,
+    "conf8": 2,
+    "conf7": 2,
+    "st": {
+     "mono": "미확인",
+     "secret": "부분확인",
+     "sos": "미확인",
+     "lead": "불리",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "확인",
+     "net": "부분확인"
+    },
+    "excl_secret": false,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 3,
+    "raw": 35,
+    "adj": 35.0,
+    "cls": "FAIL",
+    "cap": false,
+    "badfin": true,
+    "axes": [
+     "growth",
+     "fin",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.6,
+   "risk": 1.0,
+   "conf_factor": 0.9,
+   "key": 14.210526315789473,
+   "n8": 38.1578947368421,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 34.21052631578947,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 2/7 → 신뢰 ×0.9"
+  },
+  {
+   "rank": 49,
+   "rank_v2": 47,
+   "rank_cur": 41,
+   "id": "tem",
+   "name": "Tempus AI",
+   "tier": "C",
+   "ph": {
+    "pt": 22.532894736842106,
+    "mn": 18.026315789473685,
+    "mx": 83.02631578947368,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 50,
+    "adj": 46.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 13.79013157894737,
+   "n8": 5.2631578947368425,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "공급·제휴형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 50,
+   "rank_v2": 49,
+   "rank_cur": 64,
+   "id": "erebor",
+   "name": "Erebor Bank",
+   "tier": "C",
+   "ph": {
+    "pt": 21.628289473684212,
+    "mn": 17.30263157894737,
+    "mx": 77.30263157894737,
+    "conf8": 1,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "불리",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 13.236513157894738,
+   "n8": 98.02631578947368,
+   "n_lineage": 98.02631578947368,
+   "n_alliance": 79.60526315789474,
+   "type": "혼합",
+   "listed": false,
+   "direct": [
+    [
+     "thiel",
+     "inv",
+     "p"
+    ],
+    [
+     "ff",
+     "inv",
+     "l"
+    ],
+    [
+     "e8vc",
+     "inv",
+     "l"
+    ],
+    [
+     "a16z",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 51,
+   "rank_v2": 50,
+   "rank_cur": 48,
+   "id": "paypal",
+   "name": "PayPal",
+   "tier": "C",
+   "ph": {
+    "pt": 20.476973684210527,
+    "mn": 16.38157894736842,
+    "mx": 76.38157894736842,
+    "conf8": 1,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "불리",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 40,
+    "adj": 41.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 12.531907894736841,
+   "n8": 88.8157894736842,
+   "n_lineage": 96.71052631578948,
+   "n_alliance": 13.81578947368421,
+   "type": "계보형",
+   "listed": true,
+   "direct": [
+    [
+     "thiel",
+     "own",
+     "l"
+    ],
+    [
+     "musk",
+     "own",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 52,
+   "rank_v2": 53,
+   "rank_cur": 53,
+   "id": "rxrx",
+   "name": "Recursion Pharmaceuticals",
+   "tier": "C",
+   "ph": {
+    "pt": 28.45394736842105,
+    "mn": 22.763157894736842,
+    "mx": 82.76315789473685,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 3,
+    "raw": 23.333333333333336,
+    "adj": 23.333333333333336,
+    "cls": "FAIL",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "fin",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.6,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 12.292105263157893,
+   "n8": 27.63157894736842,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 60.526315789473685,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 53,
+   "rank_v2": 51,
+   "rank_cur": 56,
+   "id": "boring",
+   "name": "The Boring Company",
+   "tier": "C",
+   "ph": {
+    "pt": 19.901315789473685,
+    "mn": 15.921052631578949,
+    "mx": 75.92105263157895,
+    "conf8": 1,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "불리",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 12.179605263157896,
+   "n8": 84.21052631578948,
+   "n_lineage": 93.42105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "계보형",
+   "listed": false,
+   "direct": [
+    [
+     "musk",
+     "own",
+     "l"
+    ],
+    [
+     "ff",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 54,
+   "rank_v2": 52,
+   "rank_cur": 57,
+   "id": "neuralink",
+   "name": "Neuralink",
+   "tier": "C",
+   "ph": {
+    "pt": 19.901315789473685,
+    "mn": 15.921052631578949,
+    "mx": 75.92105263157895,
+    "conf8": 1,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "불리",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 12.179605263157896,
+   "n8": 84.21052631578948,
+   "n_lineage": 93.42105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "계보형",
+   "listed": false,
+   "direct": [
+    [
+     "musk",
+     "own",
+     "l"
+    ],
+    [
+     "ff",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 55,
+   "rank_v2": 54,
+   "rank_cur": 49,
+   "id": "ibrx",
+   "name": "ImmunityBio",
+   "tier": "C",
+   "ph": {
+    "pt": 16.282894736842106,
+    "mn": 13.026315789473685,
+    "mx": 78.02631578947368,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 2,
+    "raw": 45,
+    "adj": 45.0,
+    "cls": "PASS",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "fin"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 1.0,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 11.723684210526317,
+   "n8": 5.2631578947368425,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "공급·제휴형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 56,
+   "rank_v2": 56,
+   "rank_cur": 58,
+   "id": "polymarket",
+   "name": "Polymarket",
+   "tier": "C",
+   "ph": {
+    "pt": 17.763157894736842,
+    "mn": 14.210526315789473,
+    "mx": 74.21052631578948,
+    "conf8": 1,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "불리",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 10.871052631578948,
+   "n8": 67.10526315789474,
+   "n_lineage": 78.28947368421052,
+   "n_alliance": 13.81578947368421,
+   "type": "계보형",
+   "listed": false,
+   "direct": [
+    [
+     "musk",
+     "tie",
+     "l"
+    ],
+    [
+     "ff",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 57,
+   "rank_v2": 58,
+   "rank_cur": 54,
+   "id": "bfly",
+   "name": "Butterfly Network",
+   "tier": "C",
+   "ph": {
+    "pt": 16.282894736842106,
+    "mn": 13.026315789473685,
+    "mx": 78.02631578947368,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 2,
+    "raw": 35,
+    "adj": 35.0,
+    "cls": "WEAK",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "fin"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.9,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 10.551315789473685,
+   "n8": 5.2631578947368425,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "공급·제휴형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 58,
+   "rank_v2": 59,
+   "rank_cur": 63,
+   "id": "inkt",
+   "name": "MiNK Therapeutics",
+   "tier": "C",
+   "ph": {
+    "pt": 16.282894736842106,
+    "mn": 13.026315789473685,
+    "mx": 78.02631578947368,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 20,
+    "adj": 31.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "fin"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 9.96513157894737,
+   "n8": 5.2631578947368425,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "공급·제휴형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 59,
+   "rank_v2": 60,
+   "rank_cur": 61,
+   "id": "micron",
+   "name": "Micron",
+   "tier": "C",
+   "ph": {
+    "pt": 15.625,
+    "mn": 12.5,
+    "mx": 87.5,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "부분확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 20,
+    "adj": 31.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 9.5625,
+   "n8": 50.0,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 70.39473684210526,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 60,
+   "rank_v2": 61,
+   "rank_cur": 62,
+   "id": "tsmc",
+   "name": "TSMC",
+   "tier": "C",
+   "ph": {
+    "pt": 15.625,
+    "mn": 12.5,
+    "mx": 87.5,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "부분확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 20,
+    "adj": 31.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 9.5625,
+   "n8": 50.0,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 70.39473684210526,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 61,
+   "rank_v2": 57,
+   "rank_cur": 52,
+   "id": "pdyn",
+   "name": "Palladyne AI",
+   "tier": "C",
+   "ph": {
+    "pt": 23.092105263157897,
+    "mn": 23.092105263157897,
+    "mx": 23.092105263157897,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "불리",
+     "secret": "불리",
+     "sos": "부분확인",
+     "lead": "불리",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": false,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 3,
+    "raw": 35,
+    "adj": 35.0,
+    "cls": "FAIL",
+    "cap": false,
+    "badfin": true,
+    "axes": [
+     "growth",
+     "fin",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.6,
+   "risk": 0.85,
+   "conf_factor": 0.8,
+   "key": 9.421578947368422,
+   "n8": 30.92105263157895,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 45.39473684210526,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "N8 44→31(엣지 규칙·보강) / critique ×0.85 / 확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 62,
+   "rank_v2": 62,
+   "rank_cur": 45,
+   "id": "joby",
+   "name": "Joby Aviation",
+   "tier": "C",
+   "ph": {
+    "pt": 15.263157894736842,
+    "mn": 15.263157894736842,
+    "mx": 70.26315789473685,
+    "conf8": 1,
+    "conf7": 1,
+    "st": {
+     "mono": "미확인",
+     "secret": "불리",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "확인",
+     "ai": "부분확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": false,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 50,
+    "adj": 46.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 0.85,
+   "conf_factor": 0.8,
+   "key": 8.822105263157894,
+   "n8": 27.63157894736842,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 60.526315789473685,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "critique ×0.85 / 확인 1/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 63,
+   "rank_v2": 63,
+   "rank_cur": 68,
+   "id": "rotem",
+   "name": "현대로템",
+   "tier": "C",
+   "ph": {
+    "pt": 12.105263157894735,
+    "mn": 12.105263157894735,
+    "mx": 82.10526315789474,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "부분확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": false,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": true
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 8.231578947368419,
+   "n8": 21.05263157894737,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 45.39473684210526,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 64,
+   "rank_v2": 64,
+   "rank_cur": 65,
+   "id": "abcl",
+   "name": "AbCellera Biologics",
+   "tier": "C",
+   "ph": {
+    "pt": 16.282894736842106,
+    "mn": 13.026315789473685,
+    "mx": 78.02631578947368,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "부분확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 2,
+    "raw": 15,
+    "adj": 15.0,
+    "cls": "FAIL",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "fin"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.6,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 7.034210526315789,
+   "n8": 5.2631578947368425,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "공급·제휴형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 65,
+   "rank_v2": 65,
+   "rank_cur": 66,
+   "id": "apld",
+   "name": "Applied Digital",
+   "tier": "C",
+   "ph": {
+    "pt": 10.9375,
+    "mn": 8.75,
+    "mx": 83.75,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 20,
+    "adj": 31.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "fin"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 6.6937500000000005,
+   "n8": 12.5,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 41.44736842105263,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 66,
+   "rank_v2": 66,
+   "rank_cur": 55,
+   "id": "rklb",
+   "name": "Rocket Lab",
+   "tier": "C",
+   "ph": {
+    "pt": 10.032894736842106,
+    "mn": 8.026315789473685,
+    "mx": 83.02631578947368,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "부분확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 3,
+    "raw": 36.666666666666664,
+    "adj": 36.666666666666664,
+    "cls": "WEAK",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "fin",
+     "val"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.9,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 6.5013157894736855,
+   "n8": 5.2631578947368425,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "공급·제휴형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 67,
+   "rank_v2": 67,
+   "rank_cur": 67,
+   "id": "asts",
+   "name": "AST SpaceMobile",
+   "tier": "C",
+   "ph": {
+    "pt": 10.032894736842106,
+    "mn": 8.026315789473685,
+    "mx": 83.02631578947368,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 1,
+    "raw": 20,
+    "adj": 31.0,
+    "cls": "COND",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "fin"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 6.1401315789473685,
+   "n8": 5.2631578947368425,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "공급·제휴형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 68,
+   "rank_v2": 68,
+   "rank_cur": 74,
+   "id": "coinbase",
+   "name": "Coinbase",
+   "tier": "C",
+   "ph": {
+    "pt": 7.2368421052631575,
+    "mn": 5.789473684210526,
+    "mx": 95.78947368421052,
+    "conf8": 1,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": true
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 4.428947368421052,
+   "n8": 57.89473684210526,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 79.60526315789474,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [
+    [
+     "a16z",
+     "inv",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 69,
+   "rank_v2": 69,
+   "rank_cur": 59,
+   "id": "bbai",
+   "name": "BigBear.ai",
+   "tier": "C",
+   "ph": {
+    "pt": 10.032894736842106,
+    "mn": 8.026315789473685,
+    "mx": 83.02631578947368,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "부분확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 2,
+    "raw": 30,
+    "adj": 30.0,
+    "cls": "FAIL",
+    "cap": false,
+    "badfin": false,
+    "axes": [
+     "growth",
+     "fin"
+    ],
+    "listed": true,
+    "alt": false
+   },
+   "gate_factor": 0.6,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 4.33421052631579,
+   "n8": 5.2631578947368425,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "공급·제휴형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 70,
+   "rank_v2": 71,
+   "rank_cur": 75,
+   "id": "net",
+   "name": "Cloudflare",
+   "tier": "C",
+   "ph": {
+    "pt": 5.674342105263157,
+    "mn": 4.539473684210526,
+    "mx": 94.53947368421052,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": true
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 3.4726973684210516,
+   "n8": 45.39473684210526,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 75.0,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [
+    [
+     "baillie",
+     "hold",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "N8 33→45(엣지 규칙·보강) / 확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 71,
+   "rank_v2": 70,
+   "rank_cur": 69,
+   "id": "satl",
+   "name": "Satellogic",
+   "tier": "C",
+   "ph": {
+    "pt": 4.769736842105263,
+    "mn": 3.8157894736842106,
+    "mx": 93.8157894736842,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": true
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 2.919078947368421,
+   "n8": 38.1578947368421,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 34.21052631578947,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 72,
+   "rank_v2": 72,
+   "rank_cur": 76,
+   "id": "kal",
+   "name": "대한항공",
+   "tier": "C",
+   "ph": {
+    "pt": 2.6315789473684217,
+    "mn": 2.105263157894737,
+    "mx": 92.10526315789474,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": true
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 1.610526315789474,
+   "n8": 21.05263157894737,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 45.39473684210526,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 73,
+   "rank_v2": 73,
+   "rank_cur": 70,
+   "id": "nasa",
+   "name": "NASA",
+   "tier": "C",
+   "ph": {
+    "pt": 2.0559210526315788,
+    "mn": 1.644736842105263,
+    "mx": 91.64473684210526,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": false
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 1.2582236842105263,
+   "n8": 16.44736842105263,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "공급·제휴형",
+   "listed": false,
+   "direct": [
+    [
+     "musk",
+     "tie",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 74,
+   "rank_v2": 74,
+   "rank_cur": 71,
+   "id": "tmobile",
+   "name": "T-Mobile",
+   "tier": "C",
+   "ph": {
+    "pt": 2.0559210526315788,
+    "mn": 1.644736842105263,
+    "mx": 91.64473684210526,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": true
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 1.2582236842105263,
+   "n8": 16.44736842105263,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "공급·제휴형",
+   "listed": true,
+   "direct": [
+    [
+     "musk",
+     "tie",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 75,
+   "rank_v2": 75,
+   "rank_cur": 72,
+   "id": "united",
+   "name": "United Airlines",
+   "tier": "C",
+   "ph": {
+    "pt": 2.0559210526315788,
+    "mn": 1.644736842105263,
+    "mx": 91.64473684210526,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": true
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 1.2582236842105263,
+   "n8": 16.44736842105263,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 13.81578947368421,
+   "type": "공급·제휴형",
+   "listed": true,
+   "direct": [
+    [
+     "musk",
+     "tie",
+     "l"
+    ]
+   ],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  },
+  {
+   "rank": 76,
+   "rank_v2": 76,
+   "rank_cur": 73,
+   "id": "genb",
+   "name": "Generate Biomedicines",
+   "tier": "C",
+   "ph": {
+    "pt": 1.7269736842105268,
+    "mn": 1.3815789473684215,
+    "mx": 91.38157894736841,
+    "conf8": 0,
+    "conf7": 0,
+    "st": {
+     "mono": "미확인",
+     "secret": "미확인",
+     "sos": "미확인",
+     "lead": "미확인",
+     "para": "미확인",
+     "ai": "미확인",
+     "gov": "미확인",
+     "net": "부분확인"
+    },
+    "excl_secret": true,
+    "downgraded": []
+   },
+   "gate": {
+    "n": 0,
+    "raw": null,
+    "adj": null,
+    "cls": "COND",
+    "alt": false,
+    "badfin": false,
+    "listed": true
+   },
+   "gate_factor": 0.85,
+   "risk": 1.0,
+   "conf_factor": 0.8,
+   "key": 1.0569078947368424,
+   "n8": 13.81578947368421,
+   "n_lineage": 30.92105263157895,
+   "n_alliance": 50.6578947368421,
+   "type": "동맹형",
+   "listed": true,
+   "direct": [],
+   "reason_vs_v2": "확인 0/7 → 신뢰 ×0.8"
+  }
+ ],
+ "preemption": {
+  "listed": [],
+  "private": [],
+  "watch_listed": [],
+  "watch_private": [
+   "method",
+   "armada",
+   "nominal"
+  ]
+ },
+ "preemption_excluded": {
+  "spacex": "앵커(시총 ≥ $100B: $1918B)",
+  "palantir": "앵커/보석(발견 레이어)",
+  "nvidia": "앵커/보석(발견 레이어)",
+  "anduril": "미반영 신호 없음",
+  "samsung": "앵커/보석(발견 레이어)",
+  "oracle": "앵커(시총 ≥ $100B: $402B)",
+  "tesla": "앵커(시총 ≥ $100B: $1412B)",
+  "archer": "비밀 critique(비판이 맞음)",
+  "skh": "앵커/보석(발견 레이어)",
+  "anthropic": "미반영 신호 없음",
+  "hd": "앵커/보석(발견 레이어)",
+  "openai": "철학 근거 부족(비네트워크 확인 1/7)",
+  "ondas": "증명 게이트 미달",
+  "pdyn": "증명 게이트 미달",
+  "coreweave": "비밀 critique(비판이 맞음)",
+  "nebius": "미반영 신호 없음",
+  "intel": "증명 게이트 미달",
+  "nokia": "앵커/보석(발견 레이어)",
+  "naver": "자격: 네트워크 근접 부족(N8 28)",
+  "lges": "자격: 네트워크 근접 부족(N8 24)",
+  "generalmatter": "철학 근거 부족(비네트워크 확인 0/7)",
+  "crusoe": "철학 근거 부족(비네트워크 확인 1/7)",
+  "scale": "철학 근거 부족(비네트워크 확인 1/7)",
+  "neuralink": "철학 근거 부족(비네트워크 확인 0/7)",
+  "boring": "철학 근거 부족(비네트워크 확인 0/7)",
+  "polymarket": "철학 근거 부족(비네트워크 확인 0/7)",
+  "paypal": "철학 근거 부족(비네트워크 확인 0/7)",
+  "figure": "철학 근거 부족(비네트워크 확인 0/7)",
+  "saronic": "독점(mono)·비밀(claim) 근거 없음(확인 2/7)",
+  "varda": "독점(mono)·비밀(claim) 근거 없음(확인 2/7)",
+  "hadrian": "자격: 네트워크 근접 부족(N8 44)",
+  "erebor": "철학 근거 부족(비네트워크 확인 0/7)",
+  "hyundai": "자격: 네트워크 근접 부족(N8 28)",
+  "lgcns": "자격: 네트워크 근접 부족(N8 38)",
+  "kt": "자격: 네트워크 근접 부족(N8 38)",
+  "twg": "철학 근거 부족(비네트워크 확인 1/7)",
+  "hims": "철학 근거 부족(비네트워크 확인 0/7)",
+  "leu": "증명 게이트 미달",
+  "hii": "앵커/보석(발견 레이어)",
+  "voyager": "앵커/보석(발견 레이어)",
+  "rcat": "증명 게이트 미달",
+  "xe": "자격: 네트워크 근접 부족(N8 19)",
+  "bbai": "증명 게이트 미달",
+  "veri": "증명 게이트 미달",
+  "asts": "자격: 네트워크 근접 부족(N8 5)",
+  "rklb": "자격: 네트워크 근접 부족(N8 5)",
+  "apld": "자격: 네트워크 근접 부족(N8 12)",
+  "amazon": "독점(mono)·비밀(claim) 근거 없음(확인 2/7)",
+  "naut": "증명 게이트 미달",
+  "rxrx": "증명 게이트 미달",
+  "tem": "자격: 네트워크 근접 부족(N8 5)",
+  "ibrx": "자격: 네트워크 근접 부족(N8 5)",
+  "abcl": "증명 게이트 미달",
+  "inkt": "자격: 네트워크 근접 부족(N8 5)",
+  "bfly": "자격: 네트워크 근접 부족(N8 5)",
+  "coinbase": "철학 근거 부족(비네트워크 확인 0/7)",
+  "rxt": "자격: 네트워크 근접 부족(N8 38)",
+  "satl": "자격: 네트워크 근접 부족(N8 38)",
+  "net": "자격: 네트워크 근접 부족(N8 45)",
+  "tsmc": "철학 근거 부족(비네트워크 확인 0/7)",
+  "micron": "앵커(시총 ≥ $100B: $1190B)",
+  "foxconn": "미반영 신호 없음",
+  "nasa": "자격: 네트워크 근접 부족(N8 16)",
+  "tmobile": "자격: 네트워크 근접 부족(N8 16)",
+  "united": "자격: 네트워크 근접 부족(N8 16)",
+  "panasonic": "자격: 네트워크 근접 부족(N8 24)",
+  "rotem": "자격: 네트워크 근접 부족(N8 21)",
+  "kal": "자격: 네트워크 근접 부족(N8 21)",
+  "joby": "비밀 critique(비판이 맞음)",
+  "cohr": "미반영 신호 없음",
+  "snps": "자격: 네트워크 근접 부족(N8 32)",
+  "lite": "미반영 신호 없음",
+  "genb": "자격: 네트워크 근접 부족(N8 14)"
+ }
+}

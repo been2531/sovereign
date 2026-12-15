@@ -1,0 +1,20 @@
+{
+  "name": "thiel-network-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Peter Thiel network dashboard (static, offline)",
+  "scripts": {
+    "start": "python3 serve.py",
+    "dev": "python3 serve.py",
+    "build": "python3 src/build.py",
+    "test": "node scripts/test_score_meta.js && node scripts/test_prices_snapshot.js && node scripts/test_pf_shares.js && node scripts/test_pf_exclude.js && node scripts/test_pf_option_pick.js && node scripts/test_pf_ai_leverage.js && node scripts/test_pf_default_locks.js && node scripts/test_mcap_usd.js && node scripts/test_sec_val.js && node scripts/test_fin_lead_rules.js && node scripts/test_fwd_cap.js && node scripts/test_pf_one_share.js && python3 scripts/test_sec_val.py",
+    "test:scores": "node scripts/test_score_meta.js",
+    "recompute:scores": "node scripts/recompute_scores_snapshot.js",
+    "refresh:weekly": "bash scripts/weekly_refresh.sh",
+    "check": "node scripts/check.js",
+    "check:serial": "node scripts/check.js --serial",
+    "research:index": "node scripts/research_repo_index.js",
+    "research:asof": "node scripts/research_repo_asof.js",
+    "research:seed": "node scripts/research_repo_seed.js"
+  }
+}

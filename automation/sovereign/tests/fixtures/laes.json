@@ -1,0 +1,41 @@
+{
+ "ticker": "LAES",
+ "name": "SEALSQ Corp",
+ "market": "US",
+ "price": null,
+ "market_cap": null,
+ "revenue_q": [],
+ "gross_profit_q": [],
+ "operating_income_q": [],
+ "ocf_q": [],
+ "cash": 479797000.0,
+ "total_debt": 7140000.0,
+ "short_term_debt": 0.0,
+ "shares_series": [
+  {
+   "period": "2025-06-30",
+   "val": 125231529.0
+  },
+  {
+   "period": "2025-12-31",
+   "val": 193024929.0
+  },
+  {
+   "period": "2026-06-30",
+   "val": 224930564.0
+  }
+ ],
+ "shares": 224930564.0,
+ "facts_source": [
+  "yahoo_timeseries"
+ ],
+ "sector_tags": [
+  "semiconductor",
+  "cyber"
+ ],
+ "moat_role": "bottleneck",
+ "text": {
+  "text_scanned": false
+ },
+ "_fixture_note": "Yahoo fundamentals-timeseries 2026-12-10 실제 값(현금·부채·주식수). LAES는 20-F/6-K 제출이라 분기 매출이 소스에 없음."
+}

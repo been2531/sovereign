@@ -1,0 +1,17 @@
+{
+  "id": "paypal",
+  "name": "PayPal",
+  "ticker": "PYPL",
+  "layer": "단일 사업",
+  "cat": "thiel",
+  "listed": true,
+  "seeded_from": [
+    "src/report_rows.json",
+    "src/leap_events.json",
+    "src/milestones.json",
+    "src/lens_data.js",
+    "src/data.js",
+    "src/app.js",
+    "src/proof_manual.js"
+  ]
+}

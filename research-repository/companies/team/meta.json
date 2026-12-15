@@ -1,0 +1,10 @@
+{
+  "id": "team",
+  "name": "Atlassian",
+  "ticker": "TEAM",
+  "cat": "huang",
+  "listed": true,
+  "seeded_from": [
+    "src/data.js"
+  ]
+}

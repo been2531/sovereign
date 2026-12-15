@@ -1,0 +1,10 @@
+{
+ "id": "rxt",
+ "queries": [
+  "Rackspace"
+ ],
+ "filter": "rackspace",
+ "accessed": "2026-10-04",
+ "endpoint": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+ "results": []
+}

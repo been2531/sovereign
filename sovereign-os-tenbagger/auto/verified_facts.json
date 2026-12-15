@@ -1,0 +1,165 @@
+{
+ "schema_version": 1,
+ "as_of": "2026-12-11",
+ "note": "사람이 1차 공시로 확인한 값만 모은 덮어쓰기 파일. 자동 수집이 못 받는 영업현금흐름·고객 비중·수주잔고·락업 같은 항목을 채운다. 값의 출처는 아래 sources 또는 note에 적는다. 확인하지 않은 값은 넣지 않는다.",
+ "source_docs": [
+  "sovereign-os-tenbagger/five_stage_final_verdict_20261209.md",
+  "sovereign-os-tenbagger/five_stage_korea_primary_20261209.md",
+  "sovereign-os-tenbagger/SOURCES.md"
+ ],
+ "ONDS": {
+  "as_of": "2026-12-09",
+  "organic_growth_pct": 0.64,
+  "backlog_growth_pct": 0.36,
+  "top_customer_pct": null,
+  "text": {
+   "text_scanned": true,
+   "going_concern_doubt": false,
+   "program_of_record": true,
+   "form": "10-Q",
+   "filed": "2026-11-12",
+   "url": "https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"
+  },
+  "sources": [
+   {
+    "label": "10-Q 2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"
+   }
+  ],
+  "note": "유기 성장 +64%·수주잔고 $835M(+36%)는 2026-12-09 리서치 문서 값. 인수 주식분을 뺀 순희석 판단에 쓴다."
+ },
+ "OUST": {
+  "as_of": "2026-12-09",
+  "text": {
+   "text_scanned": true,
+   "going_concern_doubt": false,
+   "program_of_record": false,
+   "form": "10-Q",
+   "filed": "2026-11-06",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/oust-20260930.htm"
+  },
+  "sources": [
+   {
+    "label": "10-Q 2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069640/oust-20260930.htm"
+   }
+  ],
+  "note": "계속기업 의문 문구 0회·ATM $100.0M 소진(잔여 0)은 2026-12-09 10-Q 원문 대조 결과."
+ },
+ "KRMN": {
+  "as_of": "2026-12-09",
+  "lockup_shares_pct": 0.375,
+  "note": "2027-01-01 락업 해제 37.5%는 2026-12-09 리서치 문서 값."
+ },
+ "POWL": {
+  "as_of": "2026-12-09",
+  "por_verified": true,
+  "backlog_growth_pct": 0.96,
+  "note": "FY26 수주 $2.6B·수주잔고 $2.7B(+96%)는 2026-12-09 리서치 문서 값."
+ },
+ "ANET": {
+  "as_of": "2026-12-09",
+  "top_customer_pct": 0.42,
+  "platform_verified": true,
+  "note": "최대 고객 2곳 42%는 2026-12-09 리서치 문서 값. EOS가 모든 스위치에 같은 바이너리로 도는 네트워크 OS라는 점은 Arista 백서로 확인.",
+  "sources": [
+   {
+    "label": "Arista Cloud Networks white paper (EOS 단일 바이너리 OS)",
+    "url": "https://solutions.arista.com/hubfs/Arista/Datasheets/Arista_Cloud_Networks.pdf"
+   }
+  ]
+ },
+ "403870": {
+  "as_of": "2026-12-09",
+  "ticker": "403870",
+  "ocf_ytd": {
+   "period": "2026-09-30",
+   "val": 69700000000
+  },
+  "cash": 250500000000,
+  "note": "DART 2026.09 분기보고서 원문: 9개월 영업현금흐름 +697억·현금 2,505억·무차입·유증/CB 0.",
+  "name": "HPSP"
+ },
+ "058470": {
+  "as_of": "2026-12-09",
+  "ticker": "058470",
+  "ocf_ytd": {
+   "period": "2026-09-30",
+   "val": 142400000000
+  },
+  "note": "DART 2026.09 분기보고서 원문: 9개월 영업현금흐름 +1,424억·FCF +861억·부채비율 7.8%.",
+  "name": "리노공업"
+ },
+ "062040": {
+  "as_of": "2026-12-09",
+  "ticker": "062040",
+  "ocf_ytd": {
+   "period": "2026-09-30",
+   "val": 62900000000
+  },
+  "top_customer_pct": 0.32,
+  "note": "DART 2026.09 분기보고서 원문: 영업현금흐름 +629억·최대 고객 32%(4곳 82.7%)·부채비율 12.6%.",
+  "name": "산일전기"
+ },
+ "267260": {
+  "as_of": "2026-12-09",
+  "ticker": "267260",
+  "ocf_ytd": {
+   "period": "2026-09-30",
+   "val": 516800000000
+  },
+  "top_customer_pct": 0.142,
+  "note": "DART 2026.09 분기보고서 원문: 영업현금흐름 +5,168억·FCF +2,581억·최대 고객 14.2%·수주잔고 11.7조.",
+  "name": "HD현대일렉트릭"
+ },
+ "353200": {
+  "as_of": "2026-12-09",
+  "ticker": "353200",
+  "ocf_ytd": {
+   "period": "2026-09-30",
+   "val": 321800000000
+  },
+  "note": "DART 2026.09 분기보고서 원문: 영업현금흐름 +3,218억, capex 2,996억으로 FCF +222억.",
+  "name": "대덕전자"
+ },
+ "007660": {
+  "as_of": "2026-12-09",
+  "ticker": "007660",
+  "ocf_ytd": {
+   "period": "2026-09-30",
+   "val": -4600000000
+  },
+  "top_customer_pct": 0.431,
+  "note": "DART 2026.09 분기보고서 원문: 9개월 영업현금흐름 -46억·FCF -1,161억·A사 43.1%.",
+  "name": "이수페타시스"
+ },
+ "440110": {
+  "as_of": "2026-12-09",
+  "ticker": "440110",
+  "ocf_ytd": {
+   "period": "2026-09-30",
+   "val": 12000000000
+  },
+  "top_customer_pct": 0.5508,
+  "note": "DART 2026.09 분기보고서 원문: 영업현금흐름 첫 흑자 +120억, 단일 고객 55.08%.",
+  "name": "파두"
+ },
+ "PL": {
+  "as_of": "2026-12-10",
+  "cash": 784600000.0,
+  "shares": 365416798.0,
+  "shares_1y_ago": 309248247.0,
+  "backlog_usd": 778100000.0,
+  "sources": [
+   {
+    "label": "8-K 2026-12-10 3분기 실적(Exhibit 99.1)",
+    "url": "https://www.businesswire.com/news/home/20261210881965/en/Planet-Reports-Financial-Results-for-Third-Quarter-of-Fiscal-Year-2027"
+   },
+   {
+    "label": "8-K 2026-12-10 €450.8M 유럽 국방·정보 계약(Exhibit 99.2)",
+    "url": "https://www.businesswire.com/news/home/20261210881965/en/Planet-Reports-Financial-Results-for-Third-Quarter-of-Fiscal-Year-2027"
+   }
+  ],
+  "note": "2026-10-31 마감 3분기(12/10 발표) 1차 공시값. 매출 $107.07M(+31.8% YoY) · GAAP 매출총이익 $62.559M(58.4%) · 조정 GM 61% · 조정 EBITDA +$9.3M · GAAP 순손실 -$16.8M · RPO $715.4M · 백로그 $778.1M · 현금+단기투자 $784.6M · 9개월 OCF +$27.1M(3분기 단독 -$41.3M) · 9개월 조정 FCF -$34.7M · 반복 ACV 98%. 11월 €450.8M 유럽 국방·정보 다년 계약(창사 최대)은 3분기 잔고에 없고 Q4 잔고에 들어간다. 올해 매출 인식은 크지 않다. 9개월 ATM $122.4M(3,782,460주) + 워런트 $107.8M, 가중평균 주식수 309,248,247→365,416,798(+18.2%). 2027 회계연도 가이던스 매출 $430-435M·조정 EBITDA $23-28M, 4분기 매출 $113-118M. shares/shares_1y_ago는 가중평균 주식수(같은 기준)이고, backlog_usd는 '공시됐다'는 확인에만 쓴다. ATM 잔여 한도($1.5B 중 $122.4M 사용 → 약 $1.38B, 시총의 30.5%)는 넣지 않았다 — 자동 규칙은 25% 이상을 하드 컷으로 보는데 12-11 사람 판정은 소액 30% 유지다."
+ }
+}

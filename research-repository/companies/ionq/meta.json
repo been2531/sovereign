@@ -1,0 +1,15 @@
+{
+  "id": "ionq",
+  "name": "IonQ",
+  "ticker": "IONQ",
+  "layer": "컴퓨트·인프라",
+  "cat": "nvl",
+  "listed": true,
+  "seeded_from": [
+    "src/report_rows.json",
+    "src/lens_data.js",
+    "src/data.js",
+    "src/app.js",
+    "src/sec_auto.js"
+  ]
+}

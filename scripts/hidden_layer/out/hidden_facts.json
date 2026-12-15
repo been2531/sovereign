@@ -1,0 +1,1260 @@
+{
+ "palantir": {
+  "id": "palantir",
+  "tk": "PLTR",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-02-17",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-02-24",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000119312522050913/d273589d10k.htm"
+  },
+  "terms": {
+   "aip": [
+    0,
+    22
+   ],
+   "ontology": [
+    3,
+    18
+   ]
+  },
+  "seg_new": [
+   "governmentoperatingsegmentmember"
+  ],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 4475446000,
+   "rev_old": 1541889000,
+   "rd_new": 0.12460813961334803,
+   "rd_old": 0.2513066764209356,
+   "cx_new": 0.007570642121477949,
+   "cx_old": 0.008189305455840207,
+   "gw_new": null,
+   "gw_old": 0.0005755284915857057,
+   "capex_new": 33882000,
+   "capex_old": 12627000
+  }
+ },
+ "nvidia": {
+  "id": "nvidia",
+  "tk": "NVDA",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-02-25",
+   "rep": "2026-01-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-03-18",
+   "rep": "2022-01-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000036/nvda-20220130.htm"
+  },
+  "terms": {
+   "cuda": [
+    9,
+    7
+   ],
+   "robotics": [
+    5,
+    4
+   ],
+   "omniverse": [
+    11,
+    3
+   ]
+  },
+  "seg_new": [
+   "computeandnetworkingsegmentmember",
+   "graphicssegmentmember"
+  ],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2026-01-25",
+   "fy_old": "2022-01-30",
+   "rev_new": 215938000000,
+   "rev_old": 26914000000,
+   "rd_new": 0.08565884652076058,
+   "rd_old": 0.19573456193802483,
+   "cx_new": 0.027980253591308617,
+   "cx_old": 0.036263654603552055,
+   "gw_new": 0.10073354835278019,
+   "gw_old": 0.09842261298571978,
+   "capex_new": 6042000000,
+   "capex_old": 976000000
+  }
+ },
+ "tesla": {
+  "id": "tesla",
+  "tk": "TSLA",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-01-29",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-02-07",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm"
+  },
+  "terms": {
+   "robotaxi": [
+    0,
+    24
+   ],
+   "optimus": [
+    0,
+    7
+   ]
+  },
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 94827000000,
+   "rev_old": 53823000000,
+   "rd_new": 0.06760732702711253,
+   "rd_old": 0.04817643015067908,
+   "cx_new": 0.08992164678836197,
+   "cx_old": 0.12043178566783717,
+   "gw_new": 0.001864940568625459,
+   "gw_old": 0.0032190050055527835,
+   "capex_new": 8527000000,
+   "capex_old": 6482000000
+  }
+ },
+ "amazon": {
+  "id": "amazon",
+  "tk": "AMZN",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-02-06",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-02-04",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/amzn-20211231.htm"
+  },
+  "terms": {},
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 716924000000,
+   "rev_old": 469822000000,
+   "rd_new": null,
+   "rd_old": null,
+   "cx_new": 0.18386746712343288,
+   "cx_old": 0.12994921480901278,
+   "gw_new": 0.028449639505062088,
+   "gw_old": 0.03654984318117508,
+   "capex_new": 131819000000,
+   "capex_old": 61053000000
+  }
+ },
+ "hii": {
+  "id": "hii",
+  "tk": "HII",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-02-05",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158526000006/hii-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-02-10",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158522000007/hii-20211231.htm"
+  },
+  "terms": {},
+  "seg_new": [
+   "corporatenonsegmentmember"
+  ],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 12484000000,
+   "rev_old": 9524000000,
+   "rd_new": 0.0020826658122396666,
+   "rd_old": 0.0035699286014279717,
+   "cx_new": 0.03220121755847485,
+   "cx_old": 0.034754304913901725,
+   "gw_new": 0.20785943995607498,
+   "gw_old": 0.24729462689376117,
+   "capex_new": 402000000,
+   "capex_old": 331000000
+  }
+ },
+ "avgo": {
+  "id": "avgo",
+  "tk": "AVGO",
+  "new": {
+   "form": "10-K",
+   "filed": "2025-12-18",
+   "rep": "2025-11-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2021-12-17",
+   "rep": "2021-10-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016821000153/avgo-20211031.htm"
+  },
+  "terms": {},
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-11-02",
+   "fy_old": "2021-10-31",
+   "rev_new": 63887000000,
+   "rev_old": 27450000000,
+   "rd_new": 0.1718189929093556,
+   "rd_old": 0.17683060109289617,
+   "cx_new": 0.009751592655782867,
+   "cx_old": 0.016138433515482695,
+   "gw_new": 0.5716281298950272,
+   "gw_old": 0.5749636098981077,
+   "capex_new": 623000000,
+   "capex_old": 443000000
+  }
+ },
+ "amat": {
+  "id": "amat",
+  "tk": "AMAT",
+  "new": {
+   "form": "10-K",
+   "filed": "2025-12-12",
+   "rep": "2025-10-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2021-12-17",
+   "rep": "2021-10-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695121000043/amat-20211031.htm"
+  },
+  "terms": {},
+  "seg_new": [
+   "appliedglobalservicessegmentmember",
+   "semiconductorsystemssegmentmember"
+  ],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-10-26",
+   "fy_old": "2021-10-31",
+   "rev_new": 28368000000,
+   "rev_old": 23063000000,
+   "rd_new": 0.1258460236886633,
+   "rd_old": 0.10774834149937129,
+   "cx_new": 0.07966723068245911,
+   "cx_old": 0.02896414169882496,
+   "gw_new": 0.1021240254552467,
+   "gw_old": 0.13471442400774444,
+   "capex_new": 2260000000,
+   "capex_old": 668000000
+  }
+ },
+ "lrcx": {
+  "id": "lrcx",
+  "tk": "LRCX",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-08-07",
+   "rep": "2026-06-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-08-24",
+   "rep": "2022-06-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754922000107/lrcx-20220626.htm"
+  },
+  "terms": {},
+  "seg_new": [
+   "reportablesegmentmember"
+  ],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2026-06-28",
+   "fy_old": "2022-06-26",
+   "rev_new": 23232690000,
+   "rev_old": 17227039000,
+   "rd_new": 0.10226422338523865,
+   "rd_old": 0.09312383863529884,
+   "cx_new": 0.041596775922202726,
+   "cx_old": 0.031696335046318753,
+   "gw_new": 0.06927402479491596,
+   "gw_old": 0.08811034104474903,
+   "capex_new": 966405000,
+   "capex_old": 546034000
+  }
+ },
+ "wdc": {
+  "id": "wdc",
+  "tk": "WDC",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-08-14",
+   "rep": "2026-07-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/106040/000162828026057139/wdc-20260703.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-08-25",
+   "rep": "2022-07-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/106040/000010604022000055/wdc-20220701.htm"
+  },
+  "terms": {},
+  "seg_new": [],
+  "seg_gone": [
+   "corporatenonsegmentmember"
+  ],
+  "xbrl": {
+   "fy_new": "2026-07-03",
+   "fy_old": "2022-07-01",
+   "rev_new": 12919000000,
+   "rev_old": 18793000000,
+   "rd_new": 0.08986763681399489,
+   "rd_old": 0.12360985473314531,
+   "cx_new": 0.032355445467915474,
+   "cx_old": 0.059703080934390466,
+   "gw_new": 0.31173796984344565,
+   "gw_old": 0.38238318290871703,
+   "capex_new": 418000000,
+   "capex_old": 1122000000
+  }
+ },
+ "stx": {
+  "id": "stx",
+  "tk": "STX",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-08-04",
+   "rep": "2026-07-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000159/stx-20260703.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-08-05",
+   "rep": "2022-07-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778922000055/stx-20220701.htm"
+  },
+  "terms": {},
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2026-07-03",
+   "fy_old": "2022-07-01",
+   "rev_new": 12195000000,
+   "rev_old": 11661000000,
+   "rd_new": 0.06191061910619106,
+   "rd_old": 0.08069633822142183,
+   "cx_new": 0.046658466584665846,
+   "cx_old": 0.03267301260612297,
+   "gw_new": 0.12244283995186522,
+   "gw_old": 0.13830500894454384,
+   "capex_new": 569000000,
+   "capex_old": 381000000
+  }
+ },
+ "vrt": {
+  "id": "vrt",
+  "tk": "VRT",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-02-13",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-03-01",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828022004533/vrt-20211231.htm"
+  },
+  "terms": {},
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 10229900000,
+   "rev_old": 4998100000,
+   "rd_new": 0.04317735266229386,
+   "rd_old": 0.05330025409655669,
+   "cx_new": 0.021505586564873558,
+   "cx_old": 0.014685580520597827,
+   "gw_new": 0.16652746388916184,
+   "gw_old": 0.19166810767191192,
+   "capex_new": 220000000,
+   "capex_old": 73400000
+  }
+ },
+ "lmt": {
+  "id": "lmt",
+  "tk": "LMT",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-01-29",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-01-25",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646822000008/lmt-20211231.htm"
+  },
+  "terms": {},
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 75048000000,
+   "rev_old": 67044000000,
+   "rd_new": 0.026649610915680633,
+   "rd_old": 0.02237336674422767,
+   "cx_new": 0.02197260419997868,
+   "cx_old": 0.022701509456476344,
+   "gw_new": 0.18907085561497325,
+   "gw_old": 0.21254889627110649,
+   "capex_new": 1649000000,
+   "capex_old": 1522000000
+  }
+ },
+ "rtx": {
+  "id": "rtx",
+  "tk": "RTX",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-02-06",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-02-11",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182922000005/rtx-20211231.htm"
+  },
+  "terms": {},
+  "seg_new": [
+   "actuationandflightcontrolbusinessmember",
+   "cybersecurityintelligenceandservicesbusinessmember",
+   "goodrichhoistwinchbusinessmember",
+   "simmondsprecisionproductsbusinessmember"
+  ],
+  "seg_gone": [
+   "airbornetacticalradiosbusinessmember",
+   "raytheonintelligencespaceglobaltrainingandservicesbusinessmember"
+  ],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 88603000000,
+   "rev_old": 64388000000,
+   "rd_new": 0.03168064286762299,
+   "rd_old": 0.04243026650928745,
+   "cx_new": 0.029649108946649662,
+   "cx_old": 0.033142821643784556,
+   "gw_new": 0.31180331893452734,
+   "gw_old": 0.3372654952789274,
+   "capex_new": 2627000000,
+   "capex_old": 2134000000
+  }
+ },
+ "gd": {
+  "id": "gd",
+  "tk": "GD",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-01-30",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/gd-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-02-09",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053322000007/gd-20211231.htm"
+  },
+  "terms": {},
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 52550000000,
+   "rev_old": 38469000000,
+   "rd_new": null,
+   "rd_old": null,
+   "cx_new": 0.022093244529019982,
+   "cx_old": 0.02305752683979308,
+   "gw_new": 0.3669758423727925,
+   "gw_old": 0.4013739939688055,
+   "capex_new": 1161000000,
+   "capex_old": 887000000
+  }
+ },
+ "micron": {
+  "id": "micron",
+  "tk": "MU",
+  "new": {
+   "form": "10-K",
+   "filed": "2025-10-03",
+   "rep": "2025-08-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2021-10-08",
+   "rep": "2021-09-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312521000065/mu-20210902.htm"
+  },
+  "terms": {
+   "hbm": [
+    1,
+    35
+   ],
+   "data center": [
+    8,
+    41
+   ]
+  },
+  "seg_new": [
+   "corporatenonsegmentmember"
+  ],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-08-28",
+   "fy_old": "2021-09-02",
+   "rev_new": 37378000000,
+   "rev_old": 27705000000,
+   "rd_new": 0.10161057306436941,
+   "rd_old": 0.09611983396498827,
+   "cx_new": 0.4242335063406282,
+   "cx_old": 0.36202851470853636,
+   "gw_new": 0.01388922437740042,
+   "gw_old": 0.020866964604326327,
+   "capex_new": 15857000000,
+   "capex_old": 10030000000
+  }
+ },
+ "lite": {
+  "id": "lite",
+  "tk": "LITE",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-08-17",
+   "rep": "2026-06-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-08-24",
+   "rep": "2022-07-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828022023617/lite-20220702.htm"
+  },
+  "terms": {},
+  "seg_new": [],
+  "seg_gone": [
+   "corporatenonsegmentmember",
+   "laserssegmentmember",
+   "opticalcommunicationssegmentmember"
+  ],
+  "xbrl": {
+   "fy_new": "2026-06-27",
+   "fy_old": "2022-07-02",
+   "rev_new": 3014000000,
+   "rev_old": 1712600000,
+   "rd_new": 0.11828135368281353,
+   "rd_old": 0.12886838724746,
+   "cx_new": 0.14973457199734572,
+   "cx_old": 0.05325236482541165,
+   "gw_new": 0.14632911392405062,
+   "gw_old": 0.08863101244534141,
+   "capex_new": 451300000,
+   "capex_old": 91200000
+  }
+ },
+ "cohr": {
+  "id": "cohr",
+  "tk": "COHR",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-08-14",
+   "rep": "2026-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-08-29",
+   "rep": "2022-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031822000019/iivi-20220630.htm"
+  },
+  "terms": {},
+  "seg_new": [
+   "aerospaceanddefensebusinessmember",
+   "corporatenonsegmentmember",
+   "datacenterandcommunicationssegmentmember",
+   "industrialsegmentmember",
+   "laserssegmentmember",
+   "materialssegmentmember"
+  ],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2026-06-30",
+   "fy_old": "2022-06-30",
+   "rev_new": 7118181000,
+   "rev_old": 3316616000,
+   "rd_new": 0.10156414960507466,
+   "rd_old": 0.11370203846330115,
+   "cx_new": 0.15494253377372674,
+   "cx_old": 0.09477491515448276,
+   "gw_new": 0.23910559495235262,
+   "gw_old": 0.1638985647391931,
+   "capex_new": 1102909000,
+   "capex_old": 314332000
+  }
+ },
+ "snps": {
+  "id": "snps",
+  "tk": "SNPS",
+  "new": {
+   "form": "10-K",
+   "filed": "2025-12-22",
+   "rep": "2025-10-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/snps-20251031.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2021-12-13",
+   "rep": "2021-10-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324121000022/snps-20211031.htm"
+  },
+  "terms": {
+   "ansys": [
+    0,
+    181
+   ],
+   "simulation": [
+    5,
+    28
+   ],
+   "openlight": [
+    0,
+    13
+   ]
+  },
+  "seg_new": [
+   "designautomationsegmentmember",
+   "designipsegmentmember",
+   "softwareintegritybusinessmember"
+  ],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-10-31",
+   "fy_old": "2021-10-31",
+   "rev_new": 7054178000,
+   "rev_old": 4204193000,
+   "rd_new": 0.3514708588300437,
+   "rd_old": 0.357933853179433,
+   "cx_new": 0.02402179247532455,
+   "cx_old": 0.022302496579010525,
+   "gw_new": 0.5577919263835837,
+   "gw_old": 0.4085556187773215,
+   "capex_new": 169454000,
+   "capex_old": 93764000
+  }
+ },
+ "intel": {
+  "id": "intel",
+  "tk": "INTC",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-01-23",
+   "rep": "2025-12-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-01-27",
+   "rep": "2021-12-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086322000007/intc-20211225.htm"
+  },
+  "terms": {},
+  "seg_new": [
+   "corporatenonsegmentmember"
+  ],
+  "seg_gone": [
+   "mcafeeenterprisebusinessmember",
+   "smartphonemodembusinessmember"
+  ],
+  "xbrl": {
+   "fy_new": "2025-12-27",
+   "fy_old": "2021-12-25",
+   "rev_new": 52853000000,
+   "rev_old": 79024000000,
+   "rd_new": 0.26060961534823,
+   "rd_old": 0.19222008503745697,
+   "cx_new": 0.2771082057782907,
+   "cx_old": 0.23705456570155903,
+   "gw_new": 0.11309706804648369,
+   "gw_old": 0.16010712207403538,
+   "capex_new": 14646000000,
+   "capex_old": 18733000000
+  }
+ },
+ "oracle": {
+  "id": "oracle",
+  "tk": "ORCL",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-06-22",
+   "rep": "2026-05-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-06-21",
+   "rep": "2022-05-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022023675/orcl-10k_20220531.htm"
+  },
+  "terms": {
+   "multicloud": [
+    0,
+    11
+   ]
+  },
+  "seg_new": [
+   "cloudandsoftwarebusinessmember",
+   "softwarebusinessmember"
+  ],
+  "seg_gone": [
+   "cloudandlicensebusinessmember"
+  ],
+  "xbrl": {
+   "fy_new": "2026-05-31",
+   "fy_old": "2022-05-31",
+   "rev_new": 67357000000,
+   "rev_old": 42440000000,
+   "rd_new": 0.1525008536603471,
+   "rd_old": 0.17009896324222432,
+   "cx_new": 0.8263877547990558,
+   "cx_old": 0.10629123468426013,
+   "gw_new": 0.23785619596651883,
+   "gw_old": 0.40084357301664275,
+   "capex_new": 55663000000,
+   "capex_old": 4511000000
+  }
+ },
+ "net": {
+  "id": "net",
+  "tk": "NET",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-02-26",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-03-01",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733322000008/cloud-20211231.htm"
+  },
+  "terms": {},
+  "seg_new": [
+   "reportablesegmentmember"
+  ],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 2167937000,
+   "rev_old": 656426000,
+   "rd_new": 0.23639478453479046,
+   "rd_old": 0.28854432944459846,
+   "cx_new": 0.14558402758013725,
+   "cx_old": 0.14165496186927393,
+   "gw_new": 0.03753369638398371,
+   "gw_old": 0.009919601900617647,
+   "capex_new": 315617000,
+   "capex_old": 92986000
+  }
+ },
+ "coinbase": {
+  "id": "coinbase",
+  "tk": "COIN",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-02-12",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-02-25",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978822000031/coin-20211231.htm"
+  },
+  "terms": {
+   "onchain": [
+    0,
+    47
+   ],
+   "stablecoin": [
+    12,
+    125
+   ],
+   "deribit": [
+    0,
+    20
+   ]
+  },
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 7181325000,
+   "rev_old": 7839444000,
+   "rd_new": 0.23263186111198142,
+   "rd_old": 0.16475160738440123,
+   "cx_new": null,
+   "cx_old": 0.0003711997942711243,
+   "gw_new": 0.14050251430380167,
+   "gw_old": 0.029413626925287054,
+   "capex_new": null,
+   "capex_old": 2910000
+  }
+ },
+ "rklb": {
+  "id": "rklb",
+  "tk": "RKLB",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-02-26",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-03-24",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017022004458/rklb-20211231.htm"
+  },
+  "terms": {
+   "geost": [
+    0,
+    32
+   ],
+   "solar": [
+    4,
+    26
+   ]
+  },
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 601799000,
+   "rev_old": 62237000,
+   "rd_new": 0.44984454942597113,
+   "rd_old": 0.671063836624516,
+   "cx_new": 0.2596963437958521,
+   "cx_old": 0.4129215739833218,
+   "gw_new": 0.08851449658805116,
+   "gw_old": 0.04415367534386097,
+   "capex_new": 156285000,
+   "capex_old": 25699000
+  }
+ },
+ "asts": {
+  "id": "asts",
+  "tk": "ASTS",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-03-02",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-03-31",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017022005212/asts-20211231.htm"
+  },
+  "terms": {},
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 70918000,
+   "rev_old": 12405000,
+   "rd_new": 0.3964437801404439,
+   "rd_old": 1.8895606610237807,
+   "cx_new": 15.013691869483065,
+   "cx_old": 1.2156388553002822,
+   "gw_new": null,
+   "gw_old": 0.008201632667771932,
+   "capex_new": 1064741000,
+   "capex_old": 15080000
+  }
+ },
+ "satl": {
+  "id": "satl",
+  "tk": "SATL",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-03-19",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1874315/000187431526000013/satl-20251231.htm"
+  },
+  "old": {
+   "form": "20-F",
+   "filed": "2022-05-02",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1874315/000119312522134785/d348347d20f.htm"
+  },
+  "terms": {},
+  "seg_new": [
+   "reportablesegmentmember"
+  ],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 17707000,
+   "rev_old": 4247000,
+   "rd_new": 0.2823742022928785,
+   "rd_old": 2.268895691076054,
+   "cx_new": 0.4165584232224544,
+   "cx_old": 2.6449258299976455,
+   "gw_new": null,
+   "gw_old": null,
+   "capex_new": 7376000,
+   "capex_old": 11233000
+  }
+ },
+ "joby": {
+  "id": "joby",
+  "tk": "JOBY",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-02-27",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819848/000181984826000160/joby-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-03-28",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819848/000095017022004706/joby-20211231.htm"
+  },
+  "terms": {
+   "blade": [
+    0,
+    88
+   ],
+   "operator": [
+    9,
+    41
+   ]
+  },
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 53425000,
+   "rev_old": 0,
+   "rd_new": 10.876948993916706,
+   "rd_old": null,
+   "cx_new": 1.0092278895648106,
+   "cx_old": null,
+   "gw_new": 0.04981535528717838,
+   "gw_old": 0.007227442377658556,
+   "capex_new": 53918000,
+   "capex_old": 32340000
+  }
+ },
+ "archer": {
+  "id": "archer",
+  "tk": "ACHR",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-03-02",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1824502/000182450226000019/achr-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-03-14",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1824502/000162828022006078/achr-20211231.htm"
+  },
+  "terms": {},
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": null
+ },
+ "inkt": {
+  "id": "inkt",
+  "tk": "INKT",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-03-31",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840229/000119312526134813/inkt-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-03-18",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840229/000156459022011026/inkt-10k_20211231.htm"
+  },
+  "terms": {},
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": null
+ },
+ "leu": {
+  "id": "leu",
+  "tk": "LEU",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-02-11",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-03-11",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065059/000106505922000012/leu-20211231.htm"
+  },
+  "terms": {},
+  "seg_new": [
+   "leuandtechnicalsolutionssegmentmember"
+  ],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 448700000,
+   "rev_old": 298300000,
+   "rd_new": 0.03766436371740584,
+   "rd_old": 0.007039892725444184,
+   "cx_new": 0.043904613327390235,
+   "cx_old": 0.004022795843110962,
+   "gw_new": null,
+   "gw_old": null,
+   "capex_new": 19700000,
+   "capex_old": 1200000
+  }
+ },
+ "apld": {
+  "id": "apld",
+  "tk": "APLD",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-07-29",
+   "rep": "2026-05-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-08-29",
+   "rep": "2022-05-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000162828022023816/apld-20220531.htm"
+  },
+  "terms": {
+   "hpc": [
+    0,
+    151
+   ],
+   "hyperscaler": [
+    0,
+    32
+   ],
+   "crypto": [
+    48,
+    12
+   ]
+  },
+  "seg_new": [
+   "cloudservicesbusinessmember",
+   "corporatenonsegmentmember",
+   "datacenterhostingbusinessmember",
+   "hpchostingbusinessmember"
+  ],
+  "seg_gone": [
+   "miningsegmentmember"
+  ],
+  "xbrl": {
+   "fy_new": "2026-05-31",
+   "fy_old": "2022-05-31",
+   "rev_new": 611311000,
+   "rev_old": 8549000,
+   "rd_new": null,
+   "rd_old": null,
+   "cx_new": 4.6879002668036405,
+   "cx_old": 6.813779389402269,
+   "gw_new": 0.005490108478815048,
+   "gw_old": null,
+   "capex_new": 2865765000,
+   "capex_old": 58251000
+  }
+ },
+ "hims": {
+  "id": "hims",
+  "tk": "HIMS",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-02-23",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-02-24",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1773751/000177375122000039/hims-20211231.htm"
+  },
+  "terms": {},
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 2347637000,
+   "rev_old": 271878000,
+   "rd_new": null,
+   "rd_old": null,
+   "cx_new": 0.10333795216211024,
+   "cx_old": null,
+   "gw_new": 0.12917081456626314,
+   "gw_old": 0.26363517481603005,
+   "capex_new": 242600000,
+   "capex_old": null
+  }
+ },
+ "paypal": {
+  "id": "paypal",
+  "tk": "PYPL",
+  "new": {
+   "form": "10-K",
+   "filed": "2026-02-03",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000024/pypl-20251231.htm"
+  },
+  "old": {
+   "form": "10-K",
+   "filed": "2022-02-03",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391722000027/pypl-20211231.htm"
+  },
+  "terms": {},
+  "seg_new": [
+   "reportablesegmentmember"
+  ],
+  "seg_gone": [],
+  "xbrl": {
+   "fy_new": "2025-12-31",
+   "fy_old": "2021-12-31",
+   "rev_new": 33172000000,
+   "rev_old": 25371000000,
+   "rd_new": null,
+   "rd_old": null,
+   "cx_new": 0.025684312070420837,
+   "cx_old": 0.03578889283039691,
+   "gw_new": 0.13550696618562358,
+   "gw_old": 0.1511021991214068,
+   "capex_new": 852000000,
+   "capex_old": 908000000
+  }
+ },
+ "tsmc": {
+  "id": "tsmc",
+  "tk": "TSM",
+  "new": {
+   "form": "20-F",
+   "filed": "2026-04-16",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+  },
+  "old": {
+   "form": "20-F",
+   "filed": "2022-04-14",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000119312522104891/d204786d20f.htm"
+  },
+  "terms": {},
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": null
+ },
+ "asml": {
+  "id": "asml",
+  "tk": "ASML",
+  "new": {
+   "form": "20-F",
+   "filed": "2026-02-25",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm"
+  },
+  "old": {
+   "form": "20-F",
+   "filed": "2022-02-09",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796622000013/asml-20211231.htm"
+  },
+  "terms": {},
+  "seg_new": [],
+  "seg_gone": [
+   "medicalapplicationsandswissopticbusinessmember"
+  ],
+  "xbrl": null
+ },
+ "nokia": {
+  "id": "nokia",
+  "tk": "NOK",
+  "new": {
+   "form": "20-F",
+   "filed": "2026-03-05",
+   "rep": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/924613/000162828026015034/nok-20251231.htm"
+  },
+  "old": {
+   "form": "20-F",
+   "filed": "2022-03-03",
+   "rep": "2021-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/924613/000155837022002758/nok-20211231x20f.htm"
+  },
+  "terms": {},
+  "seg_new": [],
+  "seg_gone": [],
+  "xbrl": null
+ }
+}

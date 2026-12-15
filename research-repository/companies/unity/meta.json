@@ -1,0 +1,13 @@
+{
+  "id": "unity",
+  "name": "Unity Software",
+  "ticker": "U",
+  "cat": "hub",
+  "listed": true,
+  "seeded_from": [
+    "research/growth_option_hunt_2026-10-10.md",
+    "src/data.js",
+    "src/lens_data.js",
+    "src/proof_manual.js"
+  ]
+}

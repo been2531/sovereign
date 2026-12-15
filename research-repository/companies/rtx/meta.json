@@ -1,0 +1,15 @@
+{
+  "id": "rtx",
+  "name": "RTX",
+  "ticker": "RTX",
+  "listed": true,
+  "seeded_from": [
+    "src/report_rows.json",
+    "src/leap_events.json",
+    "src/milestones.json",
+    "src/lens_data.js",
+    "src/data.js",
+    "src/app.js",
+    "src/proof_manual.js"
+  ]
+}

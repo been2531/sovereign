@@ -1,0 +1,13 @@
+{
+  "id": "kt",
+  "name": "KT",
+  "ticker": "030200",
+  "layer": "미분류",
+  "cat": "karp",
+  "listed": true,
+  "seeded_from": [
+    "src/report_rows.json",
+    "src/data.js",
+    "src/lens_data.js"
+  ]
+}

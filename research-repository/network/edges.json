@@ -1,0 +1,675 @@
+{
+  "version": 1,
+  "source": "research/network_model_v2.json",
+  "generated": "2026-10-07",
+  "edges": [
+    {
+      "id": "e-thiel-paypal-founded-0",
+      "source": "thiel",
+      "target": "paypal",
+      "type": "founded",
+      "confidence": "확인",
+      "start": "1998",
+      "end": "2002",
+      "period_raw": "1998–2002 (Confinity→PayPal)",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/PayPal_Mafia",
+        "https://www.cnbc.com/2012/05/18/Facebook-Investors.html"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-musk-paypal-founded-1",
+      "source": "musk",
+      "target": "paypal",
+      "type": "founded",
+      "confidence": "확인",
+      "start": null,
+      "end": null,
+      "period_raw": "X.com→PayPal 합병",
+      "evidence": [
+        "https://www.businessinsider.com/why-paypal-mafia-members-elon-musk-have-been-successful-founders-2022-6"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-nosek-paypal-founded-2",
+      "source": "nosek",
+      "target": "paypal",
+      "type": "founded",
+      "confidence": "확인",
+      "start": null,
+      "end": null,
+      "period_raw": null,
+      "evidence": [
+        "https://www.cnbc.com/2012/05/18/Facebook-Investors.html"
+      ],
+      "strength": "●●○",
+      "note": "CNBC: FF를 Thiel과 PayPal 파트너 Howery·Nosek이 운영"
+    },
+    {
+      "id": "e-thiel-palantir-founded-3",
+      "source": "thiel",
+      "target": "palantir",
+      "type": "founded",
+      "confidence": "확인",
+      "start": "2003",
+      "end": null,
+      "period_raw": "2003",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Joe_Lonsdale",
+        "https://www.8vc.com/team/joe-lonsdale"
+      ],
+      "strength": "●●○",
+      "note": "설립 연도 2003/2004 출처별 상이"
+    },
+    {
+      "id": "e-karp-palantir-founded-4",
+      "source": "karp",
+      "target": "palantir",
+      "type": "founded",
+      "confidence": "확인",
+      "start": "2003",
+      "end": null,
+      "period_raw": "2003/2004; CEO",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Joe_Lonsdale"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-lonsdale-palantir-founded-5",
+      "source": "lonsdale",
+      "target": "palantir",
+      "type": "founded",
+      "confidence": "확인",
+      "start": "2003",
+      "end": null,
+      "period_raw": "2003; 2009 퇴사",
+      "evidence": [
+        "https://www.8vc.com/team/joe-lonsdale",
+        "https://en.wikipedia.org/wiki/Joe_Lonsdale"
+      ],
+      "strength": "●●●",
+      "note": null
+    },
+    {
+      "id": "e-lonsdale-formation8-founded-6",
+      "source": "lonsdale",
+      "target": "formation8",
+      "type": "founded",
+      "confidence": "확인",
+      "start": "2011",
+      "end": "2015",
+      "period_raw": "2011–2015",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/Joe_Lonsdale",
+        "https://en.wikipedia.org/wiki/Formation_8"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-formation8-e8vc-spun_out_of-7",
+      "source": "formation8",
+      "target": "e8vc",
+      "type": "spun_out_of",
+      "confidence": "확인",
+      "start": "2015",
+      "end": null,
+      "period_raw": "2015",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/8VC",
+        "https://en.wikipedia.org/wiki/Joe_Lonsdale"
+      ],
+      "strength": "●●○",
+      "note": "Formation 8 직원 25명 중 15명이 8VC(8 Partners) 합류"
+    },
+    {
+      "id": "e-lonsdale-e8vc-founded-8",
+      "source": "lonsdale",
+      "target": "e8vc",
+      "type": "founded",
+      "confidence": "확인",
+      "start": "2015",
+      "end": null,
+      "period_raw": "2015",
+      "evidence": [
+        "https://en.wikipedia.org/wiki/8VC",
+        "https://www.8vc.com/team/joe-lonsdale"
+      ],
+      "strength": "●●●",
+      "note": null
+    },
+    {
+      "id": "e-thiel-ff-founded-9",
+      "source": "thiel",
+      "target": "ff",
+      "type": "founded",
+      "confidence": "확인",
+      "start": "2005",
+      "end": null,
+      "period_raw": "2005",
+      "evidence": [
+        "https://www.cnbc.com/2012/05/18/Facebook-Investors.html",
+        "https://allthingsvc.substack.com/p/founders-fund"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-nosek-ff-founded-10",
+      "source": "nosek",
+      "target": "ff",
+      "type": "founded",
+      "confidence": "확인",
+      "start": "2005",
+      "end": null,
+      "period_raw": "2005",
+      "evidence": [
+        "https://www.cnbc.com/2012/05/18/Facebook-Investors.html",
+        "https://allthingsvc.substack.com/p/founders-fund"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-ff-spacex-invested-11",
+      "source": "ff",
+      "target": "spacex",
+      "type": "invested",
+      "confidence": "확인",
+      "start": "2008-08",
+      "end": null,
+      "period_raw": "2008-08, $20M",
+      "evidence": [
+        "https://spacenews.com/spacex-receives-20-million-investment-from-founders-fund/",
+        "https://venturebeat.com/business/private-rocket-company-spacex-gets-20m-from-the-founders-fund"
+      ],
+      "strength": "●●○",
+      "note": "Nosek 주도, Thiel은 처음 회의적(Isaacson 인용, 2차)"
+    },
+    {
+      "id": "e-nosek-spacex-board-12",
+      "source": "nosek",
+      "target": "spacex",
+      "type": "board",
+      "confidence": "확인",
+      "start": "2008",
+      "end": null,
+      "period_raw": "2008~",
+      "evidence": [
+        "https://spacenews.com/spacex-receives-20-million-investment-from-founders-fund/"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-ff-anduril-invested-13",
+      "source": "ff",
+      "target": "anduril",
+      "type": "invested",
+      "confidence": "확인",
+      "start": "2017",
+      "end": null,
+      "period_raw": "2017 시드 $17.5M(Singerman 주도), 2018 A $41M",
+      "evidence": [
+        "https://techcrunch.com/2017/10/19/anduril-trae-stephens-battlefield-vr-ar/",
+        "https://a16z.com/announcement/anduril/"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-stephens-anduril-founded-14",
+      "source": "stephens",
+      "target": "anduril",
+      "type": "founded",
+      "confidence": "확인",
+      "start": "2017",
+      "end": null,
+      "period_raw": "2017",
+      "evidence": [
+        "https://a16z.com/announcement/anduril/",
+        "https://jobs.a16z.com/company/anduril"
+      ],
+      "strength": "●●●",
+      "note": null
+    },
+    {
+      "id": "e-schimpf-anduril-founded-15",
+      "source": "schimpf",
+      "target": "anduril",
+      "type": "founded",
+      "confidence": "확인",
+      "start": "2017",
+      "end": null,
+      "period_raw": "2017",
+      "evidence": [
+        "https://a16z.com/announcement/anduril/"
+      ],
+      "strength": "●●●",
+      "note": null
+    },
+    {
+      "id": "e-grimm-anduril-founded-16",
+      "source": "grimm",
+      "target": "anduril",
+      "type": "founded",
+      "confidence": "확인",
+      "start": "2017",
+      "end": null,
+      "period_raw": "2017",
+      "evidence": [
+        "https://a16z.com/announcement/anduril/"
+      ],
+      "strength": "●●●",
+      "note": null
+    },
+    {
+      "id": "e-stephens-ff-partner_of-17",
+      "source": "stephens",
+      "target": "ff",
+      "type": "partner_of",
+      "confidence": "확인",
+      "start": null,
+      "end": null,
+      "period_raw": null,
+      "evidence": [
+        "https://techcrunch.com/2017/10/19/anduril-trae-stephens-battlefield-vr-ar/",
+        "https://www.revenuememo.com/p/who-owns-anduril"
+      ],
+      "strength": "●●○",
+      "note": "FF GP이자 Anduril 회장 — 이중 역할"
+    },
+    {
+      "id": "e-stephens-palantir-alumni_of-18",
+      "source": "stephens",
+      "target": "palantir",
+      "type": "alumni_of",
+      "confidence": "확인",
+      "start": null,
+      "end": null,
+      "period_raw": null,
+      "evidence": [
+        "https://a16z.com/announcement/anduril/",
+        "https://techcrunch.com/2017/10/19/anduril-trae-stephens-battlefield-vr-ar/"
+      ],
+      "strength": "●●●",
+      "note": null
+    },
+    {
+      "id": "e-schimpf-palantir-alumni_of-19",
+      "source": "schimpf",
+      "target": "palantir",
+      "type": "alumni_of",
+      "confidence": "확인",
+      "start": null,
+      "end": null,
+      "period_raw": null,
+      "evidence": [
+        "https://a16z.com/announcement/anduril/"
+      ],
+      "strength": "●●●",
+      "note": null
+    },
+    {
+      "id": "e-grimm-palantir-alumni_of-20",
+      "source": "grimm",
+      "target": "palantir",
+      "type": "alumni_of",
+      "confidence": "확인",
+      "start": null,
+      "end": null,
+      "period_raw": null,
+      "evidence": [
+        "https://a16z.com/announcement/anduril/"
+      ],
+      "strength": "●●●",
+      "note": null
+    },
+    {
+      "id": "e-anduril-palantir-spun_out_of-21",
+      "source": "anduril",
+      "target": "palantir",
+      "type": "spun_out_of",
+      "confidence": "확인",
+      "start": "2017",
+      "end": null,
+      "period_raw": "2017",
+      "evidence": [
+        "https://a16z.com/announcement/anduril/"
+      ],
+      "strength": "●●●",
+      "note": "창업자 3인 출신 기준(회사 분사 아님)"
+    },
+    {
+      "id": "e-a16z-anduril-invested-22",
+      "source": "a16z",
+      "target": "anduril",
+      "type": "invested",
+      "confidence": "확인",
+      "start": "2019",
+      "end": null,
+      "period_raw": "2019 시리즈B(FF 기존 투자자 명시), 2026 시리즈H 공동 리드",
+      "evidence": [
+        "https://a16z.com/announcement/anduril/",
+        "https://jobs.a16z.com/company/anduril"
+      ],
+      "strength": "●●●",
+      "note": null
+    },
+    {
+      "id": "e-e8vc-anduril-invested-23",
+      "source": "e8vc",
+      "target": "anduril",
+      "type": "invested",
+      "confidence": "미확인",
+      "start": null,
+      "end": null,
+      "period_raw": null,
+      "evidence": [
+        "https://en.wikipedia.org/wiki/8VC",
+        "https://www.revenuememo.com/p/who-owns-anduril"
+      ],
+      "strength": "●●○",
+      "note": "대시보드는 tie로 입력됨; 8VC 투자 사실은 Wikipedia/2차 보도"
+    },
+    {
+      "id": "e-lonsdale-erebor-founded-24",
+      "source": "lonsdale",
+      "target": "erebor",
+      "type": "founded",
+      "confidence": "확인",
+      "start": "2025",
+      "end": null,
+      "period_raw": "2025",
+      "evidence": [
+        "https://archive.ph/7rafC",
+        "https://www.businessinsider.com/palmer-luckeys-new-digital-bank-erebor-valuation-2025-7"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-luckey-erebor-founded-25",
+      "source": "luckey",
+      "target": "erebor",
+      "type": "founded",
+      "confidence": "확인",
+      "start": "2025",
+      "end": null,
+      "period_raw": "2025",
+      "evidence": [
+        "https://archive.ph/7rafC",
+        "https://www.businessinsider.com/palmer-luckeys-new-digital-bank-erebor-valuation-2025-7"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-ff-erebor-invested-26",
+      "source": "ff",
+      "target": "erebor",
+      "type": "invested",
+      "confidence": "확인",
+      "start": "2025",
+      "end": null,
+      "period_raw": "2025",
+      "evidence": [
+        "https://www.businessinsider.com/palmer-luckeys-new-digital-bank-erebor-valuation-2025-7",
+        "https://archive.ph/7rafC"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-e8vc-erebor-invested-27",
+      "source": "e8vc",
+      "target": "erebor",
+      "type": "invested",
+      "confidence": "확인",
+      "start": "2025",
+      "end": null,
+      "period_raw": "2025",
+      "evidence": [
+        "https://www.businessinsider.com/palmer-luckeys-new-digital-bank-erebor-valuation-2025-7",
+        "https://archive.ph/7rafC"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-a16z-erebor-invested-28",
+      "source": "a16z",
+      "target": "erebor",
+      "type": "invested",
+      "confidence": "미확인",
+      "start": null,
+      "end": null,
+      "period_raw": "시드·시리즈A",
+      "evidence": [
+        "https://siliconvalleyinvestclub.com/companies/erebor/"
+      ],
+      "strength": "●○○",
+      "note": "집계 사이트 단독(BI/Reuters는 FF·8VC만 명시) — 원문 확인 필요"
+    },
+    {
+      "id": "e-thiel-erebor-invested-29",
+      "source": "thiel",
+      "target": "erebor",
+      "type": "invested",
+      "confidence": "미확인",
+      "start": null,
+      "end": null,
+      "period_raw": null,
+      "evidence": [
+        "https://archive.ph/7rafC"
+      ],
+      "strength": "●○○",
+      "note": "대시보드 입력(thiel–erebor inv). 보도는 \"Founders Fund(Thiel)\"로 표기 — 개인 직접 투자 근거 못 찾음"
+    },
+    {
+      "id": "e-thiel-meta-invested-30",
+      "source": "thiel",
+      "target": "meta",
+      "type": "invested",
+      "confidence": "확인",
+      "start": "2004",
+      "end": null,
+      "period_raw": "2004, ~$500K, ~10%",
+      "evidence": [
+        "https://www.cnbc.com/2012/05/18/Facebook-Investors.html",
+        "https://www.reuters.com/technology/peter-thiel-step-down-meta-platforms-board-2022-02-07/"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-thiel-meta-board-31",
+      "source": "thiel",
+      "target": "meta",
+      "type": "board",
+      "confidence": "확인",
+      "start": "2005",
+      "end": "2022",
+      "period_raw": "2005–2022",
+      "evidence": [
+        "https://www.reuters.com/technology/peter-thiel-step-down-meta-platforms-board-2022-02-07/",
+        "https://www.sec.gov/Archives/edgar/data/1326801/000132680122000030/fb-20220205.htm"
+      ],
+      "strength": "●●●",
+      "note": null
+    },
+    {
+      "id": "e-marc-meta-board-32",
+      "source": "marc",
+      "target": "meta",
+      "type": "board",
+      "confidence": "확인",
+      "start": "2008",
+      "end": null,
+      "period_raw": "2008~",
+      "evidence": [
+        "https://www.cnbc.com/2012/05/18/Facebook-Investors.html",
+        "https://a16z.com/author/marc-andreessen/"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-a16z-marc-founded-33",
+      "source": "a16z",
+      "target": "marc",
+      "type": "founded",
+      "confidence": "확인",
+      "start": null,
+      "end": null,
+      "period_raw": null,
+      "evidence": [
+        "https://a16z.com/author/marc-andreessen/"
+      ],
+      "strength": "●●●",
+      "note": null
+    },
+    {
+      "id": "e-baillie-meta-holds-34",
+      "source": "baillie",
+      "target": "meta",
+      "type": "holds",
+      "confidence": "미확인",
+      "start": "2026-05",
+      "end": null,
+      "period_raw": "2026-05 보유 목록",
+      "evidence": [
+        "https://media.bailliegifford.com/mws/nmapex0a/20260528141241-scottish-mortgage-portfolio-executive-summary.pdf"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-baillie-spacex-holds-35",
+      "source": "baillie",
+      "target": "spacex",
+      "type": "holds",
+      "confidence": "확인",
+      "start": "2018",
+      "end": null,
+      "period_raw": "2018~; 2026 Q2 13F 1위 $7.9B; SMT 8월 17.5%",
+      "evidence": [
+        "https://the13f.com/13f/baillie-gifford-and/latest-holdings/",
+        "https://media.bailliegifford.com/mws/skjak1eh/20260909150412-scottish-mortgage-monthly-factsheet-0926-overseas.pdf"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-baillie-nvidia-holds-36",
+      "source": "baillie",
+      "target": "nvidia",
+      "type": "holds",
+      "confidence": "확인",
+      "start": "2026",
+      "end": null,
+      "period_raw": "2026 Q2",
+      "evidence": [
+        "https://the13f.com/13f/baillie-gifford-and/latest-holdings/",
+        "https://media.bailliegifford.com/mws/skjak1eh/20260909150412-scottish-mortgage-monthly-factsheet-0926-overseas.pdf"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-baillie-tesla-held_historical-37",
+      "source": "baillie",
+      "target": "tesla",
+      "type": "held_historical",
+      "confidence": "확인",
+      "start": "2013",
+      "end": null,
+      "period_raw": "~2013(2차)~2026 전량 매도",
+      "evidence": [
+        "https://media.bailliegifford.com/mws/zijpk0jv/20260811091705-scottish-mortgage-data-pack-overseas.pdf"
+      ],
+      "strength": "●●●",
+      "note": "현재 보유 아님 → 근접도 계산에서 감쇠 엣지로만 사용(제안)"
+    },
+    {
+      "id": "e-ff-palantir-invested-38",
+      "source": "ff",
+      "target": "palantir",
+      "type": "invested",
+      "confidence": "미확인",
+      "start": null,
+      "end": null,
+      "period_raw": null,
+      "evidence": [
+        "https://linkedin.com/company/the-founders-fund",
+        "https://allthingsvc.substack.com/p/founders-fund"
+      ],
+      "strength": "●○○",
+      "note": "FF 소개문 \"partners founded and funded Palantir\"; 지분 수치는 2차(●○○)"
+    },
+    {
+      "id": "e-musk-spacex-founded-39",
+      "source": "musk",
+      "target": "spacex",
+      "type": "founded",
+      "confidence": "확인",
+      "start": null,
+      "end": null,
+      "period_raw": null,
+      "evidence": [
+        "https://en.wikipedia.org/wiki/PayPal_Mafia"
+      ],
+      "strength": "●●○",
+      "note": null
+    },
+    {
+      "id": "e-musk-tesla-led-40",
+      "source": "musk",
+      "target": "tesla",
+      "type": "led",
+      "confidence": "확인",
+      "start": null,
+      "end": null,
+      "period_raw": null,
+      "evidence": [
+        "https://www.businessinsider.com/why-paypal-mafia-members-elon-musk-have-been-successful-founders-2022-6"
+      ],
+      "strength": "●●○",
+      "note": "초기 투자자로 합류 후 CEO — PayPal 마피아가 창업한 회사는 아님"
+    },
+    {
+      "id": "e-spacex-xai-merged-41",
+      "source": "spacex",
+      "target": "xai",
+      "type": "merged",
+      "confidence": "미확인",
+      "start": "2026-02",
+      "end": null,
+      "period_raw": "2026-02",
+      "evidence": [
+        "https://media.bailliegifford.com/mws/nmapex0a/20260528141241-scottish-mortgage-portfolio-executive-summary.pdf"
+      ],
+      "strength": "●●○",
+      "note": "xAI 노드는 대시보드에서 SpaceX에 포함"
+    },
+    {
+      "id": "e-huang-nvidia-founded-42",
+      "source": "huang",
+      "target": "nvidia",
+      "type": "founded",
+      "confidence": "확인",
+      "start": null,
+      "end": null,
+      "period_raw": null,
+      "evidence": [],
+      "strength": "●○○",
+      "note": "일반지식, 이번 조사에서 출처 미확보"
+    }
+  ]
+}

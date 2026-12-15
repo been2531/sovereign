@@ -1,0 +1,17 @@
+{
+  "id": "armada",
+  "name": "Armada (Armada AI)",
+  "ticker": "비상장",
+  "layer": "컴퓨트·인프라",
+  "cat": "karp",
+  "listed": false,
+  "seeded_from": [
+    "src/report_rows.json",
+    "src/leap_events.json",
+    "src/milestones.json",
+    "src/lens_data.js",
+    "src/data.js",
+    "src/app.js",
+    "src/proof_manual.js"
+  ]
+}
